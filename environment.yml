@@ -1,0 +1,39 @@
+name: mmyc-gem
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - cobra
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - biopython
+  - jupyterlab
+  - requests
+  - pyyaml
+  - openpyxl
+  - pip:
+      - memote
+# Notes
+# -----
+# Everything above installs and runs natively on Windows.
+#
+# Tools deliberately NOT listed here, because they do not run natively on
+# Windows and belong in WSL2, on KBase, or on a web service:
+#   eggnog-mapper, diamond, blast, prodigal
+#
+# Create with:
+#   conda env create -f environment.yml
+#   conda activate mmyc-gem
+#
+# Verify with:
+#   python -c "import cobra; print(cobra.__version__)"
+#   memote --help
+#
+# The GLPK solver ships with cobrapy, so no commercial solver licence is
+# needed for flux balance analysis or single-deletion scans. Double-deletion
+# scans over a whole genome are slower with GLPK; restrict them to the
+# essential-adjacent subset rather than running all pairs.

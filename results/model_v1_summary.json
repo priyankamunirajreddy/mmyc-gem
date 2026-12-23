@@ -1,0 +1,11 @@
+{
+ "reactions": 3204,
+ "metabolites": 2748,
+ "genes": 769,
+ "growth": 0.010905584824028968,
+ "gapfilled": 58,
+ "unbalanced": 188,
+ "missing_formula": 18,
+ "fba": 0.010905584824029067,
+ "loopless": 0.010905584824029105
+}

@@ -1,0 +1,23 @@
+# Large raw data: tracked by provenance record, not by git
+data/raw/*
+!data/raw/.gitkeep
+
+# Annotation output can be large; keep the derived tables, not the dumps
+data/annotation/*.emapper.hits
+data/annotation/*.emapper.seed_orthologs
+data/annotation/*.dmnd
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+
+# MEMOTE output
+memote-report.html
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

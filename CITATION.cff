@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: >-
+  mmyc-gem: genome-scale metabolic model of Madurella mycetomatis and
+  metabolism-derived antifungal target prioritisation
+message: If you use this software or model, please cite it as below.
+type: software
+authors:
+  - given-names: Priyanka
+    family-names: M R
+    affiliation: Dayananda Sagar College of Engineering, Bengaluru, India
+repository-code: https://github.com/priyankamunirajreddy/mmyc-gem
+license: MIT
+keywords:
+  - genome-scale metabolic model
+  - flux balance analysis
+  - Madurella mycetomatis
+  - eumycetoma
+  - mycetoma
+  - neglected tropical disease
+  - drug target prediction
+  - constraint-based modelling
+abstract: >-
+  Reconstruction, curation and analysis of a genome-scale metabolic model of
+  Madurella mycetomatis, the principal causative agent of eumycetoma, used to
+  prioritise antifungal targets by gene and reaction essentiality with
+  filtering against human orthologues. All predictions are computational and
+  are not experimentally validated.
