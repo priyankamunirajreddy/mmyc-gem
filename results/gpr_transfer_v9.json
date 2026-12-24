@@ -1,0 +1,279 @@
+{
+ "transferred": {},
+ "skipped_partial_orthology": [],
+ "skipped_no_orthologue": [
+  {
+   "id": "r191",
+   "name": "Phosphomannomutase",
+   "template_genes": [
+    "An07g06780",
+    "An18g06500"
+   ]
+  },
+  {
+   "id": "r207",
+   "name": "1,4-alpha-Glucan branching enzyme",
+   "template_genes": [
+    "An14g04190"
+   ]
+  },
+  {
+   "id": "r353",
+   "name": "Homoisocitrate dehydrogenase",
+   "template_genes": [
+    "An15g02490"
+   ]
+  },
+  {
+   "id": "r432",
+   "name": "5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase",
+   "template_genes": [
+    "An04g02060"
+   ]
+  },
+  {
+   "id": "r433",
+   "name": "5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase",
+   "template_genes": [
+    "An04g02060"
+   ]
+  },
+  {
+   "id": "r441",
+   "name": "GMP synthase",
+   "template_genes": [
+    "An02g14520"
+   ]
+  },
+  {
+   "id": "r562",
+   "name": "[ACP]acetyltransferase",
+   "template_genes": [
+    "An12g01990"
+   ]
+  },
+  {
+   "id": "r567",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r572",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r577",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r582",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r587",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r592",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980",
+    "An12g01990"
+   ]
+  },
+  {
+   "id": "r602",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980",
+    "An12g01990"
+   ]
+  },
+  {
+   "id": "r612",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980",
+    "An12g01990"
+   ]
+  },
+  {
+   "id": "r622",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980",
+    "An12g01990"
+   ]
+  },
+  {
+   "id": "r1224",
+   "name": "[ACP]acetyltransferase",
+   "template_genes": [
+    "An12g01990"
+   ]
+  },
+  {
+   "id": "r1229",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r1234",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r1239",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r1244",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r1249",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r1254",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r1259",
+   "name": "Fatty-acid synthase",
+   "template_genes": [
+    "An08g10930",
+    "An09g02010",
+    "An12g01980"
+   ]
+  },
+  {
+   "id": "r831",
+   "name": "3-dehydrosphinganine reductase",
+   "template_genes": [
+    "An01g06830"
+   ]
+  },
+  {
+   "id": "r834",
+   "name": "3-dehydrosphinganine reductase",
+   "template_genes": [
+    "An01g06830"
+   ]
+  },
+  {
+   "id": "r837",
+   "name": "3-dehydrosphinganine reductase",
+   "template_genes": [
+    "An01g06830"
+   ]
+  },
+  {
+   "id": "r848",
+   "name": "2-hydroxyacylsphingosine 1-beta-galactosyltransferase",
+   "template_genes": [
+    "An04g08370"
+   ]
+  },
+  {
+   "id": "r849",
+   "name": "2-hydroxyacylsphingosine 1-beta-galactosyltransferase",
+   "template_genes": [
+    "An04g08370"
+   ]
+  },
+  {
+   "id": "r856",
+   "name": "MIPC synthase",
+   "template_genes": [
+    "An05g02310",
+    "An09g00100",
+    "An15g00630"
+   ]
+  },
+  {
+   "id": "r857",
+   "name": "MIPC synthase",
+   "template_genes": [
+    "An05g02310",
+    "An09g00100",
+    "An15g00630"
+   ]
+  },
+  {
+   "id": "r880",
+   "name": "C-8 sterol isomerase (ERG1)",
+   "template_genes": [
+    "An01g03350"
+   ]
+  },
+  {
+   "id": "r1069",
+   "name": "",
+   "template_genes": [
+    "An07g08810",
+    "An13g02020"
+   ]
+  }
+ ]
+}

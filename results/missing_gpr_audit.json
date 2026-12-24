@@ -1,0 +1,3428 @@
+[
+ {
+  "id": "NE1",
+  "name": "Non enzymatic reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE2",
+  "name": "Non enzymatic reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r59",
+  "name": "Pyruvate oxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r62",
+  "name": "Methylglyoxal synthase or non-enzymatic",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r63",
+  "name": "chemical reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r70",
+  "name": "Propanoate:CoA ligase (AMP-forming)",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r85",
+  "name": "Propanoate:CoA ligase (AMP-forming)",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r991",
+  "name": "Glycolaldehyde dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r122",
+  "name": "Glycerol dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r183",
+  "name": "L-Lactate dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r135",
+  "name": "Tartrate dehydratase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r141",
+  "name": "Erythrose dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r143",
+  "name": "Ketotetrose-phosphate aldolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE6",
+  "name": "Spontaneous hydrolysis of the lactone",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r171",
+  "name": "2-keto-3-deoxygluconate aldolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r182",
+  "name": "2-Dehydro-3-deoxy-D-galactonate aldolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1215",
+  "name": "Galacturonokinase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1216",
+  "name": "Galacturonate-1-phosphate uridylyl transferase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r190",
+  "name": "Mannitol kinase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r191",
+  "name": "Phosphomannomutase",
+  "template_gpr": "An07g06780 or An18g06500",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1278",
+  "name": "Catalase-peroxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r394",
+  "name": "4-hydroxyphenylacetic acid monoxygenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r397",
+  "name": "4-hydroxybenzoylformic acid decarboxylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1192",
+  "name": "Inferred reaction from \\citet{Karanth79}",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1193",
+  "name": "Dimethylterephthalate esterase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1194",
+  "name": "Dimethylterephthalate esterase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1195",
+  "name": "1,4-dicarboxybenzoate 1,2-dioxygenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1196",
+  "name": "cis-4,5-dihydroxycyclohexa-1(6),2-diene-1,4-dicarboxylate:NADP+oxidoreductase (decarboxylating)",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1269",
+  "name": "trans-feruloyl-CoA hydratase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1270",
+  "name": "vanillin synthase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1206",
+  "name": "indole monooxygenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1207",
+  "name": "3-hydroxyindoxyl dioxygenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r974",
+  "name": "D-mandelate dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r975",
+  "name": "L-mandelate dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r978",
+  "name": "NADP-benzaldehyde dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r971",
+  "name": "Resorcinol hydroxylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r980",
+  "name": "Homogentisate  monooxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r981",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1189",
+  "name": "Butanal dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1203",
+  "name": "Butanal dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r207",
+  "name": "1,4-alpha-Glucan branching enzyme",
+  "template_gpr": "An14g04190",
+  "essential_rxn": true
+ },
+ {
+  "id": "r221",
+  "name": "Lumped reaction for biosynthesis of galactosaminogalactan",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r222",
+  "name": "Lumped reaction for biosynthesis of galactoglucomannan",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r286",
+  "name": "Cystine reductase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r327",
+  "name": "histamine N-acetyltransferase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r353",
+  "name": "Homoisocitrate dehydrogenase",
+  "template_gpr": "An15g02490",
+  "essential_rxn": true
+ },
+ {
+  "id": "NE3",
+  "name": "Non enzymatic reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "NE4",
+  "name": "Non enzymatic reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE5",
+  "name": "Non enzymatic reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r432",
+  "name": "5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase",
+  "template_gpr": "An04g02060",
+  "essential_rxn": true
+ },
+ {
+  "id": "r433",
+  "name": "5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase",
+  "template_gpr": "An04g02060",
+  "essential_rxn": true
+ },
+ {
+  "id": "r441",
+  "name": "GMP synthase",
+  "template_gpr": "An02g14520",
+  "essential_rxn": true
+ },
+ {
+  "id": "r514",
+  "name": "CMP glycosylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r526",
+  "name": "Non Enz",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r527",
+  "name": "Non Enz",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r532",
+  "name": "Inosine kinase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r533",
+  "name": "Inosine kinase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r544",
+  "name": "L-aminoacid oxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1267",
+  "name": "quinolinate synthetase, NadA",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r551",
+  "name": "NADPH phosphatase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r552",
+  "name": "acid phosphatase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r553",
+  "name": "NAD-glycohydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r556",
+  "name": "Nicotinamide-nucleotide amidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r557",
+  "name": "NMN nucleosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r562",
+  "name": "[ACP]acetyltransferase",
+  "template_gpr": "An12g01990",
+  "essential_rxn": true
+ },
+ {
+  "id": "r567",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r572",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r577",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r582",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r587",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r592",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+  "essential_rxn": true
+ },
+ {
+  "id": "r602",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+  "essential_rxn": true
+ },
+ {
+  "id": "r612",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+  "essential_rxn": true
+ },
+ {
+  "id": "r622",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1224",
+  "name": "[ACP]acetyltransferase",
+  "template_gpr": "An12g01990",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1229",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1234",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1239",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1244",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1249",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1254",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1259",
+  "name": "Fatty-acid synthase",
+  "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+  "essential_rxn": true
+ },
+ {
+  "id": "r936",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r937",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r938",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r939",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r940",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r941",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r942",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r943",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r944",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r945",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r946",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r947",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r987",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r948",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r949",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r950",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r951",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r952",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r953",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r954",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r955",
+  "name": "Acyl-ACP-hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r827",
+  "name": "Artificial reaction for TGDMIPC",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r831",
+  "name": "3-dehydrosphinganine reductase",
+  "template_gpr": "An01g06830",
+  "essential_rxn": true
+ },
+ {
+  "id": "r834",
+  "name": "3-dehydrosphinganine reductase",
+  "template_gpr": "An01g06830",
+  "essential_rxn": true
+ },
+ {
+  "id": "r837",
+  "name": "3-dehydrosphinganine reductase",
+  "template_gpr": "An01g06830",
+  "essential_rxn": true
+ },
+ {
+  "id": "r842",
+  "name": "Artificial reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r847",
+  "name": "Artificial reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r848",
+  "name": "2-hydroxyacylsphingosine 1-beta-galactosyltransferase",
+  "template_gpr": "An04g08370",
+  "essential_rxn": true
+ },
+ {
+  "id": "r849",
+  "name": "2-hydroxyacylsphingosine 1-beta-galactosyltransferase",
+  "template_gpr": "An04g08370",
+  "essential_rxn": true
+ },
+ {
+  "id": "r850",
+  "name": "Artifical reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r856",
+  "name": "MIPC synthase",
+  "template_gpr": "An05g02310 and An09g00100 and An15g00630",
+  "essential_rxn": true
+ },
+ {
+  "id": "r857",
+  "name": "MIPC synthase",
+  "template_gpr": "An05g02310 and An09g00100 and An15g00630",
+  "essential_rxn": true
+ },
+ {
+  "id": "r880",
+  "name": "C-8 sterol isomerase (ERG1)",
+  "template_gpr": "An01g03350",
+  "essential_rxn": true
+ },
+ {
+  "id": "r896",
+  "name": "UDPgalactose:1,2-diacylglycerol 3-beta-D-galactosyltransferase",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r897",
+  "name": "Galactolipid galactosyltransferase",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "NE7",
+  "name": "Keto-enol tautomerie",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1266",
+  "name": "Artifical protein synthesis reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1265",
+  "name": "Artifical protein synthesis reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r904",
+  "name": "choline sulfotransferase",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r908",
+  "name": "Non enzymatic reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r910",
+  "name": "Allophanate hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "Cellwall",
+  "name": "Artificial reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "Lipidsassemb",
+  "name": "Artificial reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "Pool",
+  "name": "Artificial reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "GROWTH",
+  "name": "Artificial reaction",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "m_ATP",
+  "name": "Artificial reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1092",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1093",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1094",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1091",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1071",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1141",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1069",
+  "name": "",
+  "template_gpr": "An13g02020 or An07g08810",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1142",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1066",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1065",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1150",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1153",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1152",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1151",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1149",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1148",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1147",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1014",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1015",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1016",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1017",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1018",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1019",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1020",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1021",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1022",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1023",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1024",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1025",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1026",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1027",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1028",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1029",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1030",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1031",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1032",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1033",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1034",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1124",
+  "name": "ATP permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1123",
+  "name": "AMP permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1121",
+  "name": "Uridine permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1126",
+  "name": "Nicotinate permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1127",
+  "name": "Nicotinamide permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1122",
+  "name": "Xanthine permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1128",
+  "name": "L-Kynurenine permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1214",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1182",
+  "name": "Anthranilate transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1074",
+  "name": "Phenylacetate transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1076",
+  "name": "Mandelate-transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1075",
+  "name": "Mandelate-transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1073",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1078",
+  "name": "benzoate transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1077",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1084",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1082",
+  "name": "salicylate transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1072",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1079",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1083",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1272",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1197",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1198",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1199",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1204",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1205",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1209",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1212",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1190",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1223",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1087",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1088",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1089",
+  "name": "Choline sulphate permease",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1118",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1012",
+  "name": "Ochratoxin A exporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1300",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1144",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1046",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1039",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1040",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1052",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1049",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1051",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1055",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1056",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1062",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1060",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1061",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1053",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1058",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1050",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1057",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1038",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1042",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1139",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1138",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1137",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1134",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1136",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1135",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1140",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1132",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1131",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1130",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1036",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1045",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1179",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1063",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1067",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1096",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1097",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1098",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1099",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1100",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1101",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1102",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1104",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1106",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1107",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1108",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1109",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1110",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1112",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1114",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1115",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1080",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1116",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1117",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1184",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1187",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1068",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1070",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1181",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1170",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1171",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1176",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1168",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1167",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1177",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1155",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1186",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1133",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1191",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1158",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1159",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1160",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1161",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1162",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1164",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1165",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1183",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1321",
+  "name": "?",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE8m",
+  "name": "Decarboxylation of 3-Carboxy-4-methyl-2-oxopentanoate",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1501",
+  "name": "D-Glucosamine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE6e",
+  "name": "Spontaneous hydrolysis of the lactone",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r1006",
+  "name": "Inositol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r162b",
+  "name": "Ribulose reductase (NAD)",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1902a",
+  "name": "Naringinase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1902b",
+  "name": "Naringinase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1911",
+  "name": "Kotanin synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1912",
+  "name": "Demethylkotanin synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1913",
+  "name": "acetamide transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1917",
+  "name": "Cyanide transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1920",
+  "name": "Phenylacetonitrile transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1922",
+  "name": "Mandelonitrile transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1925",
+  "name": "(S)-Mandelonitrile transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE9",
+  "name": "Cyclization to YWA1",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE10",
+  "name": "Cyclization to SMINT2",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1928",
+  "name": "Aurasperone B synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1929",
+  "name": "Dehydration of Aurasperone B to Fonsecinone C",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1930",
+  "name": "Dehydration of Aurasperone B to Fonsecinone B",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1931",
+  "name": "Dehydration of Aurasperone B to Aurasperone A",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1932",
+  "name": "Dehydration of Aurasperone B to Fonsecinone A",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1944",
+  "name": "Methylation of ywa1",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1945",
+  "name": "Dehydration of ywa1",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1946",
+  "name": "Methylation of Norrubrofusarin",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1947",
+  "name": "Methylation of Rubrofusarin",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1948",
+  "name": "Dehydration of Aurasperone B to Fonsecinone C isomer",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1949",
+  "name": "Dehydration of Aurasperone B to Fonsecinone B isomer",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1950",
+  "name": "Dehydration of Aurasperone B to Asperpyrone B",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1951",
+  "name": "Dehydration of Aurasperone B to Asperpyrone C",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1958",
+  "name": "Malformin A1 synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1959",
+  "name": "Malformin A2 synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1960",
+  "name": "Malformin A4 synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1961",
+  "name": "Malformin B1a synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1962",
+  "name": "Malformin B2 synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1963",
+  "name": "Malformine B3 synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1964",
+  "name": "Malformine B4 synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1965",
+  "name": "Malformine B5 synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1966",
+  "name": "Malformine C synthesis",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1967",
+  "name": "Malformin A1 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1968",
+  "name": "Malformin A2 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1969",
+  "name": "Malformin A4 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1970",
+  "name": "Malformin B1a transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1971",
+  "name": "Malformin B2 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1972",
+  "name": "Malformin B3 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1973",
+  "name": "Malformin B4 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1974",
+  "name": "Malformin B5 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1975",
+  "name": "Malformin C transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1976",
+  "name": "Yanuthone D transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1977",
+  "name": "Yanuthone E transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1978",
+  "name": "Yanuthone X1 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1979",
+  "name": "Yanuthone X2 transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1980",
+  "name": "Yanuthone M transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1981",
+  "name": "Yanuthone L transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1982",
+  "name": "Yanuthone K transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1983",
+  "name": "Yanuthone J transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1984",
+  "name": "m-Cresol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1985",
+  "name": "Toluquinol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1986",
+  "name": "7-deacetoxyyanuthone A transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1987",
+  "name": "Yanuthone F transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1988",
+  "name": "Yanuthone G transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1989",
+  "name": "22-deacetylyanuthone A transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1990",
+  "name": "Yanuthone H transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1991",
+  "name": "Yanuthone I transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1992",
+  "name": "Azanigerone A transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1993",
+  "name": "Azanigerone E transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1994",
+  "name": "Azanigerone F transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r1995",
+  "name": "FK17-P2a transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE11",
+  "name": "Formation of Azanigerone D by reaction of Azanigerone A with NH4",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2011",
+  "name": "5-aminolevulinic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2012",
+  "name": "5-aminolevulinic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2020",
+  "name": "Coproporphyrinogen III transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2025",
+  "name": "Heme transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE12",
+  "name": "Iron binding to coprogen B",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2038",
+  "name": "Taurine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2042",
+  "name": "NADH transport into mitochondria",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2043",
+  "name": "Remove? - Taurine deaminase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2044",
+  "name": "Sulfhydryl oxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2045",
+  "name": "Manganese transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2053",
+  "name": "4-hydroxy benzoic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2054",
+  "name": "Catechol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2055",
+  "name": "Hydroxylation of antrhanilic acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2059",
+  "name": "Ceramide synthase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2060",
+  "name": "Ceramide synthase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2061",
+  "name": "Ceramide synthase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2062",
+  "name": "Ceramide synthase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2064",
+  "name": "Ceramide synthase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2065",
+  "name": "Oxidation of C180COA",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2076",
+  "name": "Orcinol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2077",
+  "name": "Orcinol hydroxylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2078",
+  "name": "m-hydroxy benzaldehyde dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2079",
+  "name": "m-cresol hydroxylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2080",
+  "name": "m-hydroxy benzyl alcohol dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2081",
+  "name": "m-hydroxy phenylacetic acid decarboxylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2082",
+  "name": "phenylacetic acid 3-hydroxylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2083",
+  "name": "Pyrogallol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2093",
+  "name": "DtbA PKS",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2094",
+  "name": "DtbA PKS",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2095",
+  "name": "Gallic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2096",
+  "name": "Oxygenation of gallic acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2097",
+  "name": "Decarboxylation of oxygenated gallic acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2099",
+  "name": "beta-glycosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2100",
+  "name": "Splitting of oxygenated quercetin",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2101",
+  "name": "alpha-L-rhamnosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2103",
+  "name": "beta-glucosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2107",
+  "name": "D-phenylalanine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2108",
+  "name": "D-aminoacid oxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2109",
+  "name": "Phenylpyruvate oxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2110",
+  "name": "Funalenone transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2113",
+  "name": "Putrescine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2114",
+  "name": "Agmatine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2115",
+  "name": "Agmatine oxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2116",
+  "name": "4-Guanidinobutyraldehyde dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2118",
+  "name": "Methylamine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2120",
+  "name": "n-hexylamine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE13",
+  "name": "Spontaneous oxidation of biotin",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE14",
+  "name": "Spontaneous oxidation of methionine",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2130",
+  "name": "pimelic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2132",
+  "name": "Mevalonate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2133",
+  "name": "N5DHMVLN5HORNp transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2134",
+  "name": "CoA transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2135",
+  "name": "Water transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2136",
+  "name": "PPi transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2137",
+  "name": "ATP transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2138",
+  "name": "AMP transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2139",
+  "name": "N5HORN transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2140",
+  "name": "Dethiobiotin transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2141",
+  "name": "Sulfur transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2162",
+  "name": "Deglycosylation of Phlorizin; Glucosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE15",
+  "name": "Hydration of NADH at high temperatures",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE16",
+  "name": "Hydration of NADH at high temperatures",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE17",
+  "name": "Hydration of NADPH at high temperatures",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE18",
+  "name": "Hydration of NADPH at high temperatures",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2171",
+  "name": "Galactaric acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2184",
+  "name": "cAMP phosphomutase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2185",
+  "name": "Indoleacetaldoxime dehydratase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2186",
+  "name": "Gallate decarboxylase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2187",
+  "name": "Glycyrrhizinate beta-glucuronidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2188",
+  "name": "Polyphosphate breakdown",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "NE19",
+  "name": "Spontaneous oxidation of methionine",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2304",
+  "name": "Short-chain acyl-CoA synthetase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2312",
+  "name": "",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2316",
+  "name": "KAPA transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2318",
+  "name": "Pimelic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2319",
+  "name": "Unknown transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2324",
+  "name": "Unknown hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2327",
+  "name": "Thiamin phosphatase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2332",
+  "name": "Molybdenum transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2336",
+  "name": "Biotin transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2342",
+  "name": "Monooxygenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2348",
+  "name": "Aminobutyraldehyde dehydrogenase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2349",
+  "name": "Thiamin transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2350",
+  "name": "Oxaloglycolate reductase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2353",
+  "name": "Propionamide transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2355",
+  "name": "Kotanin transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2357",
+  "name": "Cyanate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2359",
+  "name": "Urethane amidohydrolase (decarboxylating)",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2361",
+  "name": "Alkane sulfonate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2362",
+  "name": "Hydroquinone transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2365",
+  "name": "Unknown intermediates",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2366",
+  "name": "3 cycles of beta oxidation + isomerization",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2369",
+  "name": "Regernation of peroxisomal FAD",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2376",
+  "name": "Glutathione transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2378",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2380",
+  "name": "[ACP]acetyltransferase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2384",
+  "name": "Unknown phosphatase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2512",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2513",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2514",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2515",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2516",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2517",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2518",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2519",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2520",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2521",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2522",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2523",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2524",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2585",
+  "name": "3 cycles of beta oxidation + isomerization",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2586",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2587",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2588",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2589",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2590",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2591",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2592",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2593",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2594",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2595",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2596",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2597",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2598",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2599",
+  "name": "Lumped beta oxidation for unsaturated fatty acid",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2601",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2602",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2604",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2605",
+  "name": "Alanine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2606",
+  "name": "Oxaloactetate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2607",
+  "name": "Mevalonate oxidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2609",
+  "name": "Malate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2610",
+  "name": "D-Galactono-1,4-lactone",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2611",
+  "name": "Erythrose-4-phosphate phosphatase",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r2612",
+  "name": "Formamide transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2613",
+  "name": "Guanine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2614",
+  "name": "Guanosine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2615",
+  "name": "Inosine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2616",
+  "name": "Homoserine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2619",
+  "name": "Sebacic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2620",
+  "name": "Sebacic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2623",
+  "name": "Fatty acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2625",
+  "name": "Fatty acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2627",
+  "name": "Fatty acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2629",
+  "name": "Fatty acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2630",
+  "name": "Oxidation of yanuthone E",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2631",
+  "name": "Oxidation of 22-deacetylyanuthone A",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2632",
+  "name": "Oxidation of 7-deacetoxyyanuthone A",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2633",
+  "name": "Glycosylation of Yanuthone F",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2634",
+  "name": "Nigragillin transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2635",
+  "name": "Azanigerone B transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2636",
+  "name": "Azanigerone C transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2637",
+  "name": "Azanigerone D transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2638",
+  "name": "Pyranonigrin A transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2639",
+  "name": "Pyranonigrin J transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2640",
+  "name": "Pyranonigrin I transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2641",
+  "name": "Pyranonigrin H transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2642",
+  "name": "Pyranonigrin K transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2643",
+  "name": "Pyranonigrin E transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2644",
+  "name": "Pyranonigrin G transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2650",
+  "name": "trans-urocanic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2651",
+  "name": "L-cystine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2656",
+  "name": "Arbutin beta-glucosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2657",
+  "name": "Amygdalin beta-glucosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2658",
+  "name": "Prunasin beta-glucosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2659",
+  "name": "Melzitose beta-glucosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2660",
+  "name": "Maltitol alpha-glucosidase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2661",
+  "name": "Palatinose hydrolase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2662",
+  "name": "4-Guanidinobutanoate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2663",
+  "name": "N-Acetyl-D-glucosamine transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2664",
+  "name": "Adenosine transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2666",
+  "name": "Carnitine transport reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2682",
+  "name": "Malate dehydrogenase side reaction",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2683",
+  "name": "Homo-cis-aconitate transporter",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r2684",
+  "name": "Homo-citrate transport",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r2685",
+  "name": "Vanillyl alcohol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2686",
+  "name": "Vanillyl alcohol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2690",
+  "name": "4-aminobutanal transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2699",
+  "name": "trans-3-hydroxy-L-proline dehydratase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2706",
+  "name": "Unknown phosphatase",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2711",
+  "name": "Triacetate lactone transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2712",
+  "name": "Tetraacetic acid lactone transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2713",
+  "name": "Rubrofusarin B transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2714",
+  "name": "Nygerone A transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2715",
+  "name": "1,3,6,8-Tetrahydroxynaphthalene transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2716",
+  "name": "Fonsecin transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2717",
+  "name": "Recycled fonsecinone C transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2718",
+  "name": "Fonsecinone C transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2719",
+  "name": "Recycled fonsecinone B transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2803",
+  "name": "Fonsecinone B transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2804",
+  "name": "Fonsecinone A transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2805",
+  "name": "Aurasperone A transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2806",
+  "name": "Asperrubrol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2807",
+  "name": "Asperpyrone C transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2808",
+  "name": "Asperpyrone B transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2809",
+  "name": "Ochratoxin alpha transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2810",
+  "name": "CO2 diffusion",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2811",
+  "name": "cVVFF transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2812",
+  "name": "cVVFY transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2813",
+  "name": "Regernation of extracellular FAD",
+  "template_gpr": "",
+  "essential_rxn": true
+ },
+ {
+  "id": "r2814",
+  "name": "Isethionic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2815",
+  "name": "Demethyl agglomerin F transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2816",
+  "name": "Arsenic acid transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2817",
+  "name": "alpha-Aminopropiononitrile transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2818",
+  "name": "Ferrichrome export",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2819",
+  "name": "Ferrichrome import",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2820",
+  "name": "Iron uptake of ferrichrome",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2821",
+  "name": "Iron release of ferrichrome",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2822",
+  "name": "beta-D-Fructose",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2823",
+  "name": "beta-D-Galactose transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2824",
+  "name": "beta-L-Arabinose transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2825",
+  "name": "Heptanoate",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2830",
+  "name": "Peroxisomal isocitrate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2831",
+  "name": "2-Oxoglutarate transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2833",
+  "name": "Glyoxylate transporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2837",
+  "name": "D-Lactate/Pyruvate antiporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2838",
+  "name": "L-Lactate/Pyruvate antiporter",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2839",
+  "name": "3-Indoleacetonitrile",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2840",
+  "name": "cis-3-hydroxy-L-proline transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2841",
+  "name": "trans-3-hydroxy-L-proline transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2842",
+  "name": "Conversion of iron3 to iron2",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2843",
+  "name": "2-Oxobutanoate transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2844",
+  "name": "Methanethiol transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2846",
+  "name": "Methionine S-oxide transport",
+  "template_gpr": "",
+  "essential_rxn": false
+ },
+ {
+  "id": "r2848",
+  "name": "2,4-dihydroxy-3,5,6-trimethylbenzaldehyde",
+  "template_gpr": "",
+  "essential_rxn": false
+ }
+]

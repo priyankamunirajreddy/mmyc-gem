@@ -1,0 +1,2283 @@
+{
+ "CHEMBL4": {
+  "smiles": "CC1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23",
+  "name": "OFLOXACIN",
+  "mw": 361.4,
+  "atc": [
+   "J01MA01",
+   "S02AA16",
+   "S01AE01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL5": {
+  "smiles": "CCn1cc(C(=O)O)c(=O)c2ccc(C)nc21",
+  "name": "NALIDIXIC ACID",
+  "mw": 232.2,
+  "atc": [
+   "J01MB02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL403": {
+  "smiles": "CC1(C)[C@H](C(=O)O)N2C(=O)C[C@H]2S1(=O)=O",
+  "name": "SULBACTAM",
+  "mw": 233.2,
+  "atc": [
+   "J01CG01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL404": {
+  "smiles": "C[C@]1(Cn2ccnn2)[C@H](C(=O)O)N2C(=O)C[C@H]2S1(=O)=O",
+  "name": "TAZOBACTAM",
+  "mw": 300.3,
+  "atc": [
+   "J01CG02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL8": {
+  "smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O",
+  "name": "CIPROFLOXACIN",
+  "mw": 331.4,
+  "atc": [
+   "J01MA02",
+   "S03AA07",
+   "S01AE03",
+   "S02AA15"
+  ],
+  "class": "J"
+ },
+ "CHEMBL9": {
+  "smiles": "CCn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCNCC3)cc21",
+  "name": "NORFLOXACIN",
+  "mw": 319.3,
+  "atc": [
+   "J01MA06",
+   "S01AE02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL21": {
+  "smiles": "Nc1ccc(S(N)(=O)=O)cc1",
+  "name": "SULFANILAMIDE",
+  "mw": 172.2,
+  "atc": [
+   "D06BA05",
+   "J01EB06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL22": {
+  "smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
+  "name": "TRIMETHOPRIM",
+  "mw": 290.3,
+  "atc": [
+   "J01EA01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL29": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "PENICILLIN G",
+  "mw": 334.4,
+  "atc": [
+   "J01CE01",
+   "S01AA14"
+  ],
+  "class": "J"
+ },
+ "CHEMBL32": {
+  "smiles": "COc1c(N2C[C@@H]3CCCN[C@@H]3C2)c(F)cc2c(=O)c(C(=O)O)cn(C3CC3)c12",
+  "name": "MOXIFLOXACIN",
+  "mw": 401.4,
+  "atc": [
+   "J01MA14",
+   "S01AE07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL430": {
+  "smiles": "CO/N=C1\\CN(c2nc3c(cc2F)c(=O)c(C(=O)O)cn3C2CC2)CC1CN",
+  "name": "GEMIFLOXACIN",
+  "mw": 389.4,
+  "atc": [
+   "J01MA15"
+  ],
+  "class": "J"
+ },
+ "CHEMBL36": {
+  "smiles": "CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1",
+  "name": "PYRIMETHAMINE",
+  "mw": 248.7,
+  "atc": [
+   "P01BD01",
+   "P01BD51"
+  ],
+  "class": "P"
+ },
+ "CHEMBL439": {
+  "smiles": "Nc1ccc(S(=O)(=O)Nc2ncccn2)cc1",
+  "name": "SULFADIAZINE",
+  "mw": 250.3,
+  "atc": [
+   "J01EC02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL443": {
+  "smiles": "Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1",
+  "name": "SULFAMETHOXAZOLE",
+  "mw": 253.3,
+  "atc": [
+   "J01EC01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL453": {
+  "smiles": "Cc1noc(NS(=O)(=O)c2ccc(N)cc2)c1C",
+  "name": "SULFISOXAZOLE",
+  "mw": 267.3,
+  "atc": [
+   "J01EB05",
+   "S01AB02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL57": {
+  "smiles": "Cc1ccnc2c1NC(=O)c1cccnc1N2C1CC1",
+  "name": "NEVIRAPINE",
+  "mw": 266.3,
+  "atc": [
+   "J05AG01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL64": {
+  "smiles": "NNC(=O)c1ccncc1",
+  "name": "ISONIAZID",
+  "mw": 137.1,
+  "atc": [
+   "J04AC51",
+   "J04AC01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL76": {
+  "smiles": "CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+  "name": "CHLOROQUINE",
+  "mw": 319.9,
+  "atc": [
+   "P01BA01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL91": {
+  "smiles": "Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1",
+  "name": "MICONAZOLE",
+  "mw": 416.1,
+  "atc": [
+   "G01AF04",
+   "S02AA13",
+   "J02AB01",
+   "A01AB09",
+   "D01AC52",
+   "A07AC01",
+   "D01AC02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL506": {
+  "smiles": "COc1cc(NC(C)CCCN)c2ncccc2c1",
+  "name": "PRIMAQUINE",
+  "mw": 259.4,
+  "atc": [
+   "P01BA03"
+  ],
+  "class": "P"
+ },
+ "CHEMBL528": {
+  "smiles": "CO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=CCS[C@H]12)c1csc(N)n1",
+  "name": "CEFTIZOXIME",
+  "mw": 383.4,
+  "atc": [
+   "J01DD07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL529": {
+  "smiles": "CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(O)C[C@@H](C)CN(C)[C@H](C)[C@@H](O)[C@]1(C)O",
+  "name": "AZITHROMYCIN",
+  "mw": 749.0,
+  "atc": [
+   "J01FA10",
+   "S01AA26"
+  ],
+  "class": "J"
+ },
+ "CHEMBL530": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](/N=C/N3CCCCCC3)C(=O)N2[C@H]1C(=O)O",
+  "name": "AMDINOCILLIN",
+  "mw": 325.4,
+  "atc": [
+   "J01CA11"
+  ],
+  "class": "J"
+ },
+ "CHEMBL532": {
+  "smiles": "CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(O)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O",
+  "name": "ERYTHROMYCIN",
+  "mw": 733.9,
+  "atc": [
+   "S01AA17",
+   "J01FA01",
+   "D10AF02",
+   "D10AF52"
+  ],
+  "class": "J"
+ },
+ "CHEMBL106": {
+  "smiles": "OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F",
+  "name": "FLUCONAZOLE",
+  "mw": 306.3,
+  "atc": [
+   "J02AC01",
+   "D01AC15"
+  ],
+  "class": "J"
+ },
+ "CHEMBL110": {
+  "smiles": "O=C(Cn1ccnc1[N+](=O)[O-])NCc1ccccc1",
+  "name": "BENZNIDAZOLE",
+  "mw": 260.2,
+  "atc": [
+   "P01CA02"
+  ],
+  "class": "P"
+ },
+ "CHEMBL561": {
+  "smiles": "CCn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCNC(C)C3)c(F)c21",
+  "name": "LOMEFLOXACIN",
+  "mw": 351.4,
+  "atc": [
+   "J01MA07",
+   "S01AE04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL572": {
+  "smiles": "O=C1CN(/N=C/c2ccc([N+](=O)[O-])o2)C(=O)N1",
+  "name": "NITROFURANTOIN",
+  "mw": 238.2,
+  "atc": [
+   "J01XE01",
+   "J01XE51"
+  ],
+  "class": "J"
+ },
+ "CHEMBL575": {
+  "smiles": "COc1cccc(OC)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+  "name": "METHICILLIN",
+  "mw": 380.4,
+  "atc": [
+   "J01CF03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL114": {
+  "smiles": "CC(C)(C)NC(=O)[C@@H]1C[C@@H]2CCCC[C@@H]2CN1C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(N)=O)NC(=O)c1ccc2ccccc2n1",
+  "name": "SAQUINAVIR",
+  "mw": 670.9,
+  "atc": [
+   "J05AE01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL584": {
+  "smiles": "Cc1c(O)cccc1C(=O)N[C@@H](CSc1ccccc1)[C@H](O)CN1C[C@H]2CCCC[C@H]2C[C@H]1C(=O)NC(C)(C)C",
+  "name": "NELFINAVIR",
+  "mw": 567.8,
+  "atc": [
+   "J05AE04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL116": {
+  "smiles": "CC(C)CN(C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CCOC1)S(=O)(=O)c1ccc(N)cc1",
+  "name": "AMPRENAVIR",
+  "mw": 505.6,
+  "atc": [
+   "J05AE05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL119": {
+  "smiles": "COc1cc(NCc2ccc3nc(N)nc(N)c3c2C)cc(OC)c1OC",
+  "name": "TRIMETREXATE",
+  "mw": 369.4,
+  "atc": [
+   "P01AX07"
+  ],
+  "class": "P"
+ },
+ "CHEMBL593": {
+  "smiles": "CC(C)Nc1cccnc1N1CCN(C(=O)c2cc3cc(NS(C)(=O)=O)ccc3[nH]2)CC1",
+  "name": "DELAVIRDINE",
+  "mw": 456.6,
+  "atc": [
+   "J05AG02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL614": {
+  "smiles": "NC(=O)c1cnccn1",
+  "name": "PYRAZINAMIDE",
+  "mw": 123.1,
+  "atc": [
+   "J04AK01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL615": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "PENICILLIN V",
+  "mw": 350.4,
+  "atc": [
+   "J01CE02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL617": {
+  "smiles": "CC(=O)OCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)Cc3cccs3)[C@H]2SC1",
+  "name": "CEPHALOTHIN",
+  "mw": 396.4,
+  "atc": [
+   "J01DB03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL125": {
+  "smiles": "CCCCCCCCCCCCCCCCOP(=O)([O-])OCC[N+](C)(C)C",
+  "name": "MILTEFOSINE",
+  "mw": 407.6,
+  "atc": [
+   "P01CX04"
+  ],
+  "class": "P"
+ },
+ "CHEMBL126": {
+  "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+  "name": "LINEZOLID",
+  "mw": 337.4,
+  "atc": [
+   "J01XX08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL127": {
+  "smiles": "C[C@@H](O)[C@H]1C(=O)N2C(C(=O)O)=C(S[C@@H]3CN[C@H](C(=O)N(C)C)C3)[C@H](C)[C@H]12",
+  "name": "MEROPENEM",
+  "mw": 383.5,
+  "atc": [
+   "J01DH02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL625": {
+  "smiles": "c1ccc2[nH]c(-c3cscn3)nc2c1",
+  "name": "THIABENDAZOLE",
+  "mw": 201.2,
+  "atc": [
+   "D01AC06",
+   "P02CA02"
+  ],
+  "class": "P"
+ },
+ "CHEMBL129": {
+  "smiles": "Cc1cn([C@H]2C[C@H](N=[N+]=[N-])[C@@H](CO)O2)c(=O)[nH]c1=O",
+  "name": "ZIDOVUDINE",
+  "mw": 267.2,
+  "atc": [
+   "J05AF01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL638": {
+  "smiles": "C[C@@H](c1ncncc1F)[C@](O)(Cn1cncn1)c1ccc(F)cc1F",
+  "name": "VORICONAZOLE",
+  "mw": 349.3,
+  "atc": [
+   "J02AC03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL666": {
+  "smiles": "O=C(O)P(=O)(O)O",
+  "name": "FOSCARNET",
+  "mw": 126.0,
+  "atc": [
+   "J05AD01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL137": {
+  "smiles": "Cc1ncc([N+](=O)[O-])n1CCO",
+  "name": "METRONIDAZOLE",
+  "mw": 171.2,
+  "atc": [
+   "D06BX01",
+   "P01AB51",
+   "G01AF01",
+   "A01AB17",
+   "P01AB01",
+   "J01XD01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL682": {
+  "smiles": "CCN(CC)Cc1cc(Nc2ccnc3cc(Cl)ccc23)ccc1O",
+  "name": "AMODIAQUINE",
+  "mw": 355.9,
+  "atc": [
+   "P01BA06"
+  ],
+  "class": "P"
+ },
+ "CHEMBL684": {
+  "smiles": "CCN(CC)C(=O)N1CCN(C)CC1",
+  "name": "DIETHYLCARBAMAZINE",
+  "mw": 199.3,
+  "atc": [
+   "P02CB02"
+  ],
+  "class": "P"
+ },
+ "CHEMBL685": {
+  "smiles": "COC(=O)Nc1nc2cc(C(=O)c3ccccc3)ccc2[nH]1",
+  "name": "MEBENDAZOLE",
+  "mw": 295.3,
+  "atc": [
+   "P02CA51",
+   "P02CA01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL700": {
+  "smiles": "Nc1ccc(S(=O)(=O)Nc2ccccn2)cc1",
+  "name": "SULFAPYRIDINE",
+  "mw": 249.3,
+  "atc": [
+   "J01EB04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL702": {
+  "smiles": "CCN1CCN(C(=O)N[C@@H](C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O)c2ccccc2)C(=O)C1=O",
+  "name": "PIPERACILLIN",
+  "mw": 517.6,
+  "atc": [
+   "J01CA12"
+  ],
+  "class": "J"
+ },
+ "CHEMBL141": {
+  "smiles": "Nc1ccn([C@@H]2CS[C@H](CO)O2)c(=O)n1",
+  "name": "LAMIVUDINE",
+  "mw": 229.3,
+  "atc": [
+   "J05AF05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL788": {
+  "smiles": "O=c1[nH]c(=O)n([C@H]2C[C@H](O)[C@@H](CO)O2)cc1I",
+  "name": "IDOXURIDINE",
+  "mw": 354.1,
+  "atc": [
+   "D06BB01",
+   "J05AB02",
+   "S01AD01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL416956": {
+  "smiles": "OC(c1cc(C(F)(F)F)nc2c(C(F)(F)F)cccc12)C1CCCCN1",
+  "name": "MEFLOQUINE",
+  "mw": 378.3,
+  "atc": [
+   "P01BC02"
+  ],
+  "class": "P"
+ },
+ "CHEMBL819": {
+  "smiles": "Cc1onc(-c2ccccc2)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+  "name": "OXACILLIN",
+  "mw": 401.4,
+  "atc": [
+   "J01CF04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL290960": {
+  "smiles": "CC1CS(=O)(=O)CCN1/N=C/c1ccc([N+](=O)[O-])o1",
+  "name": "NIFURTIMOX",
+  "mw": 287.3,
+  "atc": [
+   "P01CC01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL826": {
+  "smiles": "CCn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCNCC3)nc21",
+  "name": "ENOXACIN",
+  "mw": 320.3,
+  "atc": [
+   "J01MA04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL830": {
+  "smiles": "NCCCC(N)(C(=O)O)C(F)F",
+  "name": "EFLORNITHINE",
+  "mw": 182.2,
+  "atc": [
+   "D11AX16",
+   "L01XX79",
+   "P01CX03"
+  ],
+  "class": "P"
+ },
+ "CHEMBL158": {
+  "smiles": "C[C@H]1[C@H](NC(=O)/C(=N\\OC(C)(C)C(=O)O)c2csc(N)n2)C(=O)N1S(=O)(=O)O",
+  "name": "AZTREONAM",
+  "mw": 435.4,
+  "atc": [
+   "J01DF01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL44354": {
+  "smiles": "CC(C)(O/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)[O-])=C(C[n+]3ccccc3)CS[C@H]12)c1csc(N)n1)C(=O)O",
+  "name": "CEFTAZIDIME",
+  "mw": 546.6,
+  "atc": [
+   "J01DD02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL847": {
+  "smiles": "CC(C)NCC1CCc2cc(CO)c([N+](=O)[O-])cc2N1",
+  "name": "OXAMNIQUINE",
+  "mw": 279.3,
+  "atc": [
+   "P02BA02"
+  ],
+  "class": "P"
+ },
+ "CHEMBL850": {
+  "smiles": "C[C@@H]1CN(c2c(F)c(N)c3c(=O)c(C(=O)O)cn(C4CC4)c3c2F)C[C@H](C)N1",
+  "name": "SPARFLOXACIN",
+  "mw": 392.4,
+  "atc": [
+   "J01MA09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL853": {
+  "smiles": "Nc1ccn([C@H]2CC[C@@H](CO)O2)c(=O)n1",
+  "name": "ZALCITABINE",
+  "mw": 211.2,
+  "atc": [
+   "J05AF03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL44884": {
+  "smiles": "CC[C@@H](CO)NCCN[C@@H](CC)CO",
+  "name": "ETHAMBUTOL",
+  "mw": 204.3,
+  "atc": [
+   "J04AK02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL298470": {
+  "smiles": "COc1cc(C)c2c(Oc3cccc(C(F)(F)F)c3)c(OC)cc(NC(C)CCCN)c2n1",
+  "name": "TAFENOQUINE",
+  "mw": 463.5,
+  "atc": [
+   "P01BA07"
+  ],
+  "class": "P"
+ },
+ "CHEMBL880": {
+  "smiles": "CC(=O)OCC(CCn1cnc2cnc(N)nc21)COC(C)=O",
+  "name": "FAMCICLOVIR",
+  "mw": 321.3,
+  "atc": [
+   "J05AB09",
+   "S01AD07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL885": {
+  "smiles": "Nc1nc(=O)n([C@@H]2CS[C@H](CO)O2)cc1F",
+  "name": "EMTRICITABINE",
+  "mw": 247.2,
+  "atc": [
+   "J05AF09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL891": {
+  "smiles": "Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+  "name": "CLOXACILLIN",
+  "mw": 435.9,
+  "atc": [
+   "J01CF02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL893": {
+  "smiles": "Cc1onc(-c2c(Cl)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+  "name": "DICLOXACILLIN",
+  "mw": 470.3,
+  "atc": [
+   "J01CF01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL922": {
+  "smiles": "CC(C)(C)C(=O)OCOP(=O)(COCCn1cnc2c(N)ncnc21)OCOC(=O)C(C)(C)C",
+  "name": "ADEFOVIR DIPIVOXIL",
+  "mw": 501.5,
+  "atc": [
+   "J05AF08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL161": {
+  "smiles": "CO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(CSc3nc(=O)c(O)nn3C)CS[C@H]12)c1csc(N)n1",
+  "name": "CEFTRIAXONE",
+  "mw": 554.6,
+  "atc": [
+   "J01DD04",
+   "J01DD54"
+  ],
+  "class": "J"
+ },
+ "CHEMBL927": {
+  "smiles": "C=CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)/C(=N\\O)c3csc(N)n3)[C@H]2SC1",
+  "name": "CEFDINIR",
+  "mw": 395.4,
+  "atc": [
+   "J01DD15"
+  ],
+  "class": "J"
+ },
+ "CHEMBL163": {
+  "smiles": "CC(C)c1nc(CN(C)C(=O)N[C@H](C(=O)N[C@@H](Cc2ccccc2)C[C@H](O)[C@H](Cc2ccccc2)NC(=O)OCc2cncs2)C(C)C)cs1",
+  "name": "RITONAVIR",
+  "mw": 721.0,
+  "atc": [
+   "J05AE03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL959": {
+  "smiles": "CC(N)C12CC3CC(CC(C3)C1)C2",
+  "name": "RIMANTADINE",
+  "mw": 179.3,
+  "atc": [
+   "J05AC02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL964": {
+  "smiles": "CCN(CC)C(=S)SSC(=S)N(CC)CC",
+  "name": "DISULFIRAM",
+  "mw": 296.6,
+  "atc": [
+   "P03AA04",
+   "P03AA54",
+   "N07BB01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL64391": {
+  "smiles": "CCC(C)n1ncn(-c2ccc(N3CCN(c4ccc(OCC5COC(Cn6cncn6)(c6ccc(Cl)cc6Cl)O5)cc4)CC3)cc2)c1=O",
+  "name": "ITRACONAZOLE",
+  "mw": 705.6,
+  "atc": [
+   "J02AC02"
+  ],
+  "class": "J",
+  "reference_antifungal": true
+ },
+ "CHEMBL976": {
+  "smiles": "O=C(C1CCCCC1)N1CC(=O)N2CCc3ccccc3C2C1",
+  "name": "PRAZIQUANTEL",
+  "mw": 312.4,
+  "atc": [
+   "P02BA01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL65794": {
+  "smiles": "CO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)[O-])=C(C[n+]3cccc4c3CCC4)CS[C@H]12)c1csc(N)n1",
+  "name": "CEFPIROME",
+  "mw": 514.6,
+  "atc": [
+   "J01DE02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL991": {
+  "smiles": "Cc1cn([C@H]2C=C[C@@H](CO)O2)c(=O)[nH]c1=O",
+  "name": "STAVUDINE",
+  "mw": 224.2,
+  "atc": [
+   "J05AF04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL996": {
+  "smiles": "CO[C@@]1(NC(=O)Cc2cccs2)C(=O)N2C(C(=O)O)=C(COC(N)=O)CS[C@@H]21",
+  "name": "CEFOXITIN",
+  "mw": 427.5,
+  "atc": [
+   "J01DC01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL308954": {
+  "smiles": "Cc1cc(C#N)cc(C)c1Oc1nc(Nc2ccc(C#N)cc2)nc(N)c1Br",
+  "name": "ETRAVIRINE",
+  "mw": 435.3,
+  "atc": [
+   "J05AG04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL74632": {
+  "smiles": "CO[C@@]1(NC(=O)C(C(=O)O)c2ccc(O)cc2)C(=O)N2C(C(=O)O)=C(CSc3nnnn3C)CO[C@@H]21",
+  "name": "MOXALACTAM",
+  "mw": 520.5,
+  "atc": [
+   "J01DD06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL307261": {
+  "smiles": "C[C@H]1[C@@H](O)O[C@@H]2O[C@@]3(C)CC[C@H]4[C@H](C)CC[C@@H]1[C@@]24OO3",
+  "name": "ARTENIMOL",
+  "mw": 284.4,
+  "atc": [
+   "P01BE05"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1043": {
+  "smiles": "Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1",
+  "name": "DAPSONE",
+  "mw": 248.3,
+  "atc": [
+   "J04BA02",
+   "D10AX05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1082": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "AMOXICILLIN",
+  "mw": 365.4,
+  "atc": [
+   "J01CA04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1090": {
+  "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1O",
+  "name": "VIDARABINE",
+  "mw": 267.2,
+  "atc": [
+   "S01AD06",
+   "J05AB03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1107": {
+  "smiles": "CCCCN(CCCC)CCC(O)c1cc2c(Cl)cc(Cl)cc2c2cc(C(F)(F)F)ccc12",
+  "name": "HALOFANTRINE",
+  "mw": 500.4,
+  "atc": [
+   "P01BX01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1109": {
+  "smiles": "Nc1ccc(S(=O)(=O)Nc2ccnn2-c2ccccc2)cc1",
+  "name": "SULFAPHENAZOLE",
+  "mw": 314.4,
+  "atc": [
+   "J01ED08",
+   "S01AB05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1146": {
+  "smiles": "Cn1nnnc1SCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](O)c3ccccc3)[C@H]2SC1",
+  "name": "CEFAMANDOLE",
+  "mw": 462.5,
+  "atc": [
+   "J01DC03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1163": {
+  "smiles": "COC(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)[C@@H](O)CN(Cc1ccc(-c2ccccn2)cc1)NC(=O)[C@@H](NC(=O)OC)C(C)(C)C)C(C)(C)C",
+  "name": "ATAZANAVIR",
+  "mw": 704.9,
+  "atc": [
+   "J05AE08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1167": {
+  "smiles": "CN[C@@H]1[C@H](O)[C@H](NC)[C@H]2O[C@@]3(O)C(=O)C[C@@H](C)O[C@H]3O[C@@H]2[C@H]1O",
+  "name": "SPECTINOMYCIN",
+  "mw": 332.4,
+  "atc": [
+   "J01XX04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1169": {
+  "smiles": "Nc1ccc(C(=O)O)c(O)c1",
+  "name": "AMINOSALICYLIC ACID",
+  "mw": 153.1,
+  "atc": [
+   "J04AA01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1208": {
+  "smiles": "CCn1nc(C(=O)O)c(=O)c2cc3c(cc21)OCO3",
+  "name": "CINOXACIN",
+  "mw": 262.2,
+  "atc": [
+   "J01MB06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1214": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "CARBENICILLIN",
+  "mw": 378.4,
+  "atc": [
+   "J01CA03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1220": {
+  "smiles": "CCS(=O)(=O)CCn1c([N+](=O)[O-])cnc1C",
+  "name": "TINIDAZOLE",
+  "mw": 247.3,
+  "atc": [
+   "G01AF21",
+   "P01AB02",
+   "J01XD02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1229": {
+  "smiles": "CCOC(=O)C1=C[C@@H](OC(CC)CC)[C@H](NC(C)=O)[C@@H](N)C1",
+  "name": "OSELTAMIVIR",
+  "mw": 312.4,
+  "atc": [
+   "J05AH02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL139367": {
+  "smiles": "CCC(CC)[C@H](NC(C)=O)[C@@H]1[C@H](O)[C@@H](C(=O)O)C[C@H]1NC(=N)N",
+  "name": "PERAMIVIR ANHYDROUS",
+  "mw": 328.4,
+  "atc": [
+   "J05AH03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1239": {
+  "smiles": "O=C(OCc1ccccc1)c1ccccc1",
+  "name": "BENZYL BENZOATE",
+  "mw": 212.2,
+  "atc": [
+   "P03AX01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1292": {
+  "smiles": "CC(C)/N=c1\\cc2n(-c3ccc(Cl)cc3)c3ccccc3nc-2cc1Nc1ccc(Cl)cc1",
+  "name": "CLOFAZIMINE",
+  "mw": 473.4,
+  "atc": [
+   "J04BA01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1296": {
+  "smiles": "CN(C)CCn1nnnc1SCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)Cc3csc(N)n3)[C@H]2SC1",
+  "name": "CEFOTIAM",
+  "mw": 525.6,
+  "atc": [
+   "J01DC07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL170": {
+  "smiles": "C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@H](O)c1ccnc2ccc(OC)cc12",
+  "name": "QUININE",
+  "mw": 324.4,
+  "atc": [
+   "M09AA72",
+   "P01BC01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1323": {
+  "smiles": "CC(C)CN(C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CO[C@H]2OCC[C@H]21)S(=O)(=O)c1ccc(N)cc1",
+  "name": "DARUNAVIR",
+  "mw": 547.7,
+  "atc": [
+   "J05AE10"
+  ],
+  "class": "J"
+ },
+ "CHEMBL175691": {
+  "smiles": "Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1",
+  "name": "RILPIVIRINE",
+  "mw": 366.4,
+  "atc": [
+   "J05AG05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1349": {
+  "smiles": "CC(C)[C@H](N)C(=O)OCCOCn1cnc2c(=O)nc(N)[nH]c21",
+  "name": "VALACYCLOVIR",
+  "mw": 324.3,
+  "atc": [
+   "J05AB11"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1359": {
+  "smiles": "C[C@@H](O)[C@H]1C(=O)N2C(C(=O)O)=C(S[C@@H]3CN[C@H](C(=O)Nc4cccc(C(=O)O)c4)C3)[C@H](C)[C@H]12",
+  "name": "ERTAPENEM",
+  "mw": 475.5,
+  "atc": [
+   "J01DH03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL174": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "AMPICILLIN",
+  "mw": 349.4,
+  "atc": [
+   "J01CA01",
+   "J01CA51",
+   "S01AA19"
+  ],
+  "class": "J"
+ },
+ "CHEMBL361506": {
+  "smiles": "N=C(N)c1ccc(OCCCCCOc2ccc(C(=N)N)cc2)cc1.O=S(=O)(O)CCO.O=S(=O)(O)CCO",
+  "name": "PENTAMIDINE ISETHIONATE",
+  "mw": 340.4,
+  "atc": [
+   "P01CX01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL361497": {
+  "smiles": "C[C@H]1[C@H](OC(=O)CCC(=O)O)O[C@@H]2O[C@@]3(C)CC[C@H]4[C@H](C)CC[C@@H]1[C@@]24OO3",
+  "name": "ARTESUNATE",
+  "mw": 384.4,
+  "atc": [
+   "P01BE03"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1377": {
+  "smiles": "CC(C)NC(=N)NC(=N)Nc1ccc(Cl)cc1",
+  "name": "PROGUANIL",
+  "mw": 253.7,
+  "atc": [
+   "P01BB01",
+   "P01BB51"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1380": {
+  "smiles": "Nc1nc(NC2CC2)c2ncn([C@H]3C=C[C@@H](CO)C3)c2n1",
+  "name": "ABACAVIR",
+  "mw": 286.3,
+  "atc": [
+   "J05AF06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1384": {
+  "smiles": "NC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O[C@H]3O[C@H](CO)[C@@H](O)[C@H](N)[C@H]3O)[C@H](N)C[C@@H]2N)[C@H](O)[C@@H](O)[C@@H]1O",
+  "name": "KANAMYCIN",
+  "mw": 484.5,
+  "atc": [
+   "J01GB04",
+   "S01AA24",
+   "A07AA08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL177": {
+  "smiles": "NCC[C@H](O)C(=O)N[C@@H]1C[C@H](N)[C@@H](O[C@H]2O[C@H](CN)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@H]1O[C@H]1O[C@H](CO)[C@@H](O)[C@H](N)[C@H]1O",
+  "name": "AMIKACIN",
+  "mw": 585.6,
+  "atc": [
+   "S01AA21",
+   "D06AX12",
+   "J01GB06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1397": {
+  "smiles": "CC[C@@H]([C@H](C)O)n1ncn(-c2ccc(N3CCN(c4ccc(OC[C@@H]5CO[C@@](Cn6cncn6)(c6ccc(F)cc6F)C5)cc4)CC3)cc2)c1=O",
+  "name": "POSACONAZOLE",
+  "mw": 700.8,
+  "atc": [
+   "J02AC04"
+  ],
+  "class": "J",
+  "reference_antifungal": true
+ },
+ "CHEMBL372795": {
+  "smiles": "CN[C@@H]1[C@H](O[C@H]2[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@H](N=C(N)N)[C@@H](O)[C@@H]3N=C(N)N)O[C@@H](C)[C@]2(O)C=O)O[C@@H](CO)[C@H](O)[C@H]1O",
+  "name": "STREPTOMYCIN",
+  "mw": 581.6,
+  "atc": [
+   "J01GA01",
+   "A07AA04",
+   "A07AA54"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1401": {
+  "smiles": "CC(=O)Oc1ccccc1C(=O)Nc1ncc([N+](=O)[O-])s1",
+  "name": "NITAZOXANIDE",
+  "mw": 307.3,
+  "atc": [
+   "P01AX11"
+  ],
+  "class": "P"
+ },
+ "CHEMBL204656": {
+  "smiles": "COc1cc2c(cc1Cc1cccc(Cl)c1F)c(=O)c(C(=O)O)cn2[C@H](CO)C(C)C",
+  "name": "ELVITEGRAVIR",
+  "mw": 447.9,
+  "atc": [
+   "J05AJ02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL203321": {
+  "smiles": "CCCCCCCCCCCCCCCCOCCCOP(=O)(O)CO[C@H](CO)Cn1ccc(N)nc1=O",
+  "name": "BRINCIDOFOVIR",
+  "mw": 561.7,
+  "atc": [
+   "J05AB17"
+  ],
+  "class": "J"
+ },
+ "CHEMBL215303": {
+  "smiles": "C[C@H]1NCc2cc(-c3ccc4c(=O)c(C(=O)O)cn(C5CC5)c4c3OC(F)F)ccc21",
+  "name": "GARENOXACIN",
+  "mw": 426.4,
+  "atc": [
+   "J01MA19"
+  ],
+  "class": "J"
+ },
+ "CHEMBL218394": {
+  "smiles": "CC(C)(C)NC(=O)N[C@H](C(=O)N1C[C@H]2[C@@H]([C@H]1C(=O)NC(CC1CCC1)C(=O)C(N)=O)C2(C)C)C(C)(C)C",
+  "name": "BOCEPREVIR",
+  "mw": 519.7,
+  "atc": [
+   "J05AP03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL218650": {
+  "smiles": "C[C@]1(COc2ccc(N3CCC(Oc4ccc(OC(F)(F)F)cc4)CC3)cc2)Cn2cc([N+](=O)[O-])nc2O1",
+  "name": "DELAMANID",
+  "mw": 534.5,
+  "atc": [
+   "J04AK06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL182": {
+  "smiles": "Nc1nc2c(ncn2COC(CO)CO)c(=O)[nH]1",
+  "name": "GANCICLOVIR",
+  "mw": 255.2,
+  "atc": [
+   "S01AD09",
+   "J05AB06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL184": {
+  "smiles": "Nc1nc2c(ncn2COCCO)c(=O)[nH]1",
+  "name": "ACYCLOVIR",
+  "mw": 225.2,
+  "atc": [
+   "J05AB01",
+   "S01AD03",
+   "D06BB53",
+   "D06BB03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL374731": {
+  "smiles": "Cc1cn([C@@H]2C[C@@H](O)[C@H](CO)O2)c(=O)[nH]c1=O",
+  "name": "TELBIVUDINE",
+  "mw": 242.2,
+  "atc": [
+   "J05AF11"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1434": {
+  "smiles": "CN(C)c1ccc(O)c2c1C[C@H]1C[C@H]3[C@H](N(C)C)C(O)=C(C(N)=O)C(=O)[C@@]3(O)C(O)=C1C2=O",
+  "name": "MINOCYCLINE",
+  "mw": 457.5,
+  "atc": [
+   "A01AB23",
+   "D10AF07",
+   "J01AA08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1435": {
+  "smiles": "Cc1nnc(SCC2=C(C(=O)O)N3C(=O)[C@@H](NC(=O)Cn4cnnn4)[C@H]3SC2)s1",
+  "name": "CEFAZOLIN",
+  "mw": 454.5,
+  "atc": [
+   "J01DB04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1436": {
+  "smiles": "CO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(COC(N)=O)CS[C@H]12)c1ccco1",
+  "name": "CEFUROXIME",
+  "mw": 424.4,
+  "atc": [
+   "J01DC02",
+   "S01AA27"
+  ],
+  "class": "J"
+ },
+ "CHEMBL186": {
+  "smiles": "CO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)[O-])=C(C[N+]3(C)CCCC3)CS[C@H]12)c1csc(N)n1",
+  "name": "CEFEPIME",
+  "mw": 480.6,
+  "atc": [
+   "J01DE01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL374975": {
+  "smiles": "CC(=O)O[C@H]1C[C@@]2(C)[C@@H](C[C@@H](O)[C@H]3[C@@]4(C)CC[C@@H](O)[C@@H](C)[C@@H]4CC[C@@]32C)/C1=C(\\CCC=C(C)C)C(=O)O",
+  "name": "FUSIDIC ACID",
+  "mw": 516.7,
+  "atc": [
+   "J01XC01",
+   "S01AA13",
+   "D06AX01",
+   "D09AA02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL222559": {
+  "smiles": "CCC[C@@]1(CCc2ccccc2)CC(O)=C([C@H](CC)c2cccc(NS(=O)(=O)c3ccc(C(F)(F)F)cn3)c2)C(=O)O1",
+  "name": "TIPRANAVIR",
+  "mw": 602.7,
+  "atc": [
+   "J05AE09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL221722": {
+  "smiles": "NC(=O)c1nc(F)cnc1O",
+  "name": "FAVIPIRAVIR",
+  "mw": 157.1,
+  "atc": [
+   "J05AX27"
+  ],
+  "class": "J"
+ },
+ "CHEMBL222813": {
+  "smiles": "CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(C(=O)O)=C[C@@H]1NC(=N)N",
+  "name": "ZANAMIVIR",
+  "mw": 332.3,
+  "atc": [
+   "J05AH01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL376140": {
+  "smiles": "CN(C)c1cc(NC(=O)CNC(C)(C)C)c(O)c2c1C[C@H]1C[C@H]3[C@H](N(C)C)C(O)=C(C(N)=O)C(=O)[C@@]3(O)C(O)=C1C2=O",
+  "name": "TIGECYCLINE",
+  "mw": 585.7,
+  "atc": [
+   "J01AA12"
+  ],
+  "class": "J"
+ },
+ "CHEMBL376488": {
+  "smiles": "COc1nc2ccc(Br)cc2cc1[C@@H](c1ccccc1)[C@@](O)(CCN(C)C)c1cccc2ccccc12",
+  "name": "BEDAQUILINE",
+  "mw": 555.5,
+  "atc": [
+   "J04AK05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1440": {
+  "smiles": "CN(C)[C@@H]1C(O)=C(C(N)=O)C(=O)[C@@]2(O)C(O)=C3C(=O)c4c(O)cccc4[C@@](C)(O)[C@H]3C[C@@H]12",
+  "name": "TETRACYCLINE",
+  "mw": 444.4,
+  "atc": [
+   "D06AA04",
+   "S03AA02",
+   "S01AA09",
+   "S02AA08",
+   "A01AB13",
+   "J01AA07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1441": {
+  "smiles": "CCc1cc(C(N)=S)ccn1",
+  "name": "ETHIONAMIDE",
+  "mw": 166.2,
+  "atc": [
+   "J04AD03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1443": {
+  "smiles": "CCOc1ccc2ccccc2c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+  "name": "NAFCILLIN",
+  "mw": 414.5,
+  "atc": [
+   "J01CF06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL223228": {
+  "smiles": "O=C1Nc2ccc(Cl)cc2[C@@](C#CC2CC2)(C(F)(F)F)O1",
+  "name": "EFAVIRENZ",
+  "mw": 315.7,
+  "atc": [
+   "J05AG03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1447": {
+  "smiles": "CCC[C@@H]1C[C@@H](C(=O)N[C@@H]([C@H]2O[C@H](SC)[C@H](O)[C@@H](O)[C@H]2O)[C@@H](C)O)N(C)C1",
+  "name": "LINCOMYCIN",
+  "mw": 406.6,
+  "atc": [
+   "J01FF02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL227875": {
+  "smiles": "O=[N+]([O-])c1cn2c(n1)OC[C@@H](OCc1ccc(OC(F)(F)F)cc1)C2",
+  "name": "PRETOMANID",
+  "mw": 359.3,
+  "atc": [
+   "J04AK08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1448": {
+  "smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O",
+  "name": "NICLOSAMIDE",
+  "mw": 327.1,
+  "atc": [
+   "P02DA01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1449": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C(=O)O)c3ccsc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "TICARCILLIN",
+  "mw": 384.4,
+  "atc": [
+   "J01CA13"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1450": {
+  "smiles": "O=C1C(O)=C([C@H]2CC[C@H](c3ccc(Cl)cc3)CC2)C(=O)c2ccccc21",
+  "name": "ATOVAQUONE",
+  "mw": 366.8,
+  "atc": [
+   "P01AX06"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1460": {
+  "smiles": "O=c1[nH]cnc2c1ncn2[C@H]1CC[C@@H](CO)O1",
+  "name": "DIDANOSINE",
+  "mw": 236.2,
+  "atc": [
+   "J05AF02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1463": {
+  "smiles": "Nc1nc(=O)[nH]cc1F",
+  "name": "FLUCYTOSINE",
+  "mw": 129.1,
+  "atc": [
+   "J02AX01",
+   "D01AE21"
+  ],
+  "class": "J",
+  "reference_antifungal": true
+ },
+ "CHEMBL231813": {
+  "smiles": "CCC[C@H](NC(=O)[C@@H]1[C@H]2CCC[C@H]2CN1C(=O)[C@@H](NC(=O)[C@@H](NC(=O)c1cnccn1)C1CCCCC1)C(C)(C)C)C(=O)C(=O)NC1CC1",
+  "name": "TELAPREVIR",
+  "mw": 679.9,
+  "atc": [
+   "J05AP02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL437765": {
+  "smiles": "CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(O)c4c(O)c(cc(O)c4c3C2=O)NC(=O)/C(C)=C\\C=C\\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C",
+  "name": "RIFAMYCIN",
+  "mw": 697.8,
+  "atc": [
+   "S02AA12",
+   "A07AA13",
+   "J04AB03",
+   "D06AX15",
+   "S01AA16"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1483": {
+  "smiles": "CCCSc1ccc2[nH]c(NC(=O)OC)nc2c1",
+  "name": "ALBENDAZOLE",
+  "mw": 265.3,
+  "atc": [
+   "P02CA03"
+  ],
+  "class": "P"
+ },
+ "CHEMBL249837": {
+  "smiles": "C=C1c2cccc(O)c2C(=O)C2=C(O)[C@]3(O)C(=O)C(C(N)=O)=C(O)[C@@H](N(C)C)[C@@H]3[C@@H](O)[C@H]12",
+  "name": "METHACYCLINE",
+  "mw": 442.4,
+  "atc": [
+   "J01AA05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1517": {
+  "smiles": "CN(C)[C@@H]1C(O)=C(C(N)=O)C(=O)[C@@]2(O)C(O)=C3C(=O)c4c(O)cccc4[C@@](C)(O)[C@H]3[C@H](O)[C@@H]12",
+  "name": "OXYTETRACYCLINE",
+  "mw": 460.4,
+  "atc": [
+   "J01AA06",
+   "D06AA03",
+   "A01AB25",
+   "S01AA04",
+   "G01AA07",
+   "J01AA56"
+  ],
+  "class": "J"
+ },
+ "CHEMBL254316": {
+  "smiles": "Cc1nnc(C(=O)NC(C)(C)c2nc(C(=O)NCc3ccc(F)cc3)c(O)c(=O)n2C)o1",
+  "name": "RALTEGRAVIR",
+  "mw": 444.4,
+  "atc": [
+   "J05AJ01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1535": {
+  "smiles": "CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+  "name": "HYDROXYCHLOROQUINE",
+  "mw": 335.9,
+  "atc": [
+   "P01BA02"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1537": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](NC(=O)N3CCNC3=O)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "AZLOCILLIN",
+  "mw": 461.5,
+  "atc": [
+   "J01CA09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1538": {
+  "smiles": "CC(C)OC(=O)OCOP(=O)(CO[C@H](C)Cn1cnc2c(N)ncnc21)OCOC(=O)OC(C)C",
+  "name": "TENOFOVIR DISOPROXIL",
+  "mw": 519.5,
+  "atc": [
+   "J05AF07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1540": {
+  "smiles": "Nc1nc(O)c2ncn(CCC(CO)CO)c2n1",
+  "name": "PENCICLOVIR",
+  "mw": 253.3,
+  "atc": [
+   "J05AB13",
+   "D06BB06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1541": {
+  "smiles": "C=CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)/C(=N\\OCC(=O)O)c3csc(N)n3)[C@H]2SC1",
+  "name": "CEFIXIME",
+  "mw": 453.5,
+  "atc": [
+   "J01DD08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL256907": {
+  "smiles": "Cc1nnc(C(C)C)n1[C@H]1C[C@H]2CC[C@@H](C1)N2CC[C@H](NC(=O)C1CCC(F)(F)CC1)c1ccccc1",
+  "name": "MARAVIROC",
+  "mw": 513.7,
+  "atc": [
+   "J05AX09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL404520": {
+  "smiles": "CN(C)[C@@H]1C(O)=C(C(N)=O)C(=O)[C@@]2(O)C(O)=C3C(=O)c4c(O)ccc(Cl)c4[C@@](C)(O)[C@H]3C[C@@H]12",
+  "name": "CHLORTETRACYCLINE",
+  "mw": 478.9,
+  "atc": [
+   "D06AA02",
+   "J01AA03",
+   "S01AA02",
+   "A01AB21"
+  ],
+  "class": "J"
+ },
+ "CHEMBL501849": {
+  "smiles": "COc1ccc2c(O[C@@H]3C[C@H]4C(=O)N[C@]5(C(=O)NS(=O)(=O)C6CC6)C[C@H]5/C=C\\CCCCN(C)C(=O)[C@@H]4C3)cc(-c3nc(C(C)C)cs3)nc2c1C",
+  "name": "SIMEPREVIR",
+  "mw": 750.0,
+  "atc": [
+   "J05AP05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1572": {
+  "smiles": "CCN[C@@H]1C[C@H](N)[C@@H](O[C@H]2OC(CN)=CC[C@H]2N)[C@H](O)[C@H]1O[C@H]1OC[C@](C)(O)[C@H](NC)[C@H]1O",
+  "name": "NETILMICIN",
+  "mw": 475.6,
+  "atc": [
+   "J01GB07",
+   "S01AA23"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1583": {
+  "smiles": "CCOC(=O)OC(C)OC(=O)[C@@H]1N2C(=O)[C@@H](NC(=O)[C@H](N)c3ccccc3)[C@H]2SC1(C)C",
+  "name": "BACAMPICILLIN",
+  "mw": 465.5,
+  "atc": [
+   "J01CA06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1591": {
+  "smiles": "CN(C)[C@@H]1C(O)=C(C(N)=O)C(=O)[C@@]2(O)C(O)=C3C(=O)c4c(O)ccc(Cl)c4[C@@H](O)[C@H]3C[C@@H]12",
+  "name": "DEMECLOCYCLINE",
+  "mw": 464.9,
+  "atc": [
+   "D06AA01",
+   "J01AA01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1596": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)Oc3ccc4c(c3)CCC4)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "CARBENICILLIN INDANYL",
+  "mw": 494.6,
+  "atc": [
+   "J01CA05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1599": {
+  "smiles": "CC(=O)OCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)CSc3ccncc3)[C@H]2SC1",
+  "name": "CEPHAPIRIN",
+  "mw": 423.5,
+  "atc": [
+   "J01DB08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1601": {
+  "smiles": "O=C(O)C1=C(CSc2nnnn2CS(=O)(=O)O)CS[C@@H]2[C@H](NC(=O)[C@H](O)c3ccccc3)C(=O)N12",
+  "name": "CEFONICID",
+  "mw": 542.6,
+  "atc": [
+   "J01DC06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1604": {
+  "smiles": "CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](N)C3=CCC=CC3)[C@H]2SC1",
+  "name": "CEPHRADINE",
+  "mw": 349.4,
+  "atc": [
+   "J01DB09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1605": {
+  "smiles": "Nc1nc(/C(=C/CC(=O)O)C(=O)N[C@@H]2C(=O)N3C(C(=O)O)=CCS[C@H]23)cs1",
+  "name": "CEFTIBUTEN",
+  "mw": 410.4,
+  "atc": [
+   "J01DD14"
+  ],
+  "class": "J"
+ },
+ "CHEMBL474579": {
+  "smiles": "CO[C@@]1(NC(=O)C2SC(=C(C(N)=O)C(=O)O)S2)C(=O)N2C(C(=O)O)=C(CSc3nnnn3C)CS[C@@H]21",
+  "name": "CEFOTETAN",
+  "mw": 575.6,
+  "atc": [
+   "J01DC05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL491571": {
+  "smiles": "C[C@@H](O)[C@H]1C(=O)N2C(C(=O)O)=C(S[C@@H]3CN[C@H](CNS(N)(=O)=O)C3)[C@H](C)[C@H]12",
+  "name": "DORIPENEM",
+  "mw": 420.5,
+  "atc": [
+   "J01DH04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1643": {
+  "smiles": "NC(=O)c1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)n1",
+  "name": "RIBAVIRIN",
+  "mw": 244.2,
+  "atc": [
+   "J05AP01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1644": {
+  "smiles": "CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](N)c3ccc(O)cc3)[C@H]2SC1",
+  "name": "CEFADROXIL",
+  "mw": 363.4,
+  "atc": [
+   "J01DB05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL501122": {
+  "smiles": "CCO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)[O-])=C(Sc3nc(-c4cc[n+](C)cc4)cs3)CS[C@H]12)c1nsc(NP(=O)(O)O)n1",
+  "name": "CEFTAROLINE FOSAMIL",
+  "mw": 684.7,
+  "atc": [
+   "J01DI02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL498847": {
+  "smiles": "Cc1ncc([N+](=O)[O-])n1CC(C)O",
+  "name": "SECNIDAZOLE",
+  "mw": 185.2,
+  "atc": [
+   "P01AB07"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1664": {
+  "smiles": "CC(C)CN(C[C@@H](OP(=O)(O)O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CCOC1)S(=O)(=O)c1ccc(N)cc1",
+  "name": "FOSAMPRENAVIR",
+  "mw": 585.6,
+  "atc": [
+   "J05AE07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1672": {
+  "smiles": "COCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)/C(=N\\OC)c3csc(N)n3)[C@H]2SC1",
+  "name": "CEFPODOXIME",
+  "mw": 427.5,
+  "atc": [
+   "J01DD13"
+  ],
+  "class": "J"
+ },
+ "CHEMBL507674": {
+  "smiles": "CCN1CCN(C(=O)N[C@@H](C(=O)N[C@@H]2C(=O)N3C(C(=O)O)=C(CSc4nnnn4C)CS[C@H]23)c2ccc(O)cc2)C(=O)C1=O",
+  "name": "CEFOPERAZONE",
+  "mw": 645.7,
+  "atc": [
+   "J01DD12"
+  ],
+  "class": "J"
+ },
+ "CHEMBL515408": {
+  "smiles": "CC(C)Nc1nc2cc(Cl)c(Cl)cc2n1[C@H]1O[C@@H](CO)[C@H](O)[C@@H]1O",
+  "name": "MARIBAVIR",
+  "mw": 376.2,
+  "atc": [
+   "J05AX10"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1730": {
+  "smiles": "CO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(COC(C)=O)CS[C@H]12)c1csc(N)n1",
+  "name": "CEFOTAXIME",
+  "mw": 455.5,
+  "atc": [
+   "J01DD01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1731": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](NC(=O)N3CCN(S(C)(=O)=O)C3=O)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+  "name": "MEZLOCILLIN",
+  "mw": 539.6,
+  "atc": [
+   "J01CA10"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1741": {
+  "smiles": "CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(OC)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O",
+  "name": "CLARITHROMYCIN",
+  "mw": 748.0,
+  "atc": [
+   "J01FA09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL566534": {
+  "smiles": "CO[C@H]1O[C@@H]2O[C@@]3(C)CC[C@H]4[C@H](C)CC[C@@H]([C@H]1C)[C@@]24OO3",
+  "name": "ARTEMETHER",
+  "mw": 298.4,
+  "atc": [
+   "P01BE02"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1747": {
+  "smiles": "NC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O[C@H]3O[C@H](CO)[C@@H](O)[C@H](N)[C@H]3O)[C@H](N)C[C@@H]2N)[C@H](N)C[C@@H]1O",
+  "name": "TOBRAMYCIN",
+  "mw": 467.5,
+  "atc": [
+   "J01GB01",
+   "S01AA12"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1753": {
+  "smiles": "CCC[C@@H]1C[C@@H](C(=O)N[C@@H]([C@H]2O[C@H](SC)[C@H](O)[C@@H](O)[C@H]2O)[C@H](C)Cl)N(C)C1",
+  "name": "CLINDAMYCIN",
+  "mw": 425.0,
+  "atc": [
+   "G01AA10",
+   "D10AF01",
+   "J01FF01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1757": {
+  "smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O",
+  "name": "FOSFOMYCIN",
+  "mw": 138.1,
+  "atc": [
+   "S02AA17",
+   "J01XX01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1086440": {
+  "smiles": "CSc1nc2cc(Cl)c(Oc3cccc(Cl)c3Cl)cc2[nH]1",
+  "name": "TRICLABENDAZOLE",
+  "mw": 359.7,
+  "atc": [
+   "P02BX04"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1200359": {
+  "smiles": "COc1cnc(NS(=O)(=O)c2ccc(N)cc2)nc1",
+  "name": "SULFAMETER",
+  "mw": 280.3,
+  "atc": [
+   "J01ED04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1200468": {
+  "smiles": "CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC",
+  "name": "MALATHION",
+  "mw": 330.4,
+  "atc": [
+   "P03AX03"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1200544": {
+  "smiles": "CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](N)c3ccccc3)[C@H]2SC1.O",
+  "name": "CEPHALEXIN",
+  "mw": 347.4,
+  "atc": [
+   "J01DB01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1200580": {
+  "smiles": "O=S([O-])CNc1ccc(S(=O)(=O)c2ccc(NCS(=O)[O-])cc2)cc1.[Na+].[Na+]",
+  "name": "SULFOXONE SODIUM",
+  "mw": 404.5,
+  "atc": [
+   "J04BA03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1200610": {
+  "smiles": "N[C@@H](C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(Cl)CC[C@H]12)c1ccccc1.O",
+  "name": "LORACARBEF",
+  "mw": 349.8,
+  "atc": [
+   "J01DC08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1200699": {
+  "smiles": "C[C@H]1c2cccc(O)c2C(=O)C2=C(O)[C@]3(O)C(=O)C(C(N)=O)=C(O)[C@@H](N(C)C)[C@@H]3[C@@H](O)[C@@H]21.O",
+  "name": "DOXYCYCLINE",
+  "mw": 444.4,
+  "atc": [
+   "A01AB22",
+   "J01AA02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201018": {
+  "smiles": "N[C@@H](C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(Cl)CS[C@H]12)c1ccccc1.O",
+  "name": "CEFACLOR",
+  "mw": 367.8,
+  "atc": [
+   "J01DC04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201046": {
+  "smiles": "NCc1ccccc1CC(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(CSc3nnnn3CC(=O)O)CS[C@H]12",
+  "name": "CEFORANIDE",
+  "mw": 519.6,
+  "atc": [
+   "J01DC11"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201116": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](N3C(=O)[C@@H](c4ccccc4)NC3(C)C)C(=O)N2[C@H]1C(=O)O",
+  "name": "HETACILLIN",
+  "mw": 389.5,
+  "atc": [
+   "J01CA18"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201195": {
+  "smiles": "CO[C@@]1(NC(=O)CSCC#N)C(=O)N2C(C(=O)O)=C(CSc3nnnn3C)CS[C@@H]21",
+  "name": "CEFMETAZOLE",
+  "mw": 471.6,
+  "atc": [
+   "J01DC09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201204": {
+  "smiles": "Cc1cc(O)c(C(=O)N[C@@H](C(=O)N[C@@H]2C(=O)N3C(C(=O)O)=C(CSc4nnnn4C)CS[C@H]23)c2ccc(O)cc2)cn1",
+  "name": "CEFPIRAMIDE",
+  "mw": 612.6,
+  "atc": [
+   "J01DD11"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201224": {
+  "smiles": "CO/N=C(\\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(CSc3nnnn3C)CS[C@H]12)c1csc(N)n1",
+  "name": "CEFMENOXIME",
+  "mw": 511.6,
+  "atc": [
+   "S02AA18",
+   "J01DD05",
+   "S01AA31"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201270": {
+  "smiles": "C1N2CN3CN1CN(C2)C3",
+  "name": "METHENAMINE",
+  "mw": 140.2,
+  "atc": [
+   "J01XX05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1201303": {
+  "smiles": "Cc1cc(/C=C/c2ccc3cc(N(C)C)ccc3[n+]2C)c(C)n1-c1ccccc1",
+  "name": "PYRVINIUM",
+  "mw": 382.5,
+  "atc": [
+   "P02CX01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1201314": {
+  "smiles": "CC(C)[C@H](N)C(=O)OCC(CO)OCn1cnc2c(=O)[nH]c(N)nc21",
+  "name": "VALGANCICLOVIR",
+  "mw": 354.4,
+  "atc": [
+   "J05AB14"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1229211": {
+  "smiles": "C[C@@H]1CCO[C@H]2Cn3cc(C(=O)NCc4ccc(F)cc4F)c(=O)c(O)c3C(=O)N12",
+  "name": "DOLUTEGRAVIR",
+  "mw": 419.4,
+  "atc": [
+   "J05AJ03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1241951": {
+  "smiles": "COc1cccc(N2CCN(C3=Nc4c(F)cccc4[C@H](CC(=O)O)N3c3cc(C(F)(F)F)ccc3OC)CC2)c1",
+  "name": "LETERMOVIR",
+  "mw": 572.6,
+  "atc": [
+   "J05AX18"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1257051": {
+  "smiles": "Cn1nnc(-c2ccc(-c3ccc(N4C[C@H](CO)OC4=O)cc3F)cn2)n1",
+  "name": "TEDIZOLID",
+  "mw": 370.3,
+  "atc": [
+   "J01XX11"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1257073": {
+  "smiles": "O=C(NN1C(=O)[C@@H]2[C@@H]3C=C[C@@H]([C@H]4C[C@@H]34)[C@@H]2C1=O)c1ccc(C(F)(F)F)cc1",
+  "name": "TECOVIRIMAT",
+  "mw": 376.3,
+  "atc": [
+   "J05AX24"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1259059": {
+  "smiles": "CC(C)OC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](C)(F)[C@@H]1O)Oc1ccccc1",
+  "name": "SOFOSBUVIR",
+  "mw": 529.5,
+  "atc": [
+   "J05AP08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1449676": {
+  "smiles": "Cc1ncc([N+](=O)[O-])n1CC(O)CCl",
+  "name": "ORNIDAZOLE",
+  "mw": 219.6,
+  "atc": [
+   "G01AF06",
+   "P01AB03",
+   "J01XD03"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1525826": {
+  "smiles": "COc1nccnc1NS(=O)(=O)c1ccc(N)cc1",
+  "name": "SULFALENE",
+  "mw": 280.3,
+  "atc": [
+   "J01ED02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1626223": {
+  "smiles": "CN1CCCN=C1/C=C/c1cccs1",
+  "name": "PYRANTEL",
+  "mw": 206.3,
+  "atc": [
+   "P02CC01"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1628385": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O.CCN(CC)CCOC(=O)c1ccc(N)cc1",
+  "name": "PROCAINE BENZYLPENICILLIN",
+  "mw": 570.7,
+  "atc": [
+   "J01CE09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1631694": {
+  "smiles": "CSc1ccc(OCc2ncc([N+](=O)[O-])n2C)cc1",
+  "name": "FEXINIDAZOLE",
+  "mw": 279.3,
+  "atc": [
+   "P01CA03"
+  ],
+  "class": "P"
+ },
+ "CHEMBL1650559": {
+  "smiles": "CN[C@@H]1[C@@H](O)[C@@H](O[C@@H]2[C@@H](O)[C@H](O[C@H]3OC(CNCCO)=CC[C@H]3N)[C@@H](N)C[C@H]2NC(=O)[C@@H](O)CCN)OC[C@]1(C)O",
+  "name": "PLAZOMICIN",
+  "mw": 592.7,
+  "atc": [
+   "J01GB14"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1650818": {
+  "smiles": "CC(C)(C)C(=O)OCOC(=O)[C@@H]1N2C(=O)[C@@H](/N=C/N3CCCCCC3)[C@H]2SC1(C)C",
+  "name": "AMDINOCILLIN PIVOXIL",
+  "mw": 439.6,
+  "atc": [
+   "J01CA08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1652606": {
+  "smiles": "Cc1oc(=O)oc1COC(=O)N1CC[C@@H](N2CC/C(=C\\C3=C(C(=O)O)N4C(=O)[C@@H](NC(=O)/C(=N/O)c5nsc(N)n5)[C@H]4SC3)C2=O)C1",
+  "name": "CEFTOBIPROLE MEDOCARIL FREE ACID",
+  "mw": 690.7,
+  "atc": [
+   "J01DI01"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1689772": {
+  "smiles": "CN(C)c1cc(CNCC(C)(C)C)c(O)c2c1C[C@H]1C[C@H]3[C@H](N(C)C)C(O)=C(C(N)=O)C(=O)[C@@]3(O)C(O)=C1C2=O",
+  "name": "OMADACYCLINE",
+  "mw": 556.7,
+  "atc": [
+   "J01AA15"
+  ],
+  "class": "J"
+ },
+ "CHEMBL1951095": {
+  "smiles": "CN(C)[C@@H]1C(O)=C(C(N)=O)C(=O)[C@@]2(O)C(O)=C3C(=O)c4c(O)c(NC(=O)CN5CCCC5)cc(F)c4C[C@H]3C[C@@H]12",
+  "name": "ERAVACYCLINE",
+  "mw": 558.6,
+  "atc": [
+   "J01AA13"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2023898": {
+  "smiles": "COC(=O)N[C@H](C(=O)N1CCC[C@H]1c1ncc(-c2ccc(-c3ccc(-c4cnc([C@@H]5CCCN5C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]4)cc3)cc2)[nH]1)C(C)C",
+  "name": "DACLATASVIR",
+  "mw": 738.9,
+  "atc": [
+   "J05AP07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2096646": {
+  "smiles": "Nc1ccc(C(=O)[O-])c(O)c1.O.O.[Na+]",
+  "name": "AMINOSALICYLATE SODIUM",
+  "mw": 153.1,
+  "atc": [
+   "J04AA02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2103929": {
+  "smiles": "CN(C)[C@@H]1C(O)=C(C(=O)NCNCCCC[C@H](N)C(=O)O)C(=O)[C@@]2(O)C(O)=C3C(=O)c4c(O)cccc4[C@@](C)(O)[C@H]3C[C@@H]12",
+  "name": "LYMECYCLINE",
+  "mw": 602.6,
+  "atc": [
+   "J01AA04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2104415": {
+  "smiles": "CO/N=C1\\C[C@]2(C[C@@H]3C[C@@H](C/C=C(\\C)C[C@@H](C)/C=C/C=C4\\CO[C@@H]5[C@H](O)C(C)=C[C@@H](C(=O)O3)[C@]45O)O2)O[C@H](/C(C)=C/C(C)C)[C@H]1C",
+  "name": "MOXIDECTIN",
+  "mw": 639.8,
+  "atc": [
+   "P02CX03"
+  ],
+  "class": "P"
+ },
+ "CHEMBL2105637": {
+  "smiles": "Nc1nc(-n2cc(C(=O)O)c(=O)c3cc(F)c(N4CC(O)C4)c(Cl)c32)c(F)cc1F",
+  "name": "DELAFLOXACIN",
+  "mw": 440.8,
+  "atc": [
+   "J01MA23"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2105735": {
+  "smiles": "C=C[C@@H]1C[C@]1(NC(=O)[C@@H]1C[C@@H](Oc2ncc(OC)c3ccc(Cl)cc23)CN1C(=O)[C@@H](NC(=O)OC(C)(C)C)C(C)(C)C)C(=O)NS(=O)(=O)C1CC1",
+  "name": "ASUNAPREVIR",
+  "mw": 748.3,
+  "atc": [
+   "J05AP06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2107825": {
+  "smiles": "CC(C)OC(=O)[C@H](C)N[P@](=O)(CO[C@H](C)Cn1cnc2c(N)ncnc21)Oc1ccccc1",
+  "name": "TENOFOVIR ALAFENAMIDE",
+  "mw": 476.5,
+  "atc": [
+   "J05AF13"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2205807": {
+  "smiles": "Cc1ccc(-c2ccc(C)cn2)nc1",
+  "name": "ABAMETAPIR",
+  "mw": 184.2,
+  "atc": [
+   "P03AX07"
+  ],
+  "class": "P"
+ },
+ "CHEMBL2364608": {
+  "smiles": "Cn1c(Cn2ccc(C(F)(F)F)c(Oc3cc(Cl)cc(C#N)c3)c2=O)n[nH]c1=O",
+  "name": "DORAVIRINE",
+  "mw": 425.8,
+  "atc": [
+   "J05AG06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2364632": {
+  "smiles": "CON(C)Cc1ccc(O)c2c1C[C@H]1C[C@H]3[C@H](N(C)C)C(O)=C(C(N)=O)C(=O)[C@@]3(O)C(O)=C1C2=O",
+  "name": "SARECYCLINE",
+  "mw": 487.5,
+  "atc": [
+   "J01AA14"
+  ],
+  "class": "J"
+ },
+ "CHEMBL2403238": {
+  "smiles": "C[C@H]1CO[C@@H]2Cn3cc(C(=O)NCc4ccc(F)cc4F)c(=O)c(O)c3C(=O)N12",
+  "name": "CABOTEGRAVIR",
+  "mw": 405.4,
+  "atc": [
+   "J05AJ04"
+  ],
+  "class": "J"
+ },
+ "CHEMBL3137312": {
+  "smiles": "COc1c(-c2ccc3cc(NS(C)(=O)=O)ccc3c2)cc(-n2ccc(=O)[nH]c2=O)cc1C(C)(C)C",
+  "name": "DASABUVIR",
+  "mw": 493.6,
+  "atc": [
+   "J05AP09"
+  ],
+  "class": "J"
+ },
+ "CHEMBL3182343": {
+  "smiles": "CC(C)(C)C(=O)OCOC(=O)[C@@H]1N2C(=O)[C@@H](NC(=O)[C@H](N)c3ccccc3)[C@H]2SC1(C)C",
+  "name": "PIVAMPICILLIN",
+  "mw": 463.6,
+  "atc": [
+   "J01CA02"
+  ],
+  "class": "J"
+ },
+ "CHEMBL3291398": {
+  "smiles": "C=C[C@]1(C)C[C@@H](OC(=O)CS[C@@H]2CC[C@@H](N)C[C@H]2O)[C@]2(C)[C@H](C)CC[C@]3(CCC(=O)[C@H]32)[C@@H](C)[C@@H]1O",
+  "name": "LEFAMULIN",
+  "mw": 507.7,
+  "atc": [
+   "J01XX12"
+  ],
+  "class": "J"
+ },
+ "CHEMBL3301594": {
+  "smiles": "COc1cnc(-n2cnc(C)n2)c2c1c(C(=O)C(=O)N1CCN(C(=O)c3ccccc3)CC1)cn2COP(=O)(O)O",
+  "name": "FOSTEMSAVIR",
+  "mw": 583.5,
+  "atc": [
+   "J05AX29"
+  ],
+  "class": "J"
+ },
+ "CHEMBL3311228": {
+  "smiles": "O[C@@](Cn1cnnn1)(c1ccc(F)cc1F)C(F)(F)c1ccc(-c2ccc(OCC(F)(F)F)cc2)cn1",
+  "name": "OTESECONAZOLE",
+  "mw": 527.4,
+  "atc": [
+   "J02AC06"
+  ],
+  "class": "J"
+ },
+ "CHEMBL3989515": {
+  "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O.CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O.O.O.O.O.c1ccc(CNCCNCc2ccccc2)cc1",
+  "name": "PENICILLIN G BENZATHINE",
+  "mw": 334.4,
+  "atc": [
+   "J01CE08"
+  ],
+  "class": "J"
+ },
+ "CHEMBL4065616": {
+  "smiles": "CCC(CC)COC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@](C#N)(c2ccc3c(N)ncnn23)[C@H](O)[C@@H]1O)Oc1ccccc1",
+  "name": "REMDESIVIR",
+  "mw": 602.6,
+  "atc": [
+   "J05AB16"
+  ],
+  "class": "J"
+ },
+ "CHEMBL4297503": {
+  "smiles": "COC(=O)OCOc1c2n(ccc1=O)N([C@@H]1c3ccccc3SCc3c1ccc(F)c3F)[C@@H]1COCCN1C2=O",
+  "name": "BALOXAVIR MARBOXIL",
+  "mw": 571.6,
+  "atc": [
+   "J05AX25"
+  ],
+  "class": "J"
+ },
+ "CHEMBL4297513": {
+  "smiles": "CC(C)[C@@H](C)[C@@]1(C)CC[C@]2(C)[C@H]3CC[C@@H]4[C@@]5(COC[C@@]4(C)[C@@H](OC[C@](C)(N)C(C)(C)C)[C@H](n4ncnc4-c4ccncc4)C5)C3=CC[C@@]2(C)[C@@H]1C(=O)O",
+  "name": "IBREXAFUNGERP",
+  "mw": 730.0,
+  "atc": [
+   "J02AX07"
+  ],
+  "class": "J"
+ },
+ "CHEMBL4297592": {
+  "smiles": "Cc1cccc(C)c1N(CC(=O)Nc1ccc(-c2ncon2)cc1)C(=O)C1CCS(=O)(=O)CC1",
+  "name": "AMENAMEVIR",
+  "mw": 482.6,
+  "atc": [
+   "J05AX26"
+  ],
+  "class": "J"
+ },
+ "CHEMBL5314362": {
+  "smiles": "C=C1[C@H](CO)[C@@H](O)C[C@@H]1n1cnc2c(=O)[nH]c(N)nc21.O",
+  "name": "ENTECAVIR",
+  "mw": 277.3,
+  "atc": [
+   "J05AF10"
+  ],
+  "class": "J"
+ },
+ "CHEMBL5314373": {
+  "smiles": "C/C=C/C1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](N)c3ccc(O)cc3)[C@H]2SC1.O",
+  "name": "CEFPROZIL, (E)-",
+  "mw": 389.4,
+  "atc": [
+   "J01DC10"
+  ],
+  "class": "J"
+ },
+ "CHEMBL5314375": {
+  "smiles": "Nc1ccn(C[C@@H](CO)OCP(=O)(O)O)c(=O)n1.O.O",
+  "name": "CIDOFOVIR",
+  "mw": 279.2,
+  "atc": [
+   "J05AB12"
+  ],
+  "class": "J"
+ },
+ "CHEMBL5315124": {
+  "smiles": "C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23.C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23.O",
+  "name": "LEVOFLOXACIN",
+  "mw": 361.4,
+  "atc": [
+   "J01MA12",
+   "S01AE05"
+  ],
+  "class": "J"
+ },
+ "CHEMBL157101": {
+  "smiles": "CC(=O)N1CCN(c2ccc(OCC3COC(Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1",
+  "name": "KETOCONAZOLE",
+  "mw": "531.44",
+  "atc": [],
+  "class": "REF",
+  "reference_antifungal": true
+ },
+ "CHEMBL267345": {
+  "smiles": "C[C@@H]1[C@H](O)[C@@H](C)/C=C/C=C/C=C/C=C/C=C/C=C/C=C/[C@H](O[C@@H]2O[C@H](C)[C@@H](O)[C@H](N)[C@@H]2O)C[C@@H]2O[C@](O)(C[C@@H](O)C[C@@H](O)[C@H](O)CC[C@@H](O)C[C@@H](O)CC(=O)O[C@H]1C)C[C@H](O)[C@H]2C(=O)O",
+  "name": "AMPHOTERICIN B",
+  "mw": "924.09",
+  "atc": [],
+  "class": "REF",
+  "reference_antifungal": true
+ },
+ "CHEMBL1630575": {
+  "smiles": "CC[C@H](C)C[C@H](C)CCCCCCCCC(=O)N[C@H]1C[C@@H](O)[C@@H](NCCN)NC(=O)[C@@H]2[C@@H](O)CCN2C(=O)[C@H]([C@H](O)CCN)NC(=O)[C@H]([C@H](O)[C@@H](O)c2ccc(O)cc2)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@H]([C@@H](C)O)NC1=O",
+  "name": "CASPOFUNGIN",
+  "mw": "1093.33",
+  "atc": [],
+  "class": "REF",
+  "reference_antifungal": true
+ },
+ "CHEMBL409153": {
+  "smiles": "C[C@@H](c1nc(-c2ccc(C#N)cc2)cs1)[C@](O)(Cn1cncn1)c1cc(F)ccc1F",
+  "name": "ISAVUCONAZOLE",
+  "mw": "437.48",
+  "atc": [],
+  "class": "REF",
+  "reference_antifungal": true
+ },
+ "CHEMBL4297591": {
+  "smiles": "Nc1c(-c2cc(Cc3ccc(COc4ccccn4)cc3)no2)ccc[n+]1COP(=O)([O-])O",
+  "name": "FOSMANOGEPIX",
+  "mw": "468.41",
+  "atc": [],
+  "class": "REF",
+  "reference_antifungal": true
+ }
+}

@@ -1,0 +1,514 @@
+[
+ {
+  "reaction": "r107",
+  "name": "B-ketoacyl-ACP synthase (c10,0), fatty a",
+  "verdict": "AND_EVIDENCE",
+  "n_genes": 7,
+  "n_unmapped": 3,
+  "orthologs": {
+   "KXX73897.1": "YER061C",
+   "KXX75469.1": "YKL192C",
+   "KXX77070.1": "YKL055C",
+   "KXX79135.1": "YNR016C"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": [
+   [
+    "r_2142",
+    "YER061C and YKL192C",
+    "YER061C",
+    [
+     "YKL192C"
+    ]
+   ],
+   [
+    "r_2143",
+    "YER061C and YKL192C",
+    "YER061C",
+    [
+     "YKL192C"
+    ]
+   ],
+   [
+    "r_2144",
+    "YER061C and YKL192C",
+    "YER061C",
+    [
+     "YKL192C"
+    ]
+   ]
+  ]
+ },
+ {
+  "reaction": "r1217",
+  "name": "UDP-D-galactose dehydrogenase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 4,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX73746.1": "YDL168W",
+   "KXX75882.1": "YNL331C",
+   "KXX81839.1": "YMR318C",
+   "KXX82886.1": "YHR104W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r855",
+  "name": "IPC synthase, mannosyl diphosphorylinosi",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 3,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX73794.1": "YLL031C",
+   "KXX77117.1": "YKL165C",
+   "KXX77301.1": "YKL004W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r858",
+  "name": "Galactosyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 4,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r859",
+  "name": "Galactosyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 4,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r860",
+  "name": "Galactosyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 4,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r867",
+  "name": "Prenyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX76508.1": "YPL069C",
+   "KXX78749.1": "YJL167W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r868",
+  "name": "Farnesyl diphosphate synthetase (FPP syn",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX76508.1": "YPL069C",
+   "KXX78749.1": "YJL167W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r898",
+  "name": "lipid galactosyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 4,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r32c",
+  "name": "Aconitate hydratase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX78256.1": "YLR304C",
+   "KXX80559.1": "YJL200C"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r33c",
+  "name": "Aconitate hydratase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX78256.1": "YLR304C",
+   "KXX80559.1": "YJL200C"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2127",
+  "name": "Biotin sulfoxide reductase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX73582.1": "YDR297W",
+   "KXX73832.1": "YMR272C"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2128",
+  "name": "Biotin sulfoxide reductase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX73582.1": "YDR297W",
+   "KXX73832.1": "YMR272C"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2337",
+  "name": "Lipase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 9,
+  "n_unmapped": 4,
+  "orthologs": {
+   "KXX75348.1": "YKL140W",
+   "KXX77156.1": "YDL052C",
+   "KXX77892.1": "YDR058C",
+   "KXX79703.1": "YKR089C",
+   "KXX81094.1": "YCR068W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2363",
+  "name": "Hydroquinone oxygenase",
+  "verdict": "AND_EVIDENCE",
+  "n_genes": 5,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX76837.1": "YOL096C",
+   "KXX78712.1": "YGR255C",
+   "KXX80898.1": "YDR204W",
+   "KXX81992.1": "YOR125C",
+   "KXX83444.1": "YML110C"
+  },
+  "shared_yeast_reactions": [
+   "r_0021",
+   "r_0022",
+   "r_0532",
+   "r_0963"
+  ],
+  "and_evidence": [
+   [
+    "r_0021",
+    "YDR204W and YGR255C and YLR201C and YML110C and YOL096C and YOR125C",
+    "YOL096C",
+    [
+     "YGR255C",
+     "YDR204W",
+     "YOR125C",
+     "YML110C"
+    ]
+   ],
+   [
+    "r_0022",
+    "YDR204W and YGR255C and YLR201C and YML110C and YOL096C and YOR125C",
+    "YOL096C",
+    [
+     "YGR255C",
+     "YDR204W",
+     "YOR125C",
+     "YML110C"
+    ]
+   ],
+   [
+    "r_0532",
+    "YDR204W and YGR255C and YLR201C and YML110C and YOL096C and YOR125C",
+    "YOL096C",
+    [
+     "YGR255C",
+     "YDR204W",
+     "YOR125C",
+     "YML110C"
+    ]
+   ]
+  ]
+ },
+ {
+  "reaction": "r2379",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2500",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2501",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2502",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2503",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2504",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2505",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2506",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2507",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2508",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2509",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2510",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2511",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2584",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2600",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2603",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2665",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ },
+ {
+  "reaction": "r2667",
+  "name": "Carnitine O-acetyltransferase",
+  "verdict": "DIFFERENT_REACTIONS",
+  "n_genes": 2,
+  "n_unmapped": 0,
+  "orthologs": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  },
+  "shared_yeast_reactions": [],
+  "and_evidence": []
+ }
+]

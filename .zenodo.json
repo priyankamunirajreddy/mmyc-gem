@@ -1,0 +1,47 @@
+{
+  "title": "iMM776: a genome-scale metabolic model of Madurella mycetomatis with metabolism-derived antifungal target prioritisation",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "M R, Priyanka",
+      "affiliation": "Department of Biotechnology, Dayananda Sagar College of Engineering, Bengaluru, India"
+    }
+  ],
+  "description": "<p>The first genome-scale metabolic reconstruction of <i>Madurella mycetomatis</i>, the principal agent of eumycetoma, a World Health Organization neglected tropical disease.</p><p>The model <b>iMM776</b> contains 2045 reactions, 1817 metabolites and 779 genes across seven compartments, and grows on a defined minimal medium. It was built from the annotated genome of strain mm55 (GenBank GCA_001275765.2) by orthology to the <i>Aspergillus niger</i> model iJB1325.</p><p>Single-gene deletion predicts 161 essential genes. Against experimental deletion phenotypes transferred from <i>Saccharomyces cerevisiae</i> orthologues the predictions are enriched 1.98-fold for true essentiality (precision 0.467 against a 0.236 base rate, n = 466, Fisher exact p = 2.78 &times; 10<sup>-5</sup>), and the model independently recovers five enzymes targeted by existing antifungal drugs.</p><p>Removing genes with a close human orthologue leaves 108 candidate targets. Three are also detected by published proteomics of grains recovered from infected tissue: cobalamin-independent methionine synthase, aspartate-semialdehyde dehydrogenase and isocitrate lyase.</p><p>This deposit also contains a corrected gene model for aspartate-semialdehyde dehydrogenase, whose public annotation is truncated at a scaffold edge; a reproducible AutoDock Vina pipeline with pockets defined from curated active sites; and a virtual screen of 217 approved anti-infective compounds that returned no nominated hit, reported together with the three analyses that explain why.</p><p>Known limitation: the biomass objective function is carried over from <i>A. niger</i>, since no measured macromolecular composition exists for this organism. Essentiality calls were tested for robustness to perturbed biomass coefficients.</p>",
+  "keywords": [
+    "eumycetoma",
+    "mycetoma",
+    "Madurella mycetomatis",
+    "neglected tropical disease",
+    "genome-scale metabolic model",
+    "flux balance analysis",
+    "constraint-based modelling",
+    "antifungal target identification",
+    "systems biology",
+    "cobrapy",
+    "molecular docking"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/priyankamunirajreddy/mmyc-gem",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "GCA_001275765.2",
+      "relation": "isDerivedFrom",
+      "scheme": "other"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Madurella mycetomatis",
+      "identifier": "https://identifiers.org/taxonomy:100816",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "isocitrate lyase": {
+  "n": 26,
+  "mean_diff": -0.404,
+  "mean_abs": 0.606,
+  "max_abs": 1.852,
+  "spearman": 0.572,
+  "top10_overlap": 5
+ },
+ "methionine synthase": {
+  "n": 26,
+  "mean_diff": -0.428,
+  "mean_abs": 0.791,
+  "max_abs": 6.139,
+  "spearman": 0.729,
+  "top10_overlap": 8
+ }
+}

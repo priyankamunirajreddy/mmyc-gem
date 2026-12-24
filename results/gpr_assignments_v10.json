@@ -1,0 +1,120 @@
+{
+ "assignments": {
+  "r353": {
+   "name": "Homoisocitrate dehydrogenase",
+   "template_gpr": "An15g02490",
+   "new_gpr": "KXX79781.1"
+  },
+  "r562": {
+   "name": "[ACP]acetyltransferase",
+   "template_gpr": "An12g01990",
+   "new_gpr": "KXX77519.1"
+  },
+  "r567": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r572": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r577": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r582": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r587": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r592": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r602": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r612": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r622": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980 and An12g01990",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r1224": {
+   "name": "[ACP]acetyltransferase",
+   "template_gpr": "An12g01990",
+   "new_gpr": "KXX77519.1"
+  },
+  "r1229": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r1234": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r1239": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r1244": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r1249": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r1254": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r1259": {
+   "name": "Fatty-acid synthase",
+   "template_gpr": "An08g10930 and An09g02010 and An12g01980",
+   "new_gpr": "KXX77518.1 and KXX77519.1"
+  },
+  "r831": {
+   "name": "3-dehydrosphinganine reductase",
+   "template_gpr": "An01g06830",
+   "new_gpr": "KXX73151.1"
+  },
+  "r834": {
+   "name": "3-dehydrosphinganine reductase",
+   "template_gpr": "An01g06830",
+   "new_gpr": "KXX73151.1"
+  },
+  "r837": {
+   "name": "3-dehydrosphinganine reductase",
+   "template_gpr": "An01g06830",
+   "new_gpr": "KXX73151.1"
+  }
+ },
+ "evidence": {
+  "KXX77518.1": "annotated FAS subunit alpha (1862 aa); 3 A. niger FAS genes map to it",
+  "KXX77519.1": "annotated FAS subunit beta (2123 aa)",
+  "KXX73151.1": "annotation agrees independently (3-ketodihydrosphingosine reductase)",
+  "KXX79781.1": "NAD-isocitrate dehydrogenase family, homologous to homoisocitrate dehydrogenase"
+ }
+}

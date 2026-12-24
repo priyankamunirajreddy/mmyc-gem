@@ -1,0 +1,65 @@
+{
+  "name": "mmyc-gem",
+  "description": "Genome-scale metabolic model of Madurella mycetomatis (eumycetoma, a WHO neglected tropical disease) with a reproducible pipeline for reconstruction by orthology, flux balance analysis, gene essentiality prediction, human-orthologue filtering and structure-based screening of candidate antifungal targets.",
+  "homepage": "https://github.com/priyankamunirajreddy/mmyc-gem",
+  "toolType": ["Script", "Workflow"],
+  "topic": [
+    {"uri": "http://edamontology.org/topic_3314", "term": "Chemistry"},
+    {"uri": "http://edamontology.org/topic_2259", "term": "Systems biology"},
+    {"uri": "http://edamontology.org/topic_3307", "term": "Computational biology"},
+    {"uri": "http://edamontology.org/topic_0621", "term": "Model organisms"},
+    {"uri": "http://edamontology.org/topic_0199", "term": "Genetic variation"}
+  ],
+  "function": [
+    {
+      "operation": [
+        {"uri": "http://edamontology.org/operation_3660", "term": "Metabolic network modelling"}
+      ],
+      "input": [
+        {"data": {"uri": "http://edamontology.org/data_2976", "term": "Protein sequence"},
+         "format": [{"uri": "http://edamontology.org/format_1929", "term": "FASTA"}]}
+      ],
+      "output": [
+        {"data": {"uri": "http://edamontology.org/data_2600", "term": "Pathway or network"},
+         "format": [{"uri": "http://edamontology.org/format_2585", "term": "SBML"}]}
+      ],
+      "note": "Reconstructs a genome-scale metabolic model by orthology to a template model and gap-fills it to restore growth."
+    },
+    {
+      "operation": [
+        {"uri": "http://edamontology.org/operation_0224", "term": "Query and retrieval"}
+      ],
+      "output": [
+        {"data": {"uri": "http://edamontology.org/data_1176", "term": "GO concept ID"},
+         "format": [{"uri": "http://edamontology.org/format_3475", "term": "TSV"}]}
+      ],
+      "note": "Predicts essential genes by single and double gene deletion, filters them against the human proteome, and ranks candidate drug targets."
+    }
+  ],
+  "language": ["Python", "Shell"],
+  "license": "MIT",
+  "collectionID": ["Neglected tropical diseases"],
+  "maturity": "Emerging",
+  "cost": "Free of charge",
+  "accessibility": "Open access",
+  "operatingSystem": ["Linux", "Windows", "Mac"],
+  "credit": [
+    {
+      "name": "Priyanka M R",
+      "email": "priyankamunirajreddy@gmail.com",
+      "typeRole": ["Developer", "Maintainer"]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://github.com/priyankamunirajreddy/mmyc-gem/archive/refs/heads/main.zip",
+      "type": "Source code"
+    }
+  ],
+  "documentation": [
+    {
+      "url": "https://github.com/priyankamunirajreddy/mmyc-gem#readme",
+      "type": ["General"]
+    }
+  ]
+}

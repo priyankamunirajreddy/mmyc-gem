@@ -1,0 +1,62 @@
+{
+ "icl_A0A175VZY6": {
+  "pdb": "AF-A0A175VZY6-F1-v6.pdb",
+  "center": [
+   -2.56,
+   -3.29,
+   -5.38
+  ],
+  "size": [
+   24.4,
+   25.5,
+   22.7
+  ],
+  "residues": [
+   106,
+   107,
+   108,
+   177,
+   215,
+   216,
+   217,
+   252,
+   434,
+   435,
+   436,
+   437,
+   438,
+   468
+  ],
+  "pocket_mean_plddt": 93.3,
+  "size_note": "pocket residue span + 6 A; tightened from [28.4, 29.5, 26.7]"
+ },
+ "metE_A0A175VRB1": {
+  "pdb": "AF-A0A175VRB1-F1-v6.pdb",
+  "center": [
+   10.93,
+   5.38,
+   -6.87
+  ],
+  "size": [
+   26,
+   24.2,
+   22.1
+  ],
+  "residues": [
+   441,
+   442,
+   443,
+   525,
+   571,
+   609,
+   652,
+   654,
+   676,
+   705,
+   737
+  ],
+  "pocket_mean_plddt": 92.9,
+  "note": "tightened to residues within 14 A of catalytic His705; the full annotated set spans two subsites",
+  "size_note": "pocket residue span + 6 A; tightened from [28.9, 26.2, 24.1]"
+ }
+}

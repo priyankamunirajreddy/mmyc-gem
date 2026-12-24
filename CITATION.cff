@@ -1,27 +1,43 @@
 cff-version: 1.2.0
 title: >-
-  mmyc-gem: genome-scale metabolic model of Madurella mycetomatis and
-  metabolism-derived antifungal target prioritisation
-message: If you use this software or model, please cite it as below.
+  iMM776: a genome-scale metabolic model of Madurella mycetomatis
+  with metabolism-derived antifungal target prioritisation
+message: If you use this model, software or data, please cite it as below.
 type: software
 authors:
-  - given-names: Priyanka
-    family-names: M R
-    affiliation: Dayananda Sagar College of Engineering, Bengaluru, India
+  - family-names: "M R"
+    given-names: Priyanka
+    email: priyankamunirajreddy@gmail.com
+    affiliation: >-
+      Department of Biotechnology, Dayananda Sagar College of
+      Engineering, Bengaluru, India
 repository-code: https://github.com/priyankamunirajreddy/mmyc-gem
-license: MIT
+abstract: >-
+  The first genome-scale metabolic reconstruction of Madurella
+  mycetomatis, the principal agent of eumycetoma, a WHO neglected
+  tropical disease. The model contains 2045 reactions, 1817
+  metabolites and 779 genes across seven compartments and grows on a
+  defined minimal medium. Single-gene deletion predicts 161 essential
+  genes; predictions are enriched 1.98-fold for true essentiality
+  against experimental deletion phenotypes transferred from
+  Saccharomyces cerevisiae orthologues (Fisher exact p = 2.78e-5) and
+  recover five enzymes targeted by existing antifungals. Removing
+  genes with a close human orthologue leaves 108 candidate targets,
+  three of which are also detected by published proteomics of grains
+  recovered from infected tissue. The repository additionally contains
+  a corrected gene model for aspartate-semialdehyde dehydrogenase, a
+  reproducible docking pipeline, and a virtual screen of 217 approved
+  anti-infectives that returned no nominated hit.
 keywords:
-  - genome-scale metabolic model
-  - flux balance analysis
-  - Madurella mycetomatis
   - eumycetoma
   - mycetoma
+  - Madurella mycetomatis
   - neglected tropical disease
-  - drug target prediction
+  - genome-scale metabolic model
+  - flux balance analysis
   - constraint-based modelling
-abstract: >-
-  Reconstruction, curation and analysis of a genome-scale metabolic model of
-  Madurella mycetomatis, the principal causative agent of eumycetoma, used to
-  prioritise antifungal targets by gene and reaction essentiality with
-  filtering against human orthologues. All predictions are computational and
-  are not experimentally validated.
+  - antifungal target identification
+  - cobrapy
+license: MIT
+version: 1.0.0
+date-released: "2026-12-24"

@@ -1,0 +1,14 @@
+{
+ "r107": {
+  "name": "B-ketoacyl-ACP synthase (c10,0), fatty acyl CoA synthase",
+  "old": "KXX73897.1 or KXX75469.1 or KXX77070.1 or KXX77914.1 or KXX78358.1 or KXX79135.1 or KXX79927.1",
+  "new": "KXX73897.1 and KXX75469.1 and KXX77070.1 and KXX77914.1 and KXX78358.1 and KXX79135.1 and KXX79927.1",
+  "evidence": "yeast-GEM places these orthologues in one AND complex"
+ },
+ "r2363": {
+  "name": "Hydroquinone oxygenase",
+  "old": "KXX76837.1 or KXX78712.1 or KXX80898.1 or KXX81992.1 or KXX83444.1",
+  "new": "KXX76837.1 and KXX78712.1 and KXX80898.1 and KXX81992.1 and KXX83444.1",
+  "evidence": "yeast-GEM places these orthologues in one AND complex"
+ }
+}

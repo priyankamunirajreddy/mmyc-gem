@@ -1,0 +1,9 @@
+{
+ "model_genes": 779,
+ "candidates": 108,
+ "grain_in_model": 32,
+ "observed": 3,
+ "expected": 4.44,
+ "hypergeom_p": 0.8454,
+ "permutation_p": 0.8458
+}

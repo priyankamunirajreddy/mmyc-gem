@@ -1,0 +1,1730 @@
+[
+ {
+  "id": "CHEMBL21",
+  "name": "SULFANILAMIDE",
+  "heavy_atoms": 11,
+  "score": -7.552,
+  "residual": -2.401,
+  "z": -2.73
+ },
+ {
+  "id": "CHEMBL1257073",
+  "name": "TECOVIRIMAT",
+  "heavy_atoms": 27,
+  "score": -7.528,
+  "residual": -2.125,
+  "z": -2.42
+ },
+ {
+  "id": "CHEMBL1169",
+  "name": "AMINOSALICYLIC ACID",
+  "heavy_atoms": 11,
+  "score": -7.173,
+  "residual": -2.022,
+  "z": -2.3
+ },
+ {
+  "id": "CHEMBL1450",
+  "name": "ATOVAQUONE",
+  "heavy_atoms": 26,
+  "score": -7.381,
+  "residual": -1.994,
+  "z": -2.27
+ },
+ {
+  "id": "CHEMBL114",
+  "name": "SAQUINAVIR",
+  "heavy_atoms": 49,
+  "score": -7.661,
+  "residual": -1.912,
+  "z": -2.18
+ },
+ {
+  "id": "CHEMBL221722",
+  "name": "FAVIPIRAVIR",
+  "heavy_atoms": 11,
+  "score": -7.017,
+  "residual": -1.866,
+  "z": -2.12
+ },
+ {
+  "id": "CHEMBL64",
+  "name": "ISONIAZID",
+  "heavy_atoms": 10,
+  "score": -6.985,
+  "residual": -1.849,
+  "z": -2.1
+ },
+ {
+  "id": "CHEMBL1397",
+  "name": "POSACONAZOLE",
+  "heavy_atoms": 51,
+  "score": -7.556,
+  "residual": -1.776,
+  "z": -2.02
+ },
+ {
+  "id": "CHEMBL1201303",
+  "name": "PYRVINIUM",
+  "heavy_atoms": 29,
+  "score": -7.161,
+  "residual": -1.727,
+  "z": -1.96
+ },
+ {
+  "id": "CHEMBL2403238",
+  "name": "CABOTEGRAVIR",
+  "heavy_atoms": 29,
+  "score": -7.021,
+  "residual": -1.587,
+  "z": -1.81
+ },
+ {
+  "id": "CHEMBL218650",
+  "name": "DELAMANID",
+  "heavy_atoms": 38,
+  "score": -7.086,
+  "residual": -1.51,
+  "z": -1.72
+ },
+ {
+  "id": "CHEMBL1201116",
+  "name": "HETACILLIN",
+  "heavy_atoms": 27,
+  "score": -6.858,
+  "residual": -1.455,
+  "z": -1.66
+ },
+ {
+  "id": "CHEMBL830",
+  "name": "EFLORNITHINE",
+  "heavy_atoms": 12,
+  "score": -6.622,
+  "residual": -1.455,
+  "z": -1.66
+ },
+ {
+  "id": "CHEMBL976",
+  "name": "PRAZIQUANTEL",
+  "heavy_atoms": 23,
+  "score": -6.749,
+  "residual": -1.409,
+  "z": -1.6
+ },
+ {
+  "id": "CHEMBL1229211",
+  "name": "DOLUTEGRAVIR",
+  "heavy_atoms": 30,
+  "score": -6.796,
+  "residual": -1.346,
+  "z": -1.53
+ },
+ {
+  "id": "CHEMBL1596",
+  "name": "CARBENICILLIN INDANYL",
+  "heavy_atoms": 35,
+  "score": -6.806,
+  "residual": -1.277,
+  "z": -1.45
+ },
+ {
+  "id": "CHEMBL3311228",
+  "name": "OTESECONAZOLE",
+  "heavy_atoms": 37,
+  "score": -6.827,
+  "residual": -1.267,
+  "z": -1.44
+ },
+ {
+  "id": "CHEMBL1448",
+  "name": "NICLOSAMIDE",
+  "heavy_atoms": 21,
+  "score": -6.503,
+  "residual": -1.194,
+  "z": -1.36
+ },
+ {
+  "id": "CHEMBL685",
+  "name": "MEBENDAZOLE",
+  "heavy_atoms": 22,
+  "score": -6.505,
+  "residual": -1.181,
+  "z": -1.34
+ },
+ {
+  "id": "CHEMBL256907",
+  "name": "MARAVIROC",
+  "heavy_atoms": 37,
+  "score": -6.622,
+  "residual": -1.062,
+  "z": -1.21
+ },
+ {
+  "id": "CHEMBL222559",
+  "name": "TIPRANAVIR",
+  "heavy_atoms": 42,
+  "score": -6.697,
+  "residual": -1.058,
+  "z": -1.2
+ },
+ {
+  "id": "CHEMBL1443",
+  "name": "NAFCILLIN",
+  "heavy_atoms": 29,
+  "score": -6.482,
+  "residual": -1.048,
+  "z": -1.19
+ },
+ {
+  "id": "CHEMBL2105637",
+  "name": "DELAFLOXACIN",
+  "heavy_atoms": 30,
+  "score": -6.447,
+  "residual": -0.997,
+  "z": -1.13
+ },
+ {
+  "id": "CHEMBL175691",
+  "name": "RILPIVIRINE",
+  "heavy_atoms": 28,
+  "score": -6.351,
+  "residual": -0.932,
+  "z": -1.06
+ },
+ {
+  "id": "CHEMBL29",
+  "name": "PENICILLIN G",
+  "heavy_atoms": 23,
+  "score": -6.234,
+  "residual": -0.894,
+  "z": -1.02
+ },
+ {
+  "id": "CHEMBL174",
+  "name": "AMPICILLIN",
+  "heavy_atoms": 24,
+  "score": -6.238,
+  "residual": -0.882,
+  "z": -1.0
+ },
+ {
+  "id": "CHEMBL1463",
+  "name": "FLUCYTOSINE",
+  "heavy_atoms": 9,
+  "score": -5.998,
+  "residual": -0.878,
+  "z": -1.0
+ },
+ {
+  "id": "CHEMBL1537",
+  "name": "AZLOCILLIN",
+  "heavy_atoms": 32,
+  "score": -6.352,
+  "residual": -0.87,
+  "z": -0.99
+ },
+ {
+  "id": "CHEMBL4297592",
+  "name": "AMENAMEVIR",
+  "heavy_atoms": 34,
+  "score": -6.375,
+  "residual": -0.862,
+  "z": -0.98
+ },
+ {
+  "id": "CHEMBL3137312",
+  "name": "DASABUVIR",
+  "heavy_atoms": 35,
+  "score": -6.385,
+  "residual": -0.856,
+  "z": -0.97
+ },
+ {
+  "id": "CHEMBL1601",
+  "name": "CEFONICID",
+  "heavy_atoms": 35,
+  "score": -6.382,
+  "residual": -0.853,
+  "z": -0.97
+ },
+ {
+  "id": "CHEMBL614",
+  "name": "PYRAZINAMIDE",
+  "heavy_atoms": 9,
+  "score": -5.948,
+  "residual": -0.828,
+  "z": -0.94
+ },
+ {
+  "id": "CHEMBL227875",
+  "name": "PRETOMANID",
+  "heavy_atoms": 25,
+  "score": -6.179,
+  "residual": -0.808,
+  "z": -0.92
+ },
+ {
+  "id": "CHEMBL74632",
+  "name": "MOXALACTAM",
+  "heavy_atoms": 36,
+  "score": -6.339,
+  "residual": -0.795,
+  "z": -0.9
+ },
+ {
+  "id": "CHEMBL404520",
+  "name": "CHLORTETRACYCLINE",
+  "heavy_atoms": 33,
+  "score": -6.291,
+  "residual": -0.794,
+  "z": -0.9
+ },
+ {
+  "id": "CHEMBL819",
+  "name": "OXACILLIN",
+  "heavy_atoms": 28,
+  "score": -6.208,
+  "residual": -0.789,
+  "z": -0.9
+ },
+ {
+  "id": "CHEMBL1951095",
+  "name": "ERAVACYCLINE",
+  "heavy_atoms": 40,
+  "score": -6.364,
+  "residual": -0.757,
+  "z": -0.86
+ },
+ {
+  "id": "CHEMBL1517",
+  "name": "OXYTETRACYCLINE",
+  "heavy_atoms": 33,
+  "score": -6.225,
+  "residual": -0.728,
+  "z": -0.83
+ },
+ {
+  "id": "CHEMBL2364608",
+  "name": "DORAVIRINE",
+  "heavy_atoms": 29,
+  "score": -6.156,
+  "residual": -0.722,
+  "z": -0.82
+ },
+ {
+  "id": "CHEMBL215303",
+  "name": "GARENOXACIN",
+  "heavy_atoms": 31,
+  "score": -6.154,
+  "residual": -0.688,
+  "z": -0.78
+ },
+ {
+  "id": "CHEMBL1239",
+  "name": "BENZYL BENZOATE",
+  "heavy_atoms": 16,
+  "score": -5.917,
+  "residual": -0.687,
+  "z": -0.78
+ },
+ {
+  "id": "CHEMBL615",
+  "name": "PENICILLIN V",
+  "heavy_atoms": 24,
+  "score": -6.03,
+  "residual": -0.674,
+  "z": -0.77
+ },
+ {
+  "id": "CHEMBL1086440",
+  "name": "TRICLABENDAZOLE",
+  "heavy_atoms": 21,
+  "score": -5.967,
+  "residual": -0.658,
+  "z": -0.75
+ },
+ {
+  "id": "CHEMBL4065616",
+  "name": "REMDESIVIR",
+  "heavy_atoms": 42,
+  "score": -6.291,
+  "residual": -0.652,
+  "z": -0.74
+ },
+ {
+  "id": "CHEMBL1146",
+  "name": "CEFAMANDOLE",
+  "heavy_atoms": 31,
+  "score": -6.106,
+  "residual": -0.64,
+  "z": -0.73
+ },
+ {
+  "id": "CHEMBL1652606",
+  "name": "CEFTOBIPROLE MEDOCARIL FREE ACID",
+  "heavy_atoms": 47,
+  "score": -6.338,
+  "residual": -0.621,
+  "z": -0.71
+ },
+ {
+  "id": "CHEMBL1292",
+  "name": "CLOFAZIMINE",
+  "heavy_atoms": 33,
+  "score": -6.117,
+  "residual": -0.62,
+  "z": -0.71
+ },
+ {
+  "id": "CHEMBL893",
+  "name": "DICLOXACILLIN",
+  "heavy_atoms": 30,
+  "score": -6.063,
+  "residual": -0.613,
+  "z": -0.7
+ },
+ {
+  "id": "CHEMBL223228",
+  "name": "EFAVIRENZ",
+  "heavy_atoms": 21,
+  "score": -5.917,
+  "residual": -0.608,
+  "z": -0.69
+ },
+ {
+  "id": "CHEMBL1201046",
+  "name": "CEFORANIDE",
+  "heavy_atoms": 35,
+  "score": -6.12,
+  "residual": -0.591,
+  "z": -0.67
+ },
+ {
+  "id": "CHEMBL702",
+  "name": "PIPERACILLIN",
+  "heavy_atoms": 36,
+  "score": -6.118,
+  "residual": -0.574,
+  "z": -0.65
+ },
+ {
+  "id": "CHEMBL4297591",
+  "name": "FOSMANOGEPIX",
+  "heavy_atoms": 33,
+  "score": -6.061,
+  "residual": -0.564,
+  "z": -0.64
+ },
+ {
+  "id": "CHEMBL1591",
+  "name": "DEMECLOCYCLINE",
+  "heavy_atoms": 32,
+  "score": -6.042,
+  "residual": -0.56,
+  "z": -0.64
+ },
+ {
+  "id": "CHEMBL1359",
+  "name": "ERTAPENEM",
+  "heavy_atoms": 33,
+  "score": -6.048,
+  "residual": -0.551,
+  "z": -0.63
+ },
+ {
+  "id": "CHEMBL507674",
+  "name": "CEFOPERAZONE",
+  "heavy_atoms": 44,
+  "score": -6.216,
+  "residual": -0.546,
+  "z": -0.62
+ },
+ {
+  "id": "CHEMBL36",
+  "name": "PYRIMETHAMINE",
+  "heavy_atoms": 17,
+  "score": -5.764,
+  "residual": -0.518,
+  "z": -0.59
+ },
+ {
+  "id": "CHEMBL416956",
+  "name": "MEFLOQUINE",
+  "heavy_atoms": 26,
+  "score": -5.859,
+  "residual": -0.472,
+  "z": -0.54
+ },
+ {
+  "id": "CHEMBL2205807",
+  "name": "ABAMETAPIR",
+  "heavy_atoms": 14,
+  "score": -5.669,
+  "residual": -0.471,
+  "z": -0.54
+ },
+ {
+  "id": "CHEMBL308954",
+  "name": "ETRAVIRINE",
+  "heavy_atoms": 28,
+  "score": -5.84,
+  "residual": -0.421,
+  "z": -0.48
+ },
+ {
+  "id": "CHEMBL1323",
+  "name": "DARUNAVIR",
+  "heavy_atoms": 38,
+  "score": -5.993,
+  "residual": -0.417,
+  "z": -0.47
+ },
+ {
+  "id": "CHEMBL682",
+  "name": "AMODIAQUINE",
+  "heavy_atoms": 25,
+  "score": -5.786,
+  "residual": -0.415,
+  "z": -0.47
+ },
+ {
+  "id": "CHEMBL1440",
+  "name": "TETRACYCLINE",
+  "heavy_atoms": 32,
+  "score": -5.863,
+  "residual": -0.381,
+  "z": -0.43
+ },
+ {
+  "id": "CHEMBL474579",
+  "name": "CEFOTETAN",
+  "heavy_atoms": 36,
+  "score": -5.917,
+  "residual": -0.373,
+  "z": -0.42
+ },
+ {
+  "id": "CHEMBL254316",
+  "name": "RALTEGRAVIR",
+  "heavy_atoms": 32,
+  "score": -5.854,
+  "residual": -0.372,
+  "z": -0.42
+ },
+ {
+  "id": "CHEMBL443",
+  "name": "SULFAMETHOXAZOLE",
+  "heavy_atoms": 17,
+  "score": -5.611,
+  "residual": -0.365,
+  "z": -0.42
+ },
+ {
+  "id": "CHEMBL850",
+  "name": "SPARFLOXACIN",
+  "heavy_atoms": 28,
+  "score": -5.784,
+  "residual": -0.365,
+  "z": -0.42
+ },
+ {
+  "id": "CHEMBL1441",
+  "name": "ETHIONAMIDE",
+  "heavy_atoms": 11,
+  "score": -5.472,
+  "residual": -0.321,
+  "z": -0.36
+ },
+ {
+  "id": "CHEMBL126",
+  "name": "LINEZOLID",
+  "heavy_atoms": 24,
+  "score": -5.673,
+  "residual": -0.317,
+  "z": -0.36
+ },
+ {
+  "id": "CHEMBL409153",
+  "name": "ISAVUCONAZOLE",
+  "heavy_atoms": 31,
+  "score": -5.775,
+  "residual": -0.309,
+  "z": -0.35
+ },
+ {
+  "id": "CHEMBL119",
+  "name": "TRIMETREXATE",
+  "heavy_atoms": 27,
+  "score": -5.707,
+  "residual": -0.304,
+  "z": -0.35
+ },
+ {
+  "id": "CHEMBL1644",
+  "name": "CEFADROXIL",
+  "heavy_atoms": 25,
+  "score": -5.664,
+  "residual": -0.293,
+  "z": -0.33
+ },
+ {
+  "id": "CHEMBL584",
+  "name": "NELFINAVIR",
+  "heavy_atoms": 40,
+  "score": -5.882,
+  "residual": -0.275,
+  "z": -0.31
+ },
+ {
+  "id": "CHEMBL2023898",
+  "name": "DACLATASVIR",
+  "heavy_atoms": 54,
+  "score": -6.101,
+  "residual": -0.273,
+  "z": -0.31
+ },
+ {
+  "id": "CHEMBL110",
+  "name": "BENZNIDAZOLE",
+  "heavy_atoms": 19,
+  "score": -5.545,
+  "residual": -0.268,
+  "z": -0.3
+ },
+ {
+  "id": "CHEMBL8",
+  "name": "CIPROFLOXACIN",
+  "heavy_atoms": 24,
+  "score": -5.621,
+  "residual": -0.265,
+  "z": -0.3
+ },
+ {
+  "id": "CHEMBL593",
+  "name": "DELAVIRDINE",
+  "heavy_atoms": 32,
+  "score": -5.732,
+  "residual": -0.25,
+  "z": -0.28
+ },
+ {
+  "id": "CHEMBL847",
+  "name": "OXAMNIQUINE",
+  "heavy_atoms": 20,
+  "score": -5.538,
+  "residual": -0.245,
+  "z": -0.28
+ },
+ {
+  "id": "CHEMBL1753",
+  "name": "CLINDAMYCIN",
+  "heavy_atoms": 27,
+  "score": -5.644,
+  "residual": -0.241,
+  "z": -0.27
+ },
+ {
+  "id": "CHEMBL638",
+  "name": "VORICONAZOLE",
+  "heavy_atoms": 25,
+  "score": -5.602,
+  "residual": -0.231,
+  "z": -0.26
+ },
+ {
+  "id": "CHEMBL666",
+  "name": "FOSCARNET",
+  "heavy_atoms": 7,
+  "score": -5.303,
+  "residual": -0.215,
+  "z": -0.24
+ },
+ {
+  "id": "CHEMBL3301594",
+  "name": "FOSTEMSAVIR",
+  "heavy_atoms": 41,
+  "score": -5.833,
+  "residual": -0.21,
+  "z": -0.24
+ },
+ {
+  "id": "CHEMBL127",
+  "name": "MEROPENEM",
+  "heavy_atoms": 26,
+  "score": -5.592,
+  "residual": -0.205,
+  "z": -0.23
+ },
+ {
+  "id": "CHEMBL826",
+  "name": "ENOXACIN",
+  "heavy_atoms": 23,
+  "score": -5.536,
+  "residual": -0.196,
+  "z": -0.22
+ },
+ {
+  "id": "CHEMBL1349",
+  "name": "VALACYCLOVIR",
+  "heavy_atoms": 23,
+  "score": -5.528,
+  "residual": -0.188,
+  "z": -0.21
+ },
+ {
+  "id": "CHEMBL3182343",
+  "name": "PIVAMPICILLIN",
+  "heavy_atoms": 32,
+  "score": -5.668,
+  "residual": -0.186,
+  "z": -0.21
+ },
+ {
+  "id": "CHEMBL1483",
+  "name": "ALBENDAZOLE",
+  "heavy_atoms": 18,
+  "score": -5.414,
+  "residual": -0.153,
+  "z": -0.17
+ },
+ {
+  "id": "CHEMBL106",
+  "name": "FLUCONAZOLE",
+  "heavy_atoms": 22,
+  "score": -5.46,
+  "residual": -0.136,
+  "z": -0.15
+ },
+ {
+  "id": "CHEMBL891",
+  "name": "CLOXACILLIN",
+  "heavy_atoms": 29,
+  "score": -5.57,
+  "residual": -0.136,
+  "z": -0.15
+ },
+ {
+  "id": "CHEMBL157101",
+  "name": "KETOCONAZOLE",
+  "heavy_atoms": 36,
+  "score": -5.68,
+  "residual": -0.136,
+  "z": -0.15
+ },
+ {
+  "id": "CHEMBL4",
+  "name": "OFLOXACIN",
+  "heavy_atoms": 26,
+  "score": -5.498,
+  "residual": -0.111,
+  "z": -0.13
+ },
+ {
+  "id": "CHEMBL617",
+  "name": "CEPHALOTHIN",
+  "heavy_atoms": 26,
+  "score": -5.491,
+  "residual": -0.104,
+  "z": -0.12
+ },
+ {
+  "id": "CHEMBL430",
+  "name": "GEMIFLOXACIN",
+  "heavy_atoms": 28,
+  "score": -5.521,
+  "residual": -0.102,
+  "z": -0.12
+ },
+ {
+  "id": "CHEMBL1434",
+  "name": "MINOCYCLINE",
+  "heavy_atoms": 33,
+  "score": -5.592,
+  "residual": -0.095,
+  "z": -0.11
+ },
+ {
+  "id": "CHEMBL361497",
+  "name": "ARTESUNATE",
+  "heavy_atoms": 29,
+  "score": -5.527,
+  "residual": -0.093,
+  "z": -0.11
+ },
+ {
+  "id": "CHEMBL2107825",
+  "name": "TENOFOVIR ALAFENAMIDE",
+  "heavy_atoms": 33,
+  "score": -5.586,
+  "residual": -0.089,
+  "z": -0.1
+ },
+ {
+  "id": "CHEMBL1107",
+  "name": "HALOFANTRINE",
+  "heavy_atoms": 33,
+  "score": -5.583,
+  "residual": -0.086,
+  "z": -0.1
+ },
+ {
+  "id": "CHEMBL76",
+  "name": "CHLOROQUINE",
+  "heavy_atoms": 22,
+  "score": -5.407,
+  "residual": -0.083,
+  "z": -0.09
+ },
+ {
+  "id": "CHEMBL161",
+  "name": "CEFTRIAXONE",
+  "heavy_atoms": 36,
+  "score": -5.627,
+  "residual": -0.083,
+  "z": -0.09
+ },
+ {
+  "id": "CHEMBL1377",
+  "name": "PROGUANIL",
+  "heavy_atoms": 17,
+  "score": -5.311,
+  "residual": -0.065,
+  "z": -0.07
+ },
+ {
+  "id": "CHEMBL1449",
+  "name": "TICARCILLIN",
+  "heavy_atoms": 25,
+  "score": -5.433,
+  "residual": -0.062,
+  "z": -0.07
+ },
+ {
+  "id": "CHEMBL1583",
+  "name": "BACAMPICILLIN",
+  "heavy_atoms": 32,
+  "score": -5.541,
+  "residual": -0.059,
+  "z": -0.07
+ },
+ {
+  "id": "CHEMBL700",
+  "name": "SULFAPYRIDINE",
+  "heavy_atoms": 17,
+  "score": -5.302,
+  "residual": -0.056,
+  "z": -0.06
+ },
+ {
+  "id": "CHEMBL116",
+  "name": "AMPRENAVIR",
+  "heavy_atoms": 35,
+  "score": -5.575,
+  "residual": -0.046,
+  "z": -0.05
+ },
+ {
+  "id": "CHEMBL2364632",
+  "name": "SARECYCLINE",
+  "heavy_atoms": 35,
+  "score": -5.572,
+  "residual": -0.043,
+  "z": -0.05
+ },
+ {
+  "id": "CHEMBL372795",
+  "name": "STREPTOMYCIN",
+  "heavy_atoms": 40,
+  "score": -5.624,
+  "residual": -0.017,
+  "z": -0.02
+ },
+ {
+  "id": "CHEMBL91",
+  "name": "MICONAZOLE",
+  "heavy_atoms": 25,
+  "score": -5.378,
+  "residual": -0.007,
+  "z": -0.01
+ },
+ {
+  "id": "CHEMBL1296",
+  "name": "CEFOTIAM",
+  "heavy_atoms": 34,
+  "score": -5.515,
+  "residual": -0.002,
+  "z": -0.0
+ },
+ {
+  "id": "CHEMBL1599",
+  "name": "CEPHAPIRIN",
+  "heavy_atoms": 28,
+  "score": -5.42,
+  "residual": -0.001,
+  "z": -0.0
+ },
+ {
+  "id": "CHEMBL1447",
+  "name": "LINCOMYCIN",
+  "heavy_atoms": 27,
+  "score": -5.404,
+  "residual": -0.001,
+  "z": -0.0
+ },
+ {
+  "id": "CHEMBL439",
+  "name": "SULFADIAZINE",
+  "heavy_atoms": 17,
+  "score": -5.229,
+  "residual": 0.017,
+  "z": 0.02
+ },
+ {
+  "id": "CHEMBL1380",
+  "name": "ABACAVIR",
+  "heavy_atoms": 21,
+  "score": -5.266,
+  "residual": 0.043,
+  "z": 0.05
+ },
+ {
+  "id": "CHEMBL1200359",
+  "name": "SULFAMETER",
+  "heavy_atoms": 19,
+  "score": -5.231,
+  "residual": 0.046,
+  "z": 0.05
+ },
+ {
+  "id": "CHEMBL1572",
+  "name": "NETILMICIN",
+  "heavy_atoms": 33,
+  "score": -5.448,
+  "residual": 0.049,
+  "z": 0.06
+ },
+ {
+  "id": "CHEMBL491571",
+  "name": "DORIPENEM",
+  "heavy_atoms": 27,
+  "score": -5.338,
+  "residual": 0.065,
+  "z": 0.07
+ },
+ {
+  "id": "CHEMBL1257051",
+  "name": "TEDIZOLID",
+  "heavy_atoms": 27,
+  "score": -5.335,
+  "residual": 0.068,
+  "z": 0.08
+ },
+ {
+  "id": "CHEMBL170",
+  "name": "QUININE",
+  "heavy_atoms": 24,
+  "score": -5.27,
+  "residual": 0.086,
+  "z": 0.1
+ },
+ {
+  "id": "CHEMBL561",
+  "name": "LOMEFLOXACIN",
+  "heavy_atoms": 25,
+  "score": -5.271,
+  "residual": 0.1,
+  "z": 0.11
+ },
+ {
+  "id": "CHEMBL996",
+  "name": "CEFOXITIN",
+  "heavy_atoms": 28,
+  "score": -5.317,
+  "residual": 0.102,
+  "z": 0.12
+ },
+ {
+  "id": "CHEMBL1201204",
+  "name": "CEFPIRAMIDE",
+  "heavy_atoms": 42,
+  "score": -5.532,
+  "residual": 0.107,
+  "z": 0.12
+ },
+ {
+  "id": "CHEMBL1435",
+  "name": "CEFAZOLIN",
+  "heavy_atoms": 29,
+  "score": -5.31,
+  "residual": 0.124,
+  "z": 0.14
+ },
+ {
+  "id": "CHEMBL9",
+  "name": "NORFLOXACIN",
+  "heavy_atoms": 23,
+  "score": -5.212,
+  "residual": 0.128,
+  "z": 0.15
+ },
+ {
+  "id": "CHEMBL32",
+  "name": "MOXIFLOXACIN",
+  "heavy_atoms": 29,
+  "score": -5.303,
+  "residual": 0.131,
+  "z": 0.15
+ },
+ {
+  "id": "CHEMBL1082",
+  "name": "AMOXICILLIN",
+  "heavy_atoms": 25,
+  "score": -5.239,
+  "residual": 0.132,
+  "z": 0.15
+ },
+ {
+  "id": "CHEMBL4297513",
+  "name": "IBREXAFUNGERP",
+  "heavy_atoms": 53,
+  "score": -5.656,
+  "residual": 0.156,
+  "z": 0.18
+ },
+ {
+  "id": "CHEMBL4297503",
+  "name": "BALOXAVIR MARBOXIL",
+  "heavy_atoms": 40,
+  "score": -5.449,
+  "residual": 0.158,
+  "z": 0.18
+ },
+ {
+  "id": "CHEMBL625",
+  "name": "THIABENDAZOLE",
+  "heavy_atoms": 14,
+  "score": -5.04,
+  "residual": 0.158,
+  "z": 0.18
+ },
+ {
+  "id": "CHEMBL1208",
+  "name": "CINOXACIN",
+  "heavy_atoms": 19,
+  "score": -5.106,
+  "residual": 0.171,
+  "z": 0.19
+ },
+ {
+  "id": "CHEMBL927",
+  "name": "CEFDINIR",
+  "heavy_atoms": 26,
+  "score": -5.212,
+  "residual": 0.175,
+  "z": 0.2
+ },
+ {
+  "id": "CHEMBL5",
+  "name": "NALIDIXIC ACID",
+  "heavy_atoms": 17,
+  "score": -5.054,
+  "residual": 0.192,
+  "z": 0.22
+ },
+ {
+  "id": "CHEMBL290960",
+  "name": "NIFURTIMOX",
+  "heavy_atoms": 19,
+  "score": -5.081,
+  "residual": 0.196,
+  "z": 0.22
+ },
+ {
+  "id": "CHEMBL65794",
+  "name": "CEFPIROME",
+  "heavy_atoms": 35,
+  "score": -5.327,
+  "residual": 0.202,
+  "z": 0.23
+ },
+ {
+  "id": "CHEMBL57",
+  "name": "NEVIRAPINE",
+  "heavy_atoms": 20,
+  "score": -5.088,
+  "residual": 0.205,
+  "z": 0.23
+ },
+ {
+  "id": "CHEMBL1259059",
+  "name": "SOFOSBUVIR",
+  "heavy_atoms": 36,
+  "score": -5.339,
+  "residual": 0.205,
+  "z": 0.23
+ },
+ {
+  "id": "CHEMBL218394",
+  "name": "BOCEPREVIR",
+  "heavy_atoms": 37,
+  "score": -5.349,
+  "residual": 0.211,
+  "z": 0.24
+ },
+ {
+  "id": "CHEMBL1043",
+  "name": "DAPSONE",
+  "heavy_atoms": 17,
+  "score": -5.033,
+  "residual": 0.213,
+  "z": 0.24
+ },
+ {
+  "id": "CHEMBL1167",
+  "name": "SPECTINOMYCIN",
+  "heavy_atoms": 23,
+  "score": -5.119,
+  "residual": 0.221,
+  "z": 0.25
+ },
+ {
+  "id": "CHEMBL515408",
+  "name": "MARIBAVIR",
+  "heavy_atoms": 24,
+  "score": -5.127,
+  "residual": 0.229,
+  "z": 0.26
+ },
+ {
+  "id": "CHEMBL298470",
+  "name": "TAFENOQUINE",
+  "heavy_atoms": 33,
+  "score": -5.268,
+  "residual": 0.229,
+  "z": 0.26
+ },
+ {
+  "id": "CHEMBL1201195",
+  "name": "CEFMETAZOLE",
+  "heavy_atoms": 30,
+  "score": -5.205,
+  "residual": 0.245,
+  "z": 0.28
+ },
+ {
+  "id": "CHEMBL506",
+  "name": "PRIMAQUINE",
+  "heavy_atoms": 19,
+  "score": -5.024,
+  "residual": 0.253,
+  "z": 0.29
+ },
+ {
+  "id": "CHEMBL1201314",
+  "name": "VALGANCICLOVIR",
+  "heavy_atoms": 25,
+  "score": -5.112,
+  "residual": 0.259,
+  "z": 0.3
+ },
+ {
+  "id": "CHEMBL158",
+  "name": "AZTREONAM",
+  "heavy_atoms": 28,
+  "score": -5.159,
+  "residual": 0.26,
+  "z": 0.3
+ },
+ {
+  "id": "CHEMBL231813",
+  "name": "TELAPREVIR",
+  "heavy_atoms": 49,
+  "score": -5.488,
+  "residual": 0.261,
+  "z": 0.3
+ },
+ {
+  "id": "CHEMBL1535",
+  "name": "HYDROXYCHLOROQUINE",
+  "heavy_atoms": 23,
+  "score": -5.068,
+  "residual": 0.272,
+  "z": 0.31
+ },
+ {
+  "id": "CHEMBL1747",
+  "name": "TOBRAMYCIN",
+  "heavy_atoms": 32,
+  "score": -5.199,
+  "residual": 0.283,
+  "z": 0.32
+ },
+ {
+  "id": "CHEMBL1214",
+  "name": "CARBENICILLIN",
+  "heavy_atoms": 26,
+  "score": -5.103,
+  "residual": 0.284,
+  "z": 0.32
+ },
+ {
+  "id": "CHEMBL1626223",
+  "name": "PYRANTEL",
+  "heavy_atoms": 14,
+  "score": -4.909,
+  "residual": 0.289,
+  "z": 0.33
+ },
+ {
+  "id": "CHEMBL125",
+  "name": "MILTEFOSINE",
+  "heavy_atoms": 27,
+  "score": -5.108,
+  "residual": 0.295,
+  "z": 0.34
+ },
+ {
+  "id": "CHEMBL1436",
+  "name": "CEFUROXIME",
+  "heavy_atoms": 29,
+  "score": -5.128,
+  "residual": 0.306,
+  "z": 0.35
+ },
+ {
+  "id": "CHEMBL1525826",
+  "name": "SULFALENE",
+  "heavy_atoms": 19,
+  "score": -4.965,
+  "residual": 0.312,
+  "z": 0.36
+ },
+ {
+  "id": "CHEMBL204656",
+  "name": "ELVITEGRAVIR",
+  "heavy_atoms": 31,
+  "score": -5.152,
+  "residual": 0.314,
+  "z": 0.36
+ },
+ {
+  "id": "CHEMBL44354",
+  "name": "CEFTAZIDIME",
+  "heavy_atoms": 37,
+  "score": -5.233,
+  "residual": 0.327,
+  "z": 0.37
+ },
+ {
+  "id": "CHEMBL1631694",
+  "name": "FEXINIDAZOLE",
+  "heavy_atoms": 19,
+  "score": -4.942,
+  "residual": 0.335,
+  "z": 0.38
+ },
+ {
+  "id": "CHEMBL1109",
+  "name": "SULFAPHENAZOLE",
+  "heavy_atoms": 22,
+  "score": -4.979,
+  "residual": 0.345,
+  "z": 0.39
+ },
+ {
+  "id": "CHEMBL1401",
+  "name": "NITAZOXANIDE",
+  "heavy_atoms": 21,
+  "score": -4.945,
+  "residual": 0.364,
+  "z": 0.41
+ },
+ {
+  "id": "CHEMBL249837",
+  "name": "METHACYCLINE",
+  "heavy_atoms": 32,
+  "score": -5.088,
+  "residual": 0.394,
+  "z": 0.45
+ },
+ {
+  "id": "CHEMBL404",
+  "name": "TAZOBACTAM",
+  "heavy_atoms": 20,
+  "score": -4.894,
+  "residual": 0.399,
+  "z": 0.45
+ },
+ {
+  "id": "CHEMBL880",
+  "name": "FAMCICLOVIR",
+  "heavy_atoms": 23,
+  "score": -4.941,
+  "residual": 0.399,
+  "z": 0.45
+ },
+ {
+  "id": "CHEMBL129",
+  "name": "ZIDOVUDINE",
+  "heavy_atoms": 19,
+  "score": -4.86,
+  "residual": 0.417,
+  "z": 0.47
+ },
+ {
+  "id": "CHEMBL1541",
+  "name": "CEFIXIME",
+  "heavy_atoms": 30,
+  "score": -5.025,
+  "residual": 0.425,
+  "z": 0.48
+ },
+ {
+  "id": "CHEMBL1460",
+  "name": "DIDANOSINE",
+  "heavy_atoms": 17,
+  "score": -4.803,
+  "residual": 0.443,
+  "z": 0.5
+ },
+ {
+  "id": "CHEMBL2103929",
+  "name": "LYMECYCLINE",
+  "heavy_atoms": 43,
+  "score": -5.197,
+  "residual": 0.458,
+  "z": 0.52
+ },
+ {
+  "id": "CHEMBL572",
+  "name": "NITROFURANTOIN",
+  "heavy_atoms": 17,
+  "score": -4.766,
+  "residual": 0.48,
+  "z": 0.55
+ },
+ {
+  "id": "CHEMBL1689772",
+  "name": "OMADACYCLINE",
+  "heavy_atoms": 40,
+  "score": -5.091,
+  "residual": 0.516,
+  "z": 0.59
+ },
+ {
+  "id": "CHEMBL1731",
+  "name": "MEZLOCILLIN",
+  "heavy_atoms": 36,
+  "score": -5.027,
+  "residual": 0.517,
+  "z": 0.59
+ },
+ {
+  "id": "CHEMBL566534",
+  "name": "ARTEMETHER",
+  "heavy_atoms": 23,
+  "score": -4.821,
+  "residual": 0.519,
+  "z": 0.59
+ },
+ {
+  "id": "CHEMBL453",
+  "name": "SULFISOXAZOLE",
+  "heavy_atoms": 18,
+  "score": -4.739,
+  "residual": 0.522,
+  "z": 0.59
+ },
+ {
+  "id": "CHEMBL307261",
+  "name": "ARTENIMOL",
+  "heavy_atoms": 22,
+  "score": -4.797,
+  "residual": 0.527,
+  "z": 0.6
+ },
+ {
+  "id": "CHEMBL528",
+  "name": "CEFTIZOXIME",
+  "heavy_atoms": 25,
+  "score": -4.843,
+  "residual": 0.528,
+  "z": 0.6
+ },
+ {
+  "id": "CHEMBL186",
+  "name": "CEFEPIME",
+  "heavy_atoms": 32,
+  "score": -4.938,
+  "residual": 0.544,
+  "z": 0.62
+ },
+ {
+  "id": "CHEMBL575",
+  "name": "METHICILLIN",
+  "heavy_atoms": 26,
+  "score": -4.842,
+  "residual": 0.545,
+  "z": 0.62
+ },
+ {
+  "id": "CHEMBL1229",
+  "name": "OSELTAMIVIR",
+  "heavy_atoms": 22,
+  "score": -4.743,
+  "residual": 0.581,
+  "z": 0.66
+ },
+ {
+  "id": "CHEMBL22",
+  "name": "TRIMETHOPRIM",
+  "heavy_atoms": 21,
+  "score": -4.72,
+  "residual": 0.589,
+  "z": 0.67
+ },
+ {
+  "id": "CHEMBL853",
+  "name": "ZALCITABINE",
+  "heavy_atoms": 15,
+  "score": -4.619,
+  "residual": 0.595,
+  "z": 0.68
+ },
+ {
+  "id": "CHEMBL374975",
+  "name": "FUSIDIC ACID",
+  "heavy_atoms": 37,
+  "score": -4.965,
+  "residual": 0.595,
+  "z": 0.68
+ },
+ {
+  "id": "CHEMBL991",
+  "name": "STAVUDINE",
+  "heavy_atoms": 16,
+  "score": -4.612,
+  "residual": 0.618,
+  "z": 0.7
+ },
+ {
+  "id": "CHEMBL1730",
+  "name": "CEFOTAXIME",
+  "heavy_atoms": 30,
+  "score": -4.811,
+  "residual": 0.639,
+  "z": 0.73
+ },
+ {
+  "id": "CHEMBL1643",
+  "name": "RIBAVIRIN",
+  "heavy_atoms": 17,
+  "score": -4.602,
+  "residual": 0.644,
+  "z": 0.73
+ },
+ {
+  "id": "CHEMBL374731",
+  "name": "TELBIVUDINE",
+  "heavy_atoms": 17,
+  "score": -4.589,
+  "residual": 0.657,
+  "z": 0.75
+ },
+ {
+  "id": "CHEMBL1384",
+  "name": "KANAMYCIN",
+  "heavy_atoms": 33,
+  "score": -4.811,
+  "residual": 0.686,
+  "z": 0.78
+ },
+ {
+  "id": "CHEMBL1605",
+  "name": "CEFTIBUTEN",
+  "heavy_atoms": 27,
+  "score": -4.708,
+  "residual": 0.695,
+  "z": 0.79
+ },
+ {
+  "id": "CHEMBL959",
+  "name": "RIMANTADINE",
+  "heavy_atoms": 13,
+  "score": -4.469,
+  "residual": 0.714,
+  "z": 0.81
+ },
+ {
+  "id": "CHEMBL141",
+  "name": "LAMIVUDINE",
+  "heavy_atoms": 15,
+  "score": -4.459,
+  "residual": 0.755,
+  "z": 0.86
+ },
+ {
+  "id": "CHEMBL1201224",
+  "name": "CEFMENOXIME",
+  "heavy_atoms": 33,
+  "score": -4.739,
+  "residual": 0.758,
+  "z": 0.86
+ },
+ {
+  "id": "CHEMBL403",
+  "name": "SULBACTAM",
+  "heavy_atoms": 15,
+  "score": -4.454,
+  "residual": 0.76,
+  "z": 0.87
+ },
+ {
+  "id": "CHEMBL1672",
+  "name": "CEFPODOXIME",
+  "heavy_atoms": 28,
+  "score": -4.653,
+  "residual": 0.766,
+  "z": 0.87
+ },
+ {
+  "id": "CHEMBL184",
+  "name": "ACYCLOVIR",
+  "heavy_atoms": 16,
+  "score": -4.413,
+  "residual": 0.817,
+  "z": 0.93
+ },
+ {
+  "id": "CHEMBL1604",
+  "name": "CEPHRADINE",
+  "heavy_atoms": 24,
+  "score": -4.493,
+  "residual": 0.863,
+  "z": 0.98
+ },
+ {
+  "id": "CHEMBL222813",
+  "name": "ZANAMIVIR",
+  "heavy_atoms": 23,
+  "score": -4.469,
+  "residual": 0.871,
+  "z": 0.99
+ },
+ {
+  "id": "CHEMBL267345",
+  "name": "AMPHOTERICIN B",
+  "heavy_atoms": 65,
+  "score": -5.126,
+  "residual": 0.875,
+  "z": 1.0
+ },
+ {
+  "id": "CHEMBL1090",
+  "name": "VIDARABINE",
+  "heavy_atoms": 19,
+  "score": -4.396,
+  "residual": 0.881,
+  "z": 1.0
+ },
+ {
+  "id": "CHEMBL885",
+  "name": "EMTRICITABINE",
+  "heavy_atoms": 16,
+  "score": -4.337,
+  "residual": 0.893,
+  "z": 1.02
+ },
+ {
+  "id": "CHEMBL376488",
+  "name": "BEDAQUILINE",
+  "heavy_atoms": 37,
+  "score": -4.621,
+  "residual": 0.939,
+  "z": 1.07
+ },
+ {
+  "id": "CHEMBL788",
+  "name": "IDOXURIDINE",
+  "heavy_atoms": 17,
+  "score": -4.222,
+  "residual": 1.024,
+  "z": 1.16
+ },
+ {
+  "id": "CHEMBL376140",
+  "name": "TIGECYCLINE",
+  "heavy_atoms": 42,
+  "score": -4.594,
+  "residual": 1.045,
+  "z": 1.19
+ },
+ {
+  "id": "CHEMBL1220",
+  "name": "TINIDAZOLE",
+  "heavy_atoms": 16,
+  "score": -4.181,
+  "residual": 1.049,
+  "z": 1.19
+ },
+ {
+  "id": "CHEMBL1540",
+  "name": "PENCICLOVIR",
+  "heavy_atoms": 18,
+  "score": -4.208,
+  "residual": 1.053,
+  "z": 1.2
+ },
+ {
+  "id": "CHEMBL3291398",
+  "name": "LEFAMULIN",
+  "heavy_atoms": 37,
+  "score": -4.446,
+  "residual": 1.114,
+  "z": 1.27
+ },
+ {
+  "id": "CHEMBL139367",
+  "name": "PERAMIVIR ANHYDROUS",
+  "heavy_atoms": 23,
+  "score": -4.224,
+  "residual": 1.116,
+  "z": 1.27
+ },
+ {
+  "id": "CHEMBL1449676",
+  "name": "ORNIDAZOLE",
+  "heavy_atoms": 14,
+  "score": -4.074,
+  "residual": 1.124,
+  "z": 1.28
+ },
+ {
+  "id": "CHEMBL498847",
+  "name": "SECNIDAZOLE",
+  "heavy_atoms": 13,
+  "score": -4.013,
+  "residual": 1.17,
+  "z": 1.33
+ },
+ {
+  "id": "CHEMBL1200468",
+  "name": "MALATHION",
+  "heavy_atoms": 19,
+  "score": -4.072,
+  "residual": 1.205,
+  "z": 1.37
+ },
+ {
+  "id": "CHEMBL137",
+  "name": "METRONIDAZOLE",
+  "heavy_atoms": 12,
+  "score": -3.947,
+  "residual": 1.22,
+  "z": 1.39
+ },
+ {
+  "id": "CHEMBL501849",
+  "name": "SIMEPREVIR",
+  "heavy_atoms": 54,
+  "score": -4.584,
+  "residual": 1.244,
+  "z": 1.42
+ },
+ {
+  "id": "CHEMBL44884",
+  "name": "ETHAMBUTOL",
+  "heavy_atoms": 14,
+  "score": -3.845,
+  "residual": 1.353,
+  "z": 1.54
+ },
+ {
+  "id": "CHEMBL1650818",
+  "name": "AMDINOCILLIN PIVOXIL",
+  "heavy_atoms": 32,
+  "score": -4.109,
+  "residual": 1.373,
+  "z": 1.56
+ },
+ {
+  "id": "CHEMBL182",
+  "name": "GANCICLOVIR",
+  "heavy_atoms": 18,
+  "score": -3.8,
+  "residual": 1.461,
+  "z": 1.66
+ },
+ {
+  "id": "CHEMBL1201270",
+  "name": "METHENAMINE",
+  "heavy_atoms": 10,
+  "score": -3.633,
+  "residual": 1.503,
+  "z": 1.71
+ },
+ {
+  "id": "CHEMBL964",
+  "name": "DISULFIRAM",
+  "heavy_atoms": 16,
+  "score": -3.622,
+  "residual": 1.608,
+  "z": 1.83
+ },
+ {
+  "id": "CHEMBL2104415",
+  "name": "MOXIDECTIN",
+  "heavy_atoms": 48,
+  "score": -3.999,
+  "residual": 1.734,
+  "z": 1.97
+ },
+ {
+  "id": "CHEMBL684",
+  "name": "DIETHYLCARBAMAZINE",
+  "heavy_atoms": 14,
+  "score": -3.302,
+  "residual": 1.896,
+  "z": 2.16
+ },
+ {
+  "id": "CHEMBL1757",
+  "name": "FOSFOMYCIN",
+  "heavy_atoms": 8,
+  "score": -2.977,
+  "residual": 2.127,
+  "z": 2.42
+ },
+ {
+  "id": "CHEMBL530",
+  "name": "AMDINOCILLIN",
+  "heavy_atoms": 24,
+  "score": -3.177,
+  "residual": 2.179,
+  "z": 2.48
+ },
+ {
+  "id": "CHEMBL437765",
+  "name": "RIFAMYCIN",
+  "heavy_atoms": 52,
+  "score": -3.481,
+  "residual": 2.315,
+  "z": 2.63
+ },
+ {
+  "id": "CHEMBL529",
+  "name": "AZITHROMYCIN",
+  "heavy_atoms": 54,
+  "score": -2.876,
+  "residual": 2.952,
+  "z": 3.36
+ },
+ {
+  "id": "CHEMBL64391",
+  "name": "ITRACONAZOLE",
+  "heavy_atoms": 49,
+  "score": -1.828,
+  "residual": 3.921,
+  "z": 4.46
+ }
+]

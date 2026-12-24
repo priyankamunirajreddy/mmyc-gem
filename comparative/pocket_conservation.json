@@ -1,0 +1,16 @@
+{
+ "metE": {
+  "identity_pct": 74.4,
+  "pocket_identical": 11,
+  "pocket_different": 0,
+  "pocket_unaligned": 0,
+  "substitutions": []
+ },
+ "icl": {
+  "identity_pct": 81.7,
+  "pocket_identical": 14,
+  "pocket_different": 0,
+  "pocket_unaligned": 0,
+  "substitutions": []
+ }
+}
