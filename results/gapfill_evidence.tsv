@@ -1,0 +1,57 @@
+reaction	name	template_genes	evidence_class
+RNApolym	DNA-directed RNA polymerase	An09g04100;An01g04380;An15g00700;An02g11470;An01g12710;An12g00780;An13g00280;An15g05780;An12g03900;An12g00720;An16g07430;An11g09370;An01g11950;An01g07250;An02g05460;An01g02200;An11g01770;An02g11440;An02g01800;An01g05740;An08g07050	weak homolog found (65% id, 90% qcov)
+r1069		An13g02020;An07g08810	no homolog at any threshold
+r1224	[ACP]acetyltransferase	An12g01990	no homolog at any threshold
+r1229	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r1234	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r1239	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r1244	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r1249	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r1254	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r1259	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r158	D-Ribose reductase	An16g01720;An01g14880	no homolog at any threshold
+r188	Mannitol-1-phosphatase (Mannitol-1-phosphate phosphatase)	An16g03800	weak homolog found (75% id, 48% qcov)
+r191	Phosphomannomutase	An07g06780;An18g06500	no homolog at any threshold
+r207	1,4-alpha-Glucan branching enzyme	An14g04190	no homolog at any threshold
+r208	1,3-alpha-Glucan (Pseudonigeran) synthase	An02g03260;An14g04190;An12g02450;An01g06120;An04g09890;An09g03070;An15g07810	weak homolog found (48% id, 55% qcov)
+r209	1,3-alpha-1,4-alpha-Glucan (Nigeran) synthase	An02g03260;An14g04190;An12g02450;An01g06120;An04g09890;An09g03070;An15g07810	weak homolog found (48% id, 55% qcov)
+r300	Alanine-glyoxylate transaminase	An09g03830	no homolog at any threshold
+r353	Homoisocitrate dehydrogenase	An15g02490	no homolog at any threshold
+r432	5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase	An04g02060	no homolog at any threshold
+r433	5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase	An04g02060	no homolog at any threshold
+r437	Ribonucleotide reductase	An14g06870;An04g01080	weak homolog found (75% id, 100% qcov)
+r441	GMP synthase	An02g14520	no homolog at any threshold
+r445	Ribonucleotide reductase	An14g06870;An04g01080	weak homolog found (75% id, 100% qcov)
+r447	Guanylate kinase	An01g07070;An08g00290	no homolog at any threshold
+r450	Guanylate kinase	An01g07070;An08g00290	no homolog at any threshold
+r479	Carbamoyl-phosphate synthetase, aspartate transcarbamylase, and glutamine amidotransferase	An16g04970;An17g00820;An16g04960	weak homolog found (75% id, 94% qcov)
+r493	Ribonucleotide reductase, small subunit (alt), beta chain	An14g06870;An04g01080	weak homolog found (75% id, 100% qcov)
+r494	Ribonucleotide reductase, small subunit (alt), beta chain	An14g06870;An04g01080	weak homolog found (75% id, 100% qcov)
+r562	[ACP]acetyltransferase	An12g01990	no homolog at any threshold
+r567	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r572	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r577	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r582	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r587	Fatty-acid synthase	An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r592	Fatty-acid synthase	An12g01990;An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r602	Fatty-acid synthase	An12g01990;An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r612	Fatty-acid synthase	An12g01990;An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r622	Fatty-acid synthase	An12g01990;An09g02010;An12g01980;An08g10930	no homolog at any threshold
+r831	3-dehydrosphinganine reductase	An01g06830	no homolog at any threshold
+r834	3-dehydrosphinganine reductase	An01g06830	no homolog at any threshold
+r837	3-dehydrosphinganine reductase	An01g06830	no homolog at any threshold
+r848	2-hydroxyacylsphingosine 1-beta-galactosyltransferase	An04g08370	no homolog at any threshold
+r849	2-hydroxyacylsphingosine 1-beta-galactosyltransferase	An04g08370	no homolog at any threshold
+r856	MIPC synthase	An15g00630;An09g00100;An05g02310	no homolog at any threshold
+r857	MIPC synthase	An15g00630;An09g00100;An05g02310	no homolog at any threshold
+r858	Galactosyltransferase	An01g09810	no homolog at any threshold
+r859	Galactosyltransferase	An01g09810	no homolog at any threshold
+r860	Galactosyltransferase	An01g09810	no homolog at any threshold
+r867	Prenyltransferase	An11g02500	no homolog at any threshold
+r868	Farnesyl diphosphate synthetase (FPP synthetase)	An04g04640;An16g01670	no homolog at any threshold
+r869	Squalene synthase	An02g11000	no homolog at any threshold
+r871	2,3-oxidosqualene-lanosterol cyclase	An09g01330;An07g06150	no homolog at any threshold
+r872	Cytochrome p450 lanosterol 14A-demethylase (ERG11)	An11g02230	no homolog at any threshold
+r880	C-8 sterol isomerase (ERG1)	An01g03350	no homolog at any threshold
+r883	C-24 sterol reductase (ERG4)	An14g05780	no homolog at any threshold
+r902	PAPS reductase	An11g09780	no homolog at any threshold

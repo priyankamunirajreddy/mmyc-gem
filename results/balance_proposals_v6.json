@@ -1,0 +1,74 @@
+[
+ {
+  "reaction": "r1933",
+  "name": "Nigragillin biosynthesis",
+  "growth_without": 0.138637,
+  "has_gpr": false,
+  "proposed_action": "REMOVE - A. niger-specific secondary metabolite, no reason to exist in Madurella",
+  "equation": "ALA + LEU --> SMNIGN"
+ },
+ {
+  "reaction": "r1956",
+  "name": "nygerone A synthesis",
+  "growth_without": 0.138637,
+  "has_gpr": false,
+  "proposed_action": "REMOVE - A. niger-specific secondary metabolite, no reason to exist in Madurella",
+  "equation": "NPAA --> SMNYGA"
+ },
+ {
+  "reaction": "r1957",
+  "name": "asperrubrol synthesis",
+  "growth_without": 0.138637,
+  "has_gpr": false,
+  "proposed_action": "REMOVE - A. niger-specific secondary metabolite, no reason to exist in Madurella",
+  "equation": "BA --> SMASPR"
+ },
+ {
+  "reaction": "r824",
+  "name": "Phospholipase a2/lecithinase A/phosphatidase/phosphatidolipa",
+  "growth_without": 0.138637,
+  "has_gpr": true,
+  "proposed_action": "fix chemistry or remove - carries no growth requirement",
+  "equation": "PE --> 0.03 C120 + 0.015 C140 + 0.011 C141 + 0.001 C150 + 0.24 C160 + 0.046 C161 + 0.039 C162 + 0.041 C170 + 0.093 C180 + 0.135 C181 + 0.282"
+ },
+ {
+  "reaction": "r855",
+  "name": "IPC synthase, mannosyl diphosphorylinositol ceramide synthas",
+  "growth_without": 0.0,
+  "has_gpr": true,
+  "proposed_action": "fix chemistry - reaction is used",
+  "equation": "CERB2 + PINS --> H2O + IPC"
+ },
+ {
+  "reaction": "r2325",
+  "name": "4-amino-5-hydroxymethyl-2-methylpyrimidine phosphate synthas",
+  "growth_without": 0.138637,
+  "has_gpr": true,
+  "proposed_action": "fix chemistry or remove - carries no growth requirement",
+  "equation": "HIS + PLP --> 3KPROP + HMPP"
+ },
+ {
+  "reaction": "r2331",
+  "name": "",
+  "growth_without": 0.138637,
+  "has_gpr": true,
+  "proposed_action": "fix chemistry or remove - carries no growth requirement",
+  "equation": "MO + MOLPT --> MOLCO"
+ },
+ {
+  "reaction": "r2374",
+  "name": "Lipoyl-Transferase",
+  "growth_without": 0.138637,
+  "has_gpr": true,
+  "proposed_action": "fix chemistry or remove - carries no growth requirement",
+  "equation": "LIPOAm --> LIPOm"
+ },
+ {
+  "reaction": "r2708",
+  "name": "Riboflavin synthase",
+  "growth_without": 0.138637,
+  "has_gpr": true,
+  "proposed_action": "fix chemistry or remove - carries no growth requirement",
+  "equation": "6M7M8RIBLUMA --> 5N6RU + RIBOFLAV"
+ }
+]

@@ -1,0 +1,48 @@
+reaction	name	equation	type	compartments	ec	flux_at_optimum	growth_without_it	evidence
+r1069		ACe <=> AC	transport	c,e		-22.05625	0.01382	no homolog at any threshold
+r1224	[ACP]acetyltransferase	ACP + PROPCOA --> COA + PROPACP	metabolic	c	2.3.1.38	0.0007	0.0	no homolog at any threshold
+r1229	Fatty-acid synthase	MALACP + 2.0 NADPH + PROPACP --> ACP + C50ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.0007	0.0	no homolog at any threshold
+r1234	Fatty-acid synthase	C50ACP + MALACP + 2.0 NADPH --> ACP + C70ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.0007	0.0	no homolog at any threshold
+r1239	Fatty-acid synthase	C70ACP + MALACP + 2.0 NADPH --> ACP + C90ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.0007	0.0	no homolog at any threshold
+r1244	Fatty-acid synthase	C90ACP + MALACP + 2.0 NADPH --> ACP + C110ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.0007	0.0	no homolog at any threshold
+r1249	Fatty-acid synthase	C110ACP + MALACP + 2.0 NADPH --> ACP + C130ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.0007	0.0	no homolog at any threshold
+r1254	Fatty-acid synthase	C130ACP + MALACP + 2.0 NADPH --> ACP + C150ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.0007	0.0	no homolog at any threshold
+r1259	Fatty-acid synthase	C150ACP + MALACP + 2.0 NADPH --> ACP + C170ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.00066	0.0	no homolog at any threshold
+r158	D-Ribose reductase	NADPH + RIB <=> NADP + RIBOL	metabolic	c	1.1.1.21	0.00139	0.0	no homolog at any threshold
+r191	Phosphomannomutase	MAN1P <=> MAN6P	metabolic	c	5.4.2.8	-0.00873	0.0	no homolog at any threshold
+r207	1,4-alpha-Glucan branching enzyme	UDPG --> 14GLUCAN + UDP	metabolic	c	2.4.1.18	0.02049	0.0	no homolog at any threshold
+r300	Alanine-glyoxylate transaminase	ALA + GLX <=> GLY + PYR	metabolic	c	2.6.1.44	0.10672	0.0	no homolog at any threshold
+r353	Homoisocitrate dehydrogenase	HICIT + NAD <=> NADH + OXA	metabolic	c	1.1.1.87	0.02374	0.0	no homolog at any threshold
+r432	5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase /	AICAR + FTHF <=> PRFICA + THF	metabolic	c	2.1.2.3	0.0126	0.0	no homolog at any threshold
+r433	5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase /	PRFICA <=> H2O + IMP	metabolic	c	3.5.4.10	0.0126	-0.0	no homolog at any threshold
+r441	GMP synthase	ATP + GLN + H2O + XMP --> AMP + GLU + GMP + PPI	metabolic	c	6.3.5.2	0.00262	-0.0	no homolog at any threshold
+r447	Guanylate kinase	ADP + DGDP <=> ATP + DGMP	metabolic	c	2.7.4.8	0.00028	0.0	no homolog at any threshold
+r450	Guanylate kinase	DATP + GMP <=> DADP + GDP	metabolic	c	2.7.4.8	0.00028	0.0	no homolog at any threshold
+r562	[ACP]acetyltransferase	ACCOA + ACP --> ACACP + COA	metabolic	c	2.3.1.38	0.03512	0.0	no homolog at any threshold
+r567	Fatty-acid synthase	ACACP + MALACP + 2.0 NADPH --> ACP + C40ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.03512	0.0	no homolog at any threshold
+r572	Fatty-acid synthase	C40ACP + MALACP + 2.0 NADPH --> ACP + C60ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.03512	0.0	no homolog at any threshold
+r577	Fatty-acid synthase	C60ACP + MALACP + 2.0 NADPH --> ACP + C80ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.03512	0.0	no homolog at any threshold
+r582	Fatty-acid synthase	C80ACP + MALACP + 2.0 NADPH --> ACP + C100ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.03512	0.0	no homolog at any threshold
+r587	Fatty-acid synthase	C100ACP + MALACP + 2.0 NADPH --> ACP + C120ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.03512	0.0	no homolog at any threshold
+r592	Fatty-acid synthase	C120ACP + MALACP + 2.0 NADPH --> ACP + C140ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.03437	0.0	no homolog at any threshold
+r602	Fatty-acid synthase	C140ACP + MALACP + 2.0 NADPH --> ACP + C160ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.03312	0.0	no homolog at any threshold
+r612	Fatty-acid synthase	C160ACP + MALACP + 2.0 NADPH --> ACP + C180ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.02523	0.0	no homolog at any threshold
+r622	Fatty-acid synthase	C180ACP + MALACP + 2.0 NADPH --> ACP + C200ACP + CO2 + H2O + 2.0 NADP	metabolic	c	2.3.1.85	0.00017	0.0	no homolog at any threshold
+r831	3-dehydrosphinganine reductase	C18DHSPH + NADPH --> C18SPH + NADP	metabolic	c	1.1.1.102	1e-05	0.0	no homolog at any threshold
+r834	3-dehydrosphinganine reductase	C20DHSPH + NADPH --> C20SPH + NADP	metabolic	c	1.1.1.102	0.0	0.0	no homolog at any threshold
+r837	3-dehydrosphinganine reductase	C191DHSPH + NADPH --> C191SPH + NADP	metabolic	c	1.1.1.102	1e-05	0.0	no homolog at any threshold
+r848	2-hydroxyacylsphingosine 1-beta-galactosyltransferase	CERB2A + UDPGAL --> GALCERA + UDP	metabolic	c	2.4.1.45	0.0	0.0	no homolog at any threshold
+r849	2-hydroxyacylsphingosine 1-beta-galactosyltransferase	CERB2B + UDPGAL --> GALCERB + UDP	metabolic	c	2.4.1.45	0.0	0.0	no homolog at any threshold
+r856	MIPC synthase	GDPMAN + IPC --> GDP + MIPC	metabolic	c		0.0	0.0	no homolog at any threshold
+r857	MIPC synthase	GDPMAN + MIPC --> DMIPC + GDP	metabolic	c		0.0	0.0	no homolog at any threshold
+r858	Galactosyltransferase	DMIPC + UDPGAL --> GDMIPC + UDP	metabolic	c	2.4.1.-	0.0	0.0	no homolog at any threshold
+r859	Galactosyltransferase	GDMIPC + UDPGAL --> DGDMIPC + UDP	metabolic	c	2.4.1.-	0.0	0.0	no homolog at any threshold
+r860	Galactosyltransferase	DGDMIPC + UDPGAL --> TGDMIPC + UDP	metabolic	c	2.4.1.-	0.0	0.0	no homolog at any threshold
+r867	Prenyltransferase	DMPP + IPPP --> GPP + PPI	metabolic	c	2.5.1.1	0.01223	0.0	no homolog at any threshold
+r868	Farnesyl diphosphate synthetase (FPP synthetase)	GPP + IPPP --> FPP + PPI	metabolic	c	2.5.1.10	0.01223	0.0	no homolog at any threshold
+r869	Squalene synthase	2.0 FPP + NADPH --> NADP + 2.0 PPI + SQL	metabolic	c	2.5.1.21	0.00611	0.0	no homolog at any threshold
+r871	2,3-oxidosqualene-lanosterol cyclase	S23E <=> LNST	metabolic	c	5.4.99.7	0.00611	0.0	no homolog at any threshold
+r872	Cytochrome p450 lanosterol 14A-demethylase (ERG11)	LNST + 3.0 NADPH + 3.0 O2 --> DCTOL + FOR + 4.0 H2O + 3.0 NADP	metabolic	c		0.00611	0.0	no homolog at any threshold
+r880	C-8 sterol isomerase (ERG1)	FEST <=> EPST	metabolic	c		0.00611	0.0	no homolog at any threshold
+r883	C-24 sterol reductase (ERG4)	ERGOT + NADPH --> ERGOST + NADP	metabolic	c		0.00611	0.0	no homolog at any threshold
+r902	PAPS reductase	PAPS + RTHIO --> H2SO3 + OTHIO + PAP	metabolic	c	1.8.4.8	0.00671	0.0	no homolog at any threshold

@@ -1,0 +1,95 @@
+{
+ "(unnamed)": [
+  "r1069"
+ ],
+ "[ACP]acetyltransferase": [
+  "r1224",
+  "r562"
+ ],
+ "Fatty-acid synthase": [
+  "r1229",
+  "r1234",
+  "r1239",
+  "r1244",
+  "r1249",
+  "r1254",
+  "r1259",
+  "r567",
+  "r572",
+  "r577",
+  "r582",
+  "r587",
+  "r592",
+  "r602",
+  "r612",
+  "r622"
+ ],
+ "D-Ribose reductase": [
+  "r158"
+ ],
+ "Phosphomannomutase": [
+  "r191"
+ ],
+ "1,4-alpha-Glucan branching enzyme": [
+  "r207"
+ ],
+ "Alanine-glyoxylate transaminase": [
+  "r300"
+ ],
+ "Homoisocitrate dehydrogenase": [
+  "r353"
+ ],
+ "5-aminoimidazole-4-carboxamide ribonucleotide tr": [
+  "r432",
+  "r433"
+ ],
+ "GMP synthase": [
+  "r441"
+ ],
+ "Guanylate kinase": [
+  "r447",
+  "r450"
+ ],
+ "3-dehydrosphinganine reductase": [
+  "r831",
+  "r834",
+  "r837"
+ ],
+ "2-hydroxyacylsphingosine 1-beta-galactosyltransf": [
+  "r848",
+  "r849"
+ ],
+ "MIPC synthase": [
+  "r856",
+  "r857"
+ ],
+ "Galactosyltransferase": [
+  "r858",
+  "r859",
+  "r860"
+ ],
+ "Prenyltransferase": [
+  "r867"
+ ],
+ "Farnesyl diphosphate synthetase": [
+  "r868"
+ ],
+ "Squalene synthase": [
+  "r869"
+ ],
+ "2,3-oxidosqualene-lanosterol cyclase": [
+  "r871"
+ ],
+ "Cytochrome p450 lanosterol 14A-demethylase": [
+  "r872"
+ ],
+ "C-8 sterol isomerase": [
+  "r880"
+ ],
+ "C-24 sterol reductase": [
+  "r883"
+ ],
+ "PAPS reductase": [
+  "r902"
+ ]
+}

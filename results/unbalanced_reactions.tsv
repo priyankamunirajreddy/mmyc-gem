@@ -1,0 +1,58 @@
+reaction	name	imbalance	class
+r249	Lactic acid dehydrogenase	"{""H"": -2.0}"	proton only
+r250	Mitochondrial enzyme D-lactate ferricytochrome c oxidoreductase	"{""H"": -2.0}"	proton only
+r664	Acyl-CoA synthetase	"{""H"": -1.0}"	proton only
+r794	Glycerol-3-phosphate acyltransferase	"{""C"": -16.183, ""H"": -31.55, ""R"": 1.0}"	other
+r795	Glycerol-3-phosphate acyltransferase	"{""C"": -16.183, ""H"": -31.55, ""R"": 1.0}"	other
+r797	1-acylglycerol-3-phosphate acyltransferase	"{""C"": -16.183, ""H"": -31.55, ""R"": 1.0}"	other
+r800	Glycerol-3-phosphate acyltransferase	"{""C"": -16.026, ""H"": -30.994, ""R"": 1.0}"	other
+r801	Glycerol-3-phosphate acyltransferase	"{""C"": -16.026, ""H"": -30.994, ""R"": 1.0}"	other
+r803	1-acylglycerol-3-phosphate acyltransferase	"{""C"": -16.026, ""H"": -30.994, ""R"": 1.0}"	other
+r807	Glycerol-3-phosphate acyltransferase	"{""C"": -15.87, ""H"": -30.816, ""R"": 1.0}"	other
+r808	Glycerol-3-phosphate acyltransferase	"{""C"": -15.87, ""H"": -30.816, ""R"": 1.0}"	other
+r810	1-acylglycerol-3-phosphate acyltransferase	"{""C"": -15.87, ""H"": -30.816, ""R"": 1.0}"	other
+r817	Glycerol-3-phosphate acyltransferase	"{""C"": -16.107, ""H"": -30.872, ""R"": 1.0}"	other
+r818	1-acylglycerol-3-phosphate acyltransferase	"{""C"": -16.107, ""H"": -30.872, ""R"": 1.0}"	other
+r823	Phospholipase A2/lecithinase a/phosphatidase/phosphatidolipase/phospholipase A	"{""C"": 28.87, ""H"": 59.487, ""O"": 1.0, ""R"": -2.0}"	other
+r824	Phospholipase a2/lecithinase A/phosphatidase/phosphatidolipase/phospholipase a	"{""C"": 15.026, ""H"": 31.647}"	other
+r855	IPC synthase, mannosyl diphosphorylinositol ceramide synthase	"{""C"": -38.0, ""H"": -71.0, ""O"": -4.0}"	other
+r884	Glycerol-3-phosphate O-acyltransferase	"{""C"": -17.852, ""H"": -33.444, ""O"": -1.0, ""R"": 1.0}"	other
+r885	1-acylglycerol-3-phosphate O-acyltransferase	"{""C"": -15.852, ""H"": -29.444, ""O"": 1.0, ""R"": 1.0}"	other
+r888	sterol esterase	"{""C"": 16.852, ""H"": 30.74, ""R"": -1.0}"	other
+r889	Acylglycerol lipase	"{""H"": 30.74, ""C"": 16.852, ""R"": -1.0}"	other
+r890	Glycerol-3-phosphate O-acyltransferase	"{""C"": -17.396, ""H"": -31.448, ""O"": -1.0, ""R"": 1.0}"	other
+r891	Glycerol-3-phosphate O-acyltransferase	"{""C"": -15.396, ""H"": -31.448, ""O"": 1.0, ""R"": 1.0}"	other
+r893	1-acylglycerol-3-phosphate acyltransferase	"{""C"": -16.396, ""H"": -31.448, ""R"": 1.0}"	other
+r894	Triacylglycerol lipase	"{""H"": 31.089, ""C"": 16.396, ""R"": -1.0}"	other
+r895	Triacylglycerol lipase	"{""C"": 15.396, ""H"": 29.089, ""O"": -1.0, ""R"": -1.0}"	other
+r1321	?	"{""H"": -1.0}"	proton only
+r1902a	Naringinase	"{""O"": 3.0}"	proton+water
+r1933	Nigragillin biosynthesis	"{""C"": 4.0, ""H"": 2.0, ""O"": -3.0}"	other
+r1956	nygerone A synthesis	"{""C"": 16.0, ""H"": 13.0, ""N"": 1.0, ""O"": 4.0}"	other
+r1957	asperrubrol synthesis	"{""C"": 15.0, ""H"": 18.0, ""O"": 1.0}"	other
+r2092	Dioxigenation of decarboxylated carlosic acid	"{""H"": -1.0}"	proton only
+r2093	DtbA PKS	"{""O"": -1.0}"	proton+water
+r2094	DtbA PKS	"{""O"": -1.0}"	proton+water
+r2180	Superoxide dismutase	"{""H"": 1.0, ""O"": 2.0}"	proton+water
+r2181	Superoxide dismutase	"{""H"": 1.0, ""O"": 2.0}"	proton+water
+r2320	Superoxide dismutase	"{""H"": 1.0, ""O"": 2.0}"	proton+water
+r2325	4-amino-5-hydroxymethyl-2-methylpyrimidine phosphate synthase	"{""C"": -5.0, ""H"": -5.0, ""N"": -1.0, ""O"": -1.0}"	other
+r2331		"{""H"": -3.0, ""O"": 2.0, ""S"": 1.0}"	other
+r2374	Lipoyl-Transferase	"{""H"": 1.0, ""O"": -1.0, ""N"": 1.0}"	other
+r2586	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2587	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2588	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2589	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2590	Lumped beta oxidation for unsaturated fatty acid	"{""O"": -1.0}"	proton+water
+r2591	Lumped beta oxidation for unsaturated fatty acid	"{""O"": -1.0}"	proton+water
+r2592	Lumped beta oxidation for unsaturated fatty acid	"{""O"": -1.0}"	proton+water
+r2593	Lumped beta oxidation for unsaturated fatty acid	"{""O"": -1.0}"	proton+water
+r2594	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2595	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2596	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2597	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2598	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2599	Lumped beta oxidation for unsaturated fatty acid	"{""H"": 2.0, ""O"": -1.0}"	proton+water
+r2624	Acyl-CoA synthetase	"{""H"": 1.0}"	proton only
+r2628	Acyl-CoA synthetase	"{""H"": -6.0}"	proton only
+r2708	Riboflavin synthase	"{""C"": 13.0, ""H"": 18.0, ""N"": 4.0, ""O"": 6.0}"	other

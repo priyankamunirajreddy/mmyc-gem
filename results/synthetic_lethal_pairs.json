@@ -1,0 +1,44 @@
+[
+ {
+  "gene_a": "KXX74368.1",
+  "gene_b": "KXX78092.1",
+  "growth": -3.825710852343242e-17,
+  "single_a": 1.0,
+  "single_b": 0.9922
+ },
+ {
+  "gene_a": "KXX74368.1",
+  "gene_b": "KXX80665.1",
+  "growth": -1.91723352758711e-16,
+  "single_a": 1.0,
+  "single_b": 0.9922
+ },
+ {
+  "gene_a": "KXX78092.1",
+  "gene_b": "KXX81542.1",
+  "growth": 1.372917633032841e-16,
+  "single_a": 0.9922,
+  "single_b": 0.7608
+ },
+ {
+  "gene_a": "KXX77009.1",
+  "gene_b": "KXX78164.1",
+  "growth": -1.2111994508559972e-17,
+  "single_a": 1.0,
+  "single_b": 1.0
+ },
+ {
+  "gene_a": "KXX80665.1",
+  "gene_b": "KXX81542.1",
+  "growth": 8.63300105524847e-15,
+  "single_a": 0.9922,
+  "single_b": 0.7608
+ },
+ {
+  "gene_a": "KXX74847.1",
+  "gene_b": "KXX82005.1",
+  "growth": -9.126222557260494e-15,
+  "single_a": 1.0,
+  "single_b": 1.0
+ }
+]

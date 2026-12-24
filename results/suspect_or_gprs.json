@@ -1,0 +1,292 @@
+[
+ {
+  "reaction": "r107",
+  "name": "B-ketoacyl-ACP synthase (c10,0), fatty a",
+  "genes": {
+   "KXX73897.1": "YER061C",
+   "KXX75469.1": "YKL192C",
+   "KXX77070.1": "YKL055C",
+   "KXX77914.1": "",
+   "KXX78358.1": "",
+   "KXX79135.1": "YNR016C",
+   "KXX79927.1": ""
+  }
+ },
+ {
+  "reaction": "r1217",
+  "name": "UDP-D-galactose dehydrogenase",
+  "genes": {
+   "KXX73746.1": "YDL168W",
+   "KXX75882.1": "YNL331C",
+   "KXX81839.1": "YMR318C",
+   "KXX82886.1": "YHR104W"
+  }
+ },
+ {
+  "reaction": "r855",
+  "name": "IPC synthase, mannosyl diphosphorylinosi",
+  "genes": {
+   "KXX73794.1": "YLL031C",
+   "KXX77117.1": "YKL165C",
+   "KXX77301.1": "YKL004W"
+  }
+ },
+ {
+  "reaction": "r858",
+  "name": "Galactosyltransferase",
+  "genes": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  }
+ },
+ {
+  "reaction": "r859",
+  "name": "Galactosyltransferase",
+  "genes": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  }
+ },
+ {
+  "reaction": "r860",
+  "name": "Galactosyltransferase",
+  "genes": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  }
+ },
+ {
+  "reaction": "r867",
+  "name": "Prenyltransferase",
+  "genes": {
+   "KXX76508.1": "YPL069C",
+   "KXX78749.1": "YJL167W"
+  }
+ },
+ {
+  "reaction": "r868",
+  "name": "Farnesyl diphosphate synthetase (FPP syn",
+  "genes": {
+   "KXX76508.1": "YPL069C",
+   "KXX78749.1": "YJL167W"
+  }
+ },
+ {
+  "reaction": "r898",
+  "name": "lipid galactosyltransferase",
+  "genes": {
+   "KXX75260.1": "YOR149C",
+   "KXX78929.1": "YBR199W",
+   "KXX79012.1": "YGL142C",
+   "KXX80775.1": "YOR099W"
+  }
+ },
+ {
+  "reaction": "r32c",
+  "name": "Aconitate hydratase",
+  "genes": {
+   "KXX78256.1": "YLR304C",
+   "KXX80559.1": "YJL200C"
+  }
+ },
+ {
+  "reaction": "r33c",
+  "name": "Aconitate hydratase",
+  "genes": {
+   "KXX78256.1": "YLR304C",
+   "KXX80559.1": "YJL200C"
+  }
+ },
+ {
+  "reaction": "r2127",
+  "name": "Biotin sulfoxide reductase",
+  "genes": {
+   "KXX73582.1": "YDR297W",
+   "KXX73832.1": "YMR272C"
+  }
+ },
+ {
+  "reaction": "r2128",
+  "name": "Biotin sulfoxide reductase",
+  "genes": {
+   "KXX73582.1": "YDR297W",
+   "KXX73832.1": "YMR272C"
+  }
+ },
+ {
+  "reaction": "r2337",
+  "name": "Lipase",
+  "genes": {
+   "KXX74272.1": "",
+   "KXX74596.1": "",
+   "KXX75348.1": "YKL140W",
+   "KXX77156.1": "YDL052C",
+   "KXX77528.1": "",
+   "KXX77892.1": "YDR058C",
+   "KXX79703.1": "YKR089C",
+   "KXX81094.1": "YCR068W",
+   "KXX82651.1": ""
+  }
+ },
+ {
+  "reaction": "r2363",
+  "name": "Hydroquinone oxygenase",
+  "genes": {
+   "KXX76837.1": "YOL096C",
+   "KXX78712.1": "YGR255C",
+   "KXX80898.1": "YDR204W",
+   "KXX81992.1": "YOR125C",
+   "KXX83444.1": "YML110C"
+  }
+ },
+ {
+  "reaction": "r2379",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2500",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2501",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2502",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2503",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2504",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2505",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2506",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2507",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2508",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2509",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2510",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2511",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2584",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2600",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2603",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2665",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ },
+ {
+  "reaction": "r2667",
+  "name": "Carnitine O-acetyltransferase",
+  "genes": {
+   "KXX74233.1": "YAR035W",
+   "KXX83457.1": "YML042W"
+  }
+ }
+]

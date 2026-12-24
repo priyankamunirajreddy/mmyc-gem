@@ -1,0 +1,147 @@
+protein_id	yeast_ortholog	ec_numbers	human_ortholog	human_identity	human_qcov	excluded	reason
+KXX72800.1	YNL104C	2.3.3.13	False			False	
+KXX73018.1			False	29.6	96.9	False	
+KXX73034.1	YDR127W	1.1.1.25;2.5.1.19;2.7.1.71;4.2.1.10;4.2.3.4	False			False	
+KXX73149.1	YDR408C	2.1.2.2	False			False	
+KXX73220.1	YPL023C	1.5.1.20	False	33.9	95.3	False	
+KXX73326.1	YMR208W	2.7.1.36	False	33.3	75.7	False	
+KXX73385.1	YKR080W	1.5.1.15	False			False	
+KXX73467.1	YMR108W	2.2.1.6	False			False	
+KXX73468.1	YGR061C	6.3.5.3	False	36.4	93.8	False	
+KXX73582.1	YDR297W	1.-.-.-	False			False	
+KXX73700.1	YMR220W	2.7.4.2	False			False	
+KXX73726.1			False			False	
+KXX73795.1	YER091C	2.1.1.14	False			False	
+KXX73830.1			False	36.7	94.4	False	
+KXX73864.1			False			False	
+KXX74283.1	YER086W	4.3.1.19	False	33.1	49.5	False	
+KXX74440.1			False			False	
+KXX74546.1	YNL277W	2.3.1.31	False			False	
+KXX74831.1			False	26.6	55.7	False	
+KXX75090.1	YIL020C	5.3.1.16	False			False	
+KXX75248.1	YBR166C	1.3.1.13	False			False	
+KXX75289.1	YMR062C	2.3.1.1;2.3.1.35	False			False	
+KXX75292.1	YOR202W	4.2.1.19	False			False	
+KXX75363.1			False	30.2	76.5	False	
+KXX75426.1			False			False	
+KXX75551.1	YHL003C	2.3.1.24	False			False	
+KXX75619.1	YER170W	2.7.4.10	False	44.3	48.0	False	
+KXX75710.1	YHR100C	3.1.3.27	False			False	
+KXX75803.1			False			False	
+KXX75924.1			False	31.5	45.6	False	
+KXX76078.1	YCL004W	2.7.8.5	False	36.0	93.2	False	
+KXX76085.1	YJR095W		False	32.3	87.7	False	
+KXX76097.1	YGR060W	1.14.13.72	False	39.7	77.8	False	
+KXX76328.1	YDR287W	3.1.3.25	False	36.3	89.2	False	
+KXX76392.1	YER069W	1.2.1.38;2.7.2.8	False			False	
+KXX76393.1	YDR158W	1.2.1.11	False			False	
+KXX76628.1	YDR234W	4.2.1.36	False			False	
+KXX76717.1	YOR128C	4.1.1.21	False			False	
+KXX76753.1	YML008C	2.1.1.41	False			False	
+KXX76920.1	YMR300C	2.4.2.14	False	31.7	81.3	False	
+KXX76922.1	YER065C	4.1.3.1;4.1.3.30	False			False	
+KXX76991.1	YER055C	2.4.2.17	False			False	
+KXX77340.1	YML106W	2.4.2.10	False			False	
+KXX77720.1			False			False	
+KXX77790.1	YDL131W	2.3.3.14	False			False	
+KXX77970.1	YOL140W	2.6.1.11	False	33.0	82.7	False	
+KXX78047.1			False			False	
+KXX78096.1	YNR050C	1.5.1.10	False	39.3	94.1	False	
+KXX78106.1	YDR036C	3.1.2.4	False	39.0	71.6	False	
+KXX78321.1	YBL015W	3.1.2.1	False			False	
+KXX78331.1	YFR025C	3.1.3.15	False			False	
+KXX78540.1			False			False	
+KXX78543.1	YLR044C	4.1.1.-;4.1.1.1;4.1.1.43;4.1.1.74	False			False	
+KXX78731.1			False	38.7	94.6	False	
+KXX78741.1			False	32.0	51.4	False	
+KXX78826.1			False			False	
+KXX78855.1	YER052C	2.7.2.4	False			False	
+KXX78881.1	YDL198C		False			False	
+KXX78905.1	YGL009C	4.2.1.33	False	28.3	73.0	False	
+KXX79020.1	YKL211C	4.1.1.48;4.1.3.27	False			False	
+KXX79088.1			False	38.1	88.8	False	
+KXX79104.1			False			False	
+KXX79323.1	YGR157W	2.1.1.17;2.1.1.71	False			False	
+KXX79422.1	YML075C	1.1.1.34	False	57.8	37.3	False	
+KXX79459.1			False			False	
+KXX79500.1			False			False	
+KXX79515.1	YBR248C	2.4.2.-;4.1.3.-	False			False	
+KXX79707.1			False	38.5	85.6	False	
+KXX79747.1	YDR035W	2.5.1.54	False			False	
+KXX80257.1	YGR175C	1.14.14.17	False	37.8	96.4	False	
+KXX80395.1	YBR126C	2.4.1.15;3.1.3.12	False			False	
+KXX80501.1			False			False	
+KXX80615.1	YDR354W	2.4.2.18	False			False	
+KXX81161.1			False	39.7	98.8	False	
+KXX81226.1	YER015W	6.2.1.3	False	38.1	91.5	False	
+KXX81267.1	YNL280C	1.3.1.70	False	36.3	100.0	False	
+KXX81568.1	YJR139C	1.1.1.3	False			False	
+KXX81781.1	YLR355C	1.1.1.86	False			False	
+KXX81971.1	YGL026C	4.2.1.20	False			False	
+KXX82114.1	YIL116W	2.6.1.9	False			False	
+KXX82138.1	YMR015C	1.14.19.41	False	24.5	74.2	False	
+KXX82149.1			False	33.8	43.5	False	
+KXX82187.1	YLR241W		False			False	
+KXX82256.1	YEL046C	4.1.2.48	False			False	
+KXX82356.1			False			False	
+KXX82540.1			False			False	
+KXX82686.1			False			False	
+KXX82718.1	YAR015W	6.3.2.6	False			False	
+KXX82789.1			False			False	
+KXX82841.1	YGL202W	2.6.1.39;2.6.1.57;2.6.1.7	False	30.4	75.0	False	
+KXX82940.1	YCL030C	1.1.1.23;3.5.4.19;3.6.1.31	False			False	
+KXX82942.1	YMR165C	3.1.3.4	False	46.4	32.2	False	
+KXX83053.1	YGL001C	1.1.1.170	False	35.3	93.0	False	
+KXX83135.1	YPR074C	2.2.1.1	False			False	
+KXX83222.1			False	35.8	27.8	False	
+KXX83234.1			False			False	
+KXX83402.1	YPR060C	5.4.99.5	False			False	
+KXX83433.1	YLR328W	2.7.7.1;2.7.7.18	False	38.1	69.2	False	
+KXX72872.1	YBL039C	6.3.4.2	True	53.1	97.1	True	close human orthologue
+KXX73208.1	YLR056W	1.14.19.20	True	56.7	68.8	True	close human orthologue
+KXX73391.1	YDR502C	2.5.1.6	True	70.4	94.1	True	close human orthologue
+KXX73578.1	YKL035W	2.7.7.9	True	55.9	86.1	True	close human orthologue
+KXX73831.1	YPR113W	2.7.8.11	True	51.2	52.8	True	close human orthologue
+KXX74003.1	YJL153C	5.5.1.4	True	57.9	94.3	True	close human orthologue
+KXX74320.1	YLR359W	4.3.2.2	True	54.6	94.9	True	close human orthologue
+KXX74507.1	YNR043W	4.1.1.33	True	49.0	98.7	True	close human orthologue
+KXX74956.1			True	44.9	79.8	True	close human orthologue
+KXX75101.1			True	60.0	84.2	True	close human orthologue
+KXX75225.1	YOR245C	2.3.1.20;2.3.1.22;2.3.1.26	True	41.1	58.1	True	close human orthologue
+KXX75498.1	YJR077C		True	43.1	89.6	True	close human orthologue
+KXX75663.1	YHR074W	6.3.5.1	True	50.1	98.9	True	close human orthologue
+KXX76122.1	YKL104C	2.6.1.16	True	54.6	100.0	True	close human orthologue
+KXX76371.1	YGR204W	1.5.1.5;3.5.4.9;6.3.4.3	True	59.1	100.0	True	close human orthologue
+KXX76390.1	YFR047C	2.4.2.19	True	47.1	94.5	True	close human orthologue
+KXX76539.1	YKL067W	2.7.4.6	True	67.8	100.0	True	close human orthologue
+KXX76839.1	YML126C	2.3.3.10	True	51.9	98.5	True	close human orthologue
+KXX76853.1			True	55.1	82.9	True	close human orthologue
+KXX76982.1	YOR074C	2.1.1.45	True	55.2	93.8	True	close human orthologue
+KXX77168.1	YGL234W	6.3.3.1;6.3.4.13	True	48.1	97.7	True	close human orthologue
+KXX77205.1	YBR192W		True	41.0	83.8	True	close human orthologue
+KXX77282.1	YLR058C	2.1.2.1	True	60.0	96.3	True	close human orthologue
+KXX77343.1	YGL055W	1.14.19.1	True	40.6	58.1	True	close human orthologue
+KXX77900.1	YBR011C	3.6.1.1	True	51.4	65.8	True	close human orthologue
+KXX77902.1	YKL024C	2.7.4.14	True	50.3	53.0	True	close human orthologue
+KXX77939.1	YPL117C	5.3.3.2	True	54.5	85.9	True	close human orthologue
+KXX78040.1	YJR073C	2.1.1.17;2.1.1.71	True	47.4	91.5	True	close human orthologue
+KXX78400.1			True	50.1	94.1	True	close human orthologue
+KXX79064.1	YNL220W	6.3.4.4	True	47.9	99.5	True	close human orthologue
+KXX79135.1	YNR016C	6.3.4.14	True	47.5	92.9	True	close human orthologue
+KXX79390.1	YBR029C	2.7.7.41	True	42.8	81.5	True	close human orthologue
+KXX79468.1	YDL142C	2.7.8.41	True	41.6	78.6	True	close human orthologue
+KXX79970.1	YOL058W	6.3.4.5	True	51.4	96.7	True	close human orthologue
+KXX80148.1	YDL103C	2.7.7.23	True	45.2	94.5	True	close human orthologue
+KXX80164.1	YDL140C		True	51.1	83.4	True	close human orthologue
+KXX80777.1			True	51.8	86.4	True	close human orthologue
+KXX80794.1	YBR218C	6.4.1.1	True	53.8	96.6	True	close human orthologue
+KXX81041.1	YHR018C	4.3.2.1	True	52.1	97.4	True	close human orthologue
+KXX81113.1			True	53.4	86.3	True	close human orthologue
+KXX81221.1	YJL088W	2.1.3.3	True	48.4	78.5	True	close human orthologue
+KXX81677.1	YMR105C	5.4.2.2;5.4.2.7	True	52.7	100.0	True	close human orthologue
+KXX81821.1	YJL130C	2.1.3.2;6.3.5.5	True	51.2	99.0	True	close human orthologue
+KXX81895.1	YEL058W	5.4.2.3	True	48.1	94.9	True	close human orthologue
+KXX82054.1	YER043C	3.3.1.1	True	71.9	98.4	True	close human orthologue
+KXX82534.1	YER070W	1.17.4.1	True	74.2	82.9	True	close human orthologue
+KXX83087.1	YJR109C	2.1.3.2;6.3.5.5	True	55.6	90.5	True	close human orthologue
+KXX83443.1			True	51.3	92.2	True	close human orthologue

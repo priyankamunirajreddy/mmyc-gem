@@ -1,0 +1,15 @@
+{
+ "medium": "YPD-like",
+ "n": 439,
+ "TP": 23,
+ "FP": 29,
+ "FN": 78,
+ "TN": 309,
+ "accuracy": 0.7562642369020501,
+ "precision": 0.4423076923076923,
+ "recall": 0.22772277227722773,
+ "f1": 0.3006535947712418,
+ "baseline": 0.23006833712984054,
+ "enrichment": 1.9225057121096725,
+ "source": "Stanford yeast deletion project inviable ORFs (1122) via yeast-GEM"
+}
