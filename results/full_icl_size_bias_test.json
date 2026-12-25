@@ -1,0 +1,9 @@
+{
+ "N": 1471,
+ "small_in_library": 239,
+ "top_n": 50,
+ "small_in_top": 23,
+ "expected": 8.12,
+ "enrichment": 2.83,
+ "p": 4.6187457346473374e-07
+}
