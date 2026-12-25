@@ -49,8 +49,14 @@ matters clinically, because *Madurella* species are morphologically similar,
 non-sporulating, and distinguishable only by molecular identification, so the
 treating clinician usually does not know which species is present.
 
-A virtual screen of 217 approved anti-infective compounds returned no compound
-we are willing to nominate as a hit, in either species screened.
+A virtual screen of the complete approved small-molecule library (1,489
+compounds) against isocitrate lyase nominates no hit, but explains why: the
+pocket preferentially binds small carboxylate- and hydroxyl-bearing molecules
+resembling its substrate. Citric acid, a substrate isomer, ranks 15 of 1,471
+without having been selected, and molecules of ≤16 heavy atoms are enriched
+2.8-fold in the top 50 after size correction (p = 4.6 × 10⁻⁷). No approved drug
+resembles isocitrate, which points to substrate-analogue rather than
+repurposing chemistry.
 
 Three methodological results are reported because they are reusable. First,
 automated EC-based gene–protein–reaction assignment manufactures false
@@ -199,7 +205,11 @@ Structures were retrieved from AlphaFold DB (model version 6). Docking boxes
 were centred on UniProt-curated active and binding sites. Screening used
 AutoDock Vina 1.2.5 in two stages — a coarse pass at exhaustiveness 2 and
 refinement of the top compounds at exhaustiveness 8 — against all approved
-ATC-class J and P small molecules in ChEMBL plus reference antifungals.
+ATC-class J and P small molecules in ChEMBL plus reference antifungals. The
+complete approved small-molecule library was subsequently screened against
+isocitrate lyase at exhaustiveness 4: of 2,352 compounds, 1,495 could be
+prepared (856 are metal complexes outside the Vina force field and caspofungin
+exceeds its 32-torsion limit) and 1,489 were docked.
 Ligands were prepared with RDKit and Meeko. Pocket conservation between species
 was assessed by global pairwise alignment (BLOSUM62, gap open −11, extend −1).
 
@@ -390,9 +400,11 @@ entry point at the wrong residues of the corrected protein.
 
 ### The virtual screen returned no hit
 
-217 approved anti-infectives were docked against isocitrate lyase and the top 26
-refined against both docked targets. **No compound is nominated as a hit.**
-Three results explain why:
+Two screens were run against isocitrate lyase: 217 approved anti-infectives
+(ATC classes J and P), with the top 26 refined against both docked targets; and
+subsequently **the complete approved small-molecule library, 1,489 compounds**,
+of which 1,471 produced a valid pose. **No compound is nominated as a hit in
+either.** Three results explain why:
 
 1. **The methionine synthase pocket scores promiscuously.** All five azoles
    tested score between −8.1 and −9.9 kcal mol⁻¹, better than anything scores
@@ -412,6 +424,39 @@ Two observations survive. **Itraconazole scores poorly against isocitrate
 lyase**, the correct result since it acts elsewhere, and a working negative
 control. And **cabotegravir is the only selective compound**, preferring
 isocitrate lyase over methionine synthase by 3.75 kcal mol⁻¹.
+
+### The complete library shows *why* nothing binds
+
+Screening the full library changed no conclusion — the best size-corrected
+outlier moved from z = −2.73 (243 compounds) to −3.30 (1,489), and only two
+compounds clear z ≤ −3, droxidopa and sulfanilamide, both small substrate-like
+acids. Sulfanilamide appears at the top of both screens, scored independently
+against different library compositions.
+
+What the full library adds is a mechanism. The top of the ranking is not
+arbitrary: it is dominated by small carboxylic acids, catechols and amino acids
+— droxidopa, ascorbic acid, dopamine, mafenide, levodopa, tyrosine, carglumic
+acid, aminosalicylic acid. **Isocitrate lyase cleaves isocitrate, a
+tricarboxylic acid.** The pocket is selecting the chemistry it evolved to bind.
+
+Two measurements support this. Molecules of ≤16 heavy atoms are 239 of 1,471 in
+the library but **23 of the top 50** after size correction — 2.83-fold
+enrichment, hypergeometric p = 4.6 × 10⁻⁷. Since the size correction removes
+the systematic score–size trend, a preference for small polar molecules that
+survives it reflects chemistry rather than the metric.
+
+And **citric acid ranks 15 of 1,471.** Citrate is a near-isomer of isocitrate —
+effectively the substrate. It entered the library because it is an approved
+compound, not by selection, and the pocket was defined from curated residue
+annotations with no reference to substrate chemistry. The screen therefore
+recovered the substrate analogue independently, which is evidence that the
+pocket definition and box placement are correct.
+
+The negative result is thus mechanistic rather than empty: the pocket binds
+substrate mimics, no approved drug resembles isocitrate, and the appropriate
+next step is fragment-based or substrate-analogue design rather than
+repurposing. This is consistent with known isocitrate lyase inhibitors in other
+organisms, which are substrate mimics.
 
 ### Docking does not transfer between orthologues with identical pockets
 
@@ -466,6 +511,15 @@ reciprocal-best-hit reconstruction cannot represent gene amplification. And the
 cross-species docking shows that a conserved binding site does not imply a
 transferable ranking — a prediction we stated, tested and had refuted by our own
 data.
+
+The screening result is worth distinguishing from a bare failure. A screen that
+returns nothing is uninformative; one that returns substrate mimics tells you
+what the pocket wants. Recovering citrate, a substrate isomer, in the top 1% of
+1,471 approved compounds — from a pocket defined without reference to substrate
+chemistry — both validates the pocket and explains the absence of drug-like
+hits. Repurposing libraries contain no molecules shaped like isocitrate, so the
+screen could not have succeeded, and knowing that is more useful than a longer
+list of non-hits.
 
 ### Limitations
 
@@ -526,6 +580,8 @@ Key files: `model/model_v10.xml` and `model/model_v10_biomodels.xml`;
 `results/biomass_sensitivity_v2.json`; `results/synthetic_lethal_pairs.tsv`;
 `results/gapfill_dossier.tsv`; `results/coarse_icl.tsv`;
 `results/refine_icl.tsv`; `results/refine_metE.tsv`;
+`results/full_icl.tsv`; `results/full_icl_ranked.json`;
+`results/full_icl_size_bias_test.json`;
 `results/scedo_icl.tsv`; `results/scedo_metE.tsv`;
 `results/cross_species_docking.json`; `results/size_corrected_ranking.json`;
 `comparative/` (three species models, core target sets, benchmark comparison,
