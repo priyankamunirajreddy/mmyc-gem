@@ -1,0 +1,29 @@
+{
+ "objective": {
+  "value": 0.188438,
+  "status": "optimal",
+  "reaction": "1.0*DRAIN_Biomass - 1.0*DRAIN_Biomass_reverse_fcc30"
+ },
+ "gene_deletion": {
+  "n": 1140,
+  "n_lethal": 106
+ },
+ "reaction_deletion": {
+  "n": 2184,
+  "n_lethal": 267
+ },
+ "software": {
+  "cobrapy": "0.32.1",
+  "solver": "glpk_interface",
+  "model": "iMM1140",
+  "sbml": "model_iMM1140_biomodels.xml"
+ },
+ "fva": {
+  "n_reactions": 2184,
+  "fraction_of_optimum": 1.0,
+  "n_zero_flux_at_optimum": 1607,
+  "n_fixed_at_optimum": 1908,
+  "note": "Counts are at 100% of optimum, where many reactions are forced to a single value. 'zero_flux_at_optimum' is NOT the set of blocked reactions; see n_blocked_any_condition.",
+  "n_blocked_any_condition": 719
+ }
+}

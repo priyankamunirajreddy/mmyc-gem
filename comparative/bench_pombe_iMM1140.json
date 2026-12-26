@@ -1,0 +1,16 @@
+{
+ "benchmark": "S. pombe (Kim 2010 via DEG 15)",
+ "n": 734,
+ "TP": 30,
+ "FP": 17,
+ "FN": 172,
+ "TN": 515,
+ "accuracy": 0.743,
+ "precision": 0.638,
+ "recall": 0.149,
+ "base_rate": 0.275,
+ "enrichment": 2.32,
+ "fisher_p": 7.833369175033243e-08,
+ "orthologue_coverage": 734,
+ "caveat": "viable = S. pombe proteome minus the DEG essential set; Kim et al. covered ~98.4% of genes, so a few 'viable' calls may be untested"
+}

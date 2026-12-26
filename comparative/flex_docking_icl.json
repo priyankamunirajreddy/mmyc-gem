@@ -1,0 +1,52 @@
+{
+ "n": 25,
+ "n_selected": 26,
+ "not_completed": [
+  "ITRACONAZOLE"
+ ],
+ "mean_change": 0.053,
+ "median_change": -0.002,
+ "improved": 13,
+ "worsened": 12,
+ "min_change": -1.005,
+ "max_change": 1.583,
+ "spearman_rigid_vs_flex": 0.465,
+ "top5_overlap": 1,
+ "best_compound": "MAFENIDE",
+ "best_flexible_score": -8.311,
+ "score_spread_kcal": 2.72,
+ "flexible_residues": {
+  "flexres": "A:252,A:108,A:177,A:217,A:434",
+  "residues": [
+   {
+    "pos": 252,
+    "aa": "R",
+    "chi": 4
+   },
+   {
+    "pos": 108,
+    "aa": "W",
+    "chi": 2
+   },
+   {
+    "pos": 177,
+    "aa": "D",
+    "chi": 2
+   },
+   {
+    "pos": 217,
+    "aa": "H",
+    "chi": 2
+   },
+   {
+    "pos": 434,
+    "aa": "N",
+    "chi": 2
+   }
+  ],
+  "torsions": 12
+ },
+ "exhaustiveness": 8,
+ "vina": "1.2.5",
+ "receptor": "AF-A0A175VZY6-F1-v6"
+}

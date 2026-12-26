@@ -1,0 +1,9 @@
+{
+ "n_testable_both": 432,
+ "agreement": 333,
+ "agreement_pct": 77.1,
+ "essential_both": 76,
+ "viable_both": 257,
+ "cerevisiae_only": 30,
+ "pombe_only": 69
+}

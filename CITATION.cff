@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: >-
-  iMM776: a genome-scale metabolic model of Madurella mycetomatis
+  iMM1140: genome-scale metabolic models of four eumycetoma agents,
   with metabolism-derived antifungal target prioritisation
 message: If you use this model, software or data, please cite it as below.
 type: software
@@ -13,31 +13,40 @@ authors:
       Engineering, Bengaluru, India
 repository-code: https://github.com/priyankamunirajreddy/mmyc-gem
 abstract: >-
-  The first genome-scale metabolic reconstruction of Madurella
-  mycetomatis, the principal agent of eumycetoma, a WHO neglected
-  tropical disease. The model contains 2045 reactions, 1817
-  metabolites and 779 genes across seven compartments and grows on a
-  defined minimal medium. Single-gene deletion predicts 161 essential
-  genes; predictions are enriched 1.98-fold for true essentiality
-  against experimental deletion phenotypes transferred from
-  Saccharomyces cerevisiae orthologues (Fisher exact p = 2.78e-5) and
-  recover five enzymes targeted by existing antifungals. Removing
-  genes with a close human orthologue leaves 108 candidate targets,
-  three of which are also detected by published proteomics of grains
-  recovered from infected tissue. The repository additionally contains
-  a corrected gene model for aspartate-semialdehyde dehydrogenase, a
-  reproducible docking pipeline, and a virtual screen of 217 approved
-  anti-infectives that returned no nominated hit.
+  The first genome-scale metabolic reconstructions of eumycetoma
+  agents, a group of fungi causing a WHO neglected tropical disease
+  for which no metabolic model previously existed. iMM1140, the model
+  of Madurella mycetomatis strain mm55, contains 2184 reactions, 1782
+  metabolites and 1140 genes across seven compartments and grows on a
+  defined minimal medium; models of M. fahalii, M. pseudomycetomatis
+  and Scedosporium apiospermum are included. Single-gene deletion
+  predicts 106 essential genes, enriched 2.44-fold for true
+  essentiality against experimental deletion phenotypes transferred
+  from Saccharomyces cerevisiae orthologues (precision 0.558, base
+  rate 0.228, n = 473, Fisher exact p = 8.02e-07). Two targets are
+  conserved across all four agents and detected in published
+  proteomics of grains from infected tissue: cobalamin-independent
+  methionine synthase and aspartate-semialdehyde dehydrogenase. The
+  repository also contains a DHN-melanin pathway extension whose
+  gene-redundancy structure reproduces the published in vivo outcome
+  of two melanin-pathway inhibitors, a corrected gene model for
+  aspartate-semialdehyde dehydrogenase, a structure-based comparison
+  of the CYP51 azole pocket against human CYP51A1, an evidence
+  dossier for reactions retained without gene assignment, and a
+  reproducible docking pipeline with a screen of the complete
+  approved small-molecule library.
 keywords:
   - eumycetoma
   - mycetoma
   - Madurella mycetomatis
+  - Scedosporium apiospermum
   - neglected tropical disease
   - genome-scale metabolic model
   - flux balance analysis
   - constraint-based modelling
   - antifungal target identification
+  - DHN-melanin
   - cobrapy
 license: MIT
-version: 1.0.0
-date-released: "2026-12-24"
+version: 2.0.0
+date-released: "2026-12-26"

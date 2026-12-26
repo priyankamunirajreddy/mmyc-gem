@@ -1,0 +1,20 @@
+{
+ "methionine synthase": {
+  "mm": "KXX73795.1",
+  "fah": "XP_070921895.1",
+  "identity_pct": 97.0,
+  "residues_differing": 23,
+  "pocket_n": 16,
+  "pocket_identical": 16,
+  "pocket_differences": []
+ },
+ "isocitrate lyase": {
+  "mm": "KXX76922.1",
+  "fah": "XP_070916795.1",
+  "identity_pct": 98.0,
+  "residues_differing": 11,
+  "pocket_n": 14,
+  "pocket_identical": 14,
+  "pocket_differences": []
+ }
+}

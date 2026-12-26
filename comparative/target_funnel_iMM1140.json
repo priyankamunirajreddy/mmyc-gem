@@ -1,0 +1,13 @@
+{
+ "essential": 106,
+ "human_removed": 35,
+ "candidates": 71,
+ "grain_observed": 3,
+ "grain_expected": 2.37,
+ "p": 0.426,
+ "grain_hits": [
+  "KXX73795.1",
+  "KXX76393.1",
+  "KXX76922.1"
+ ]
+}

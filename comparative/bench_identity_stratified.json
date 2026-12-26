@@ -1,0 +1,2367 @@
+[
+ {
+  "identity": 23.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 26.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 26.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 27.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 27.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 28.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 28.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 29.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 30.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 30.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 30.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 31.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 31.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 31.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 32.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 32.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 32.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 32.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 32.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 32.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 33.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 33.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 33.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 33.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 33.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 34.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 34.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 34.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 34.4,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 34.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 35.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 35.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 35.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 35.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 35.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 35.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 35.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 36.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 36.0,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 36.1,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 36.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 36.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 36.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 36.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 36.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 37.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 37.8,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 38.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 38.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 38.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 38.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 38.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 38.6,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 38.6,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 38.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 38.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 38.8,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 38.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 39.0,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.5,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 39.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 40.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.2,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.4,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 41.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 41.9,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 42.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 42.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 43.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.1,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 43.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.8,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 43.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.0,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 44.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.7,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 44.9,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 45.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 45.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 45.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 45.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 45.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 45.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 45.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 45.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.0,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.0,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 46.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.2,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 46.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 46.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 46.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 47.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 47.7,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 47.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 48.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 48.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 48.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 48.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 48.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 48.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 48.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 48.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 49.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 49.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.4,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 49.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 49.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 49.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 50.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 50.2,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.3,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 50.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 51.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 51.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 51.8,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 51.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 52.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 52.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 52.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 52.8,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 52.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.1,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 53.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 53.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 54.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.1,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 54.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 54.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 54.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 54.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 54.9,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 55.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 55.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 55.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.4,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 55.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.5,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 55.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 55.9,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 56.0,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 56.1,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 56.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 56.4,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 56.4,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 56.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 56.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 56.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 56.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 56.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 56.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 57.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 57.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 58.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.1,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 58.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 58.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 58.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 58.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 59.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.1,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 59.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 59.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 59.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 60.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 60.1,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 60.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 60.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 60.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 60.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 60.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 60.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 60.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 60.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 60.6,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 60.7,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 61.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.2,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 61.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 61.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 61.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 61.8,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 62.0,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.3,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 62.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 62.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 62.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 62.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 62.9,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 63.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 63.2,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 63.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 63.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 63.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 63.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 63.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 63.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 63.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 64.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 64.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 64.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 64.3,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 64.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 64.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 64.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 64.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.1,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 65.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 66.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.1,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 66.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 66.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 66.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 67.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 67.4,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 67.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 67.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 67.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 67.8,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 67.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 68.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 68.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 68.1,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 68.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 68.5,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 68.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 69.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 69.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 69.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 70.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 70.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 71.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 71.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 71.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 71.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 72.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 72.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 72.1,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 72.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 72.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 73.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 73.6,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 73.7,
+  "predicted_essential": true,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 73.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 73.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 74.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 74.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 74.9,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 75.1,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 75.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 76.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 76.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 76.6,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 76.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 77.4,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 77.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 78.5,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 78.6,
+  "predicted_essential": true,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 78.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 79.3,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 80.0,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 80.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 81.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 82.3,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 82.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 84.0,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 84.8,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 85.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 87.2,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 87.7,
+  "predicted_essential": false,
+  "yeast_inviable": true
+ },
+ {
+  "identity": 88.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 89.7,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 93.2,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ },
+ {
+  "identity": 94.9,
+  "predicted_essential": false,
+  "yeast_inviable": false
+ }
+]
