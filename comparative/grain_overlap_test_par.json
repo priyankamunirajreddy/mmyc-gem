@@ -1,0 +1,8 @@
+{
+ "model_genes": 1137,
+ "candidates": 70,
+ "grain_in_model": 38,
+ "observed": 3,
+ "expected": 2.34,
+ "p": 0.4185
+}

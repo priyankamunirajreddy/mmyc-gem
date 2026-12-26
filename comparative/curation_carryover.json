@@ -1,0 +1,15 @@
+{
+ "removed_aniger_secondary_metabolites": [
+  "r1933",
+  "r1956",
+  "r1957",
+  "r2634",
+  "r2714",
+  "r2806"
+ ],
+ "cyp51_complex": {
+  "old": "KXX80456.1",
+  "new": "KXX77924.1 and KXX80456.1"
+ },
+ "gprs_transferred_from_v10": 3
+}

@@ -1,0 +1,241 @@
+[
+ {
+  "id": "r188",
+  "name": "Mannitol-1-phosphatase (Mannitol-1-phosphate phosphatase)",
+  "template_gpr": "An16g03800",
+  "unmapped": [
+   "An16g03800"
+  ]
+ },
+ {
+  "id": "r191",
+  "name": "Phosphomannomutase",
+  "template_gpr": "An07g06780 or An18g06500",
+  "unmapped": [
+   "An07g06780",
+   "An18g06500"
+  ]
+ },
+ {
+  "id": "r207",
+  "name": "1,4-alpha-Glucan branching enzyme",
+  "template_gpr": "An14g04190",
+  "unmapped": [
+   "An14g04190"
+  ]
+ },
+ {
+  "id": "r208",
+  "name": "1,3-alpha-Glucan (Pseudonigeran) synthase",
+  "template_gpr": "An01g06120 or An02g03260 or An04g09890 or An09g03070 or An12g02450 or An14g04190 or An15g07810",
+  "unmapped": [
+   "An01g06120",
+   "An02g03260",
+   "An04g09890",
+   "An09g03070",
+   "An12g02450",
+   "An14g04190",
+   "An15g07810"
+  ]
+ },
+ {
+  "id": "r209",
+  "name": "1,3-alpha-1,4-alpha-Glucan (Nigeran) synthase",
+  "template_gpr": "An01g06120 or An02g03260 or An04g09890 or An09g03070 or An12g02450 or An14g04190 or An15g07810",
+  "unmapped": [
+   "An01g06120",
+   "An02g03260",
+   "An04g09890",
+   "An09g03070",
+   "An12g02450",
+   "An14g04190",
+   "An15g07810"
+  ]
+ },
+ {
+  "id": "r432",
+  "name": "5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase",
+  "template_gpr": "An04g02060",
+  "unmapped": [
+   "An04g02060"
+  ]
+ },
+ {
+  "id": "r433",
+  "name": "5-aminoimidazole-4-carboxamide ribonucleotide (AICAR) transformylase / IMP cyclohydrolase",
+  "template_gpr": "An04g02060",
+  "unmapped": [
+   "An04g02060"
+  ]
+ },
+ {
+  "id": "r437",
+  "name": "Ribonucleotide reductase",
+  "template_gpr": "An04g01080 and An14g06870",
+  "unmapped": [
+   "An14g06870"
+  ]
+ },
+ {
+  "id": "r441",
+  "name": "GMP synthase",
+  "template_gpr": "An02g14520",
+  "unmapped": [
+   "An02g14520"
+  ]
+ },
+ {
+  "id": "r445",
+  "name": "Ribonucleotide reductase",
+  "template_gpr": "An04g01080 and An14g06870",
+  "unmapped": [
+   "An14g06870"
+  ]
+ },
+ {
+  "id": "r447",
+  "name": "Guanylate kinase",
+  "template_gpr": "An01g07070 or An08g00290",
+  "unmapped": [
+   "An01g07070",
+   "An08g00290"
+  ]
+ },
+ {
+  "id": "r450",
+  "name": "Guanylate kinase",
+  "template_gpr": "An01g07070 or An08g00290",
+  "unmapped": [
+   "An01g07070",
+   "An08g00290"
+  ]
+ },
+ {
+  "id": "r479",
+  "name": "Carbamoyl-phosphate synthetase, aspartate transcarbamylase, and glutamine amidotransferase",
+  "template_gpr": "An16g04960 and An16g04970 and An16g04970 and An17g00820",
+  "unmapped": [
+   "An16g04960"
+  ]
+ },
+ {
+  "id": "r493",
+  "name": "Ribonucleotide reductase, small subunit (alt), beta chain",
+  "template_gpr": "An04g01080 and An14g06870",
+  "unmapped": [
+   "An14g06870"
+  ]
+ },
+ {
+  "id": "r494",
+  "name": "Ribonucleotide reductase, small subunit (alt), beta chain",
+  "template_gpr": "An04g01080 and An14g06870",
+  "unmapped": [
+   "An14g06870"
+  ]
+ },
+ {
+  "id": "r848",
+  "name": "2-hydroxyacylsphingosine 1-beta-galactosyltransferase",
+  "template_gpr": "An04g08370",
+  "unmapped": [
+   "An04g08370"
+  ]
+ },
+ {
+  "id": "r849",
+  "name": "2-hydroxyacylsphingosine 1-beta-galactosyltransferase",
+  "template_gpr": "An04g08370",
+  "unmapped": [
+   "An04g08370"
+  ]
+ },
+ {
+  "id": "r856",
+  "name": "MIPC synthase",
+  "template_gpr": "An05g02310 and An09g00100 and An15g00630",
+  "unmapped": [
+   "An05g02310",
+   "An09g00100",
+   "An15g00630"
+  ]
+ },
+ {
+  "id": "r857",
+  "name": "MIPC synthase",
+  "template_gpr": "An05g02310 and An09g00100 and An15g00630",
+  "unmapped": [
+   "An05g02310",
+   "An09g00100",
+   "An15g00630"
+  ]
+ },
+ {
+  "id": "r858",
+  "name": "Galactosyltransferase",
+  "template_gpr": "An01g09810",
+  "unmapped": [
+   "An01g09810"
+  ]
+ },
+ {
+  "id": "r859",
+  "name": "Galactosyltransferase",
+  "template_gpr": "An01g09810",
+  "unmapped": [
+   "An01g09810"
+  ]
+ },
+ {
+  "id": "r860",
+  "name": "Galactosyltransferase",
+  "template_gpr": "An01g09810",
+  "unmapped": [
+   "An01g09810"
+  ]
+ },
+ {
+  "id": "r867",
+  "name": "Prenyltransferase",
+  "template_gpr": "An11g02500",
+  "unmapped": [
+   "An11g02500"
+  ]
+ },
+ {
+  "id": "r880",
+  "name": "C-8 sterol isomerase (ERG1)",
+  "template_gpr": "An01g03350",
+  "unmapped": [
+   "An01g03350"
+  ]
+ },
+ {
+  "id": "r902",
+  "name": "PAPS reductase",
+  "template_gpr": "An11g09780",
+  "unmapped": [
+   "An11g09780"
+  ]
+ },
+ {
+  "id": "RNApolym",
+  "name": "DNA-directed RNA polymerase",
+  "template_gpr": "An01g07250 and An02g11470 and An13g00280 and An15g05780 and An01g02200 and An01g04380 and An01g05740 and An01g11950 and An01g12710 and An02g01800 and An02g05460 and An02g11440 and An08g07050 and An09g04100 and An11g01770 and An11g09370 and An12g00720 and An12g00780 and An12g03900 and An15g00700 and An16g07430",
+  "unmapped": [
+   "An02g11440",
+   "An11g09370",
+   "An12g00780",
+   "An15g05780"
+  ]
+ },
+ {
+  "id": "r1069",
+  "name": "",
+  "template_gpr": "An13g02020 or An07g08810",
+  "unmapped": [
+   "An07g08810",
+   "An13g02020"
+  ]
+ }
+]

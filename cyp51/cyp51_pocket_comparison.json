@@ -1,0 +1,122 @@
+{
+ "pocket": [
+  {
+   "human": "F83",
+   "fungal": "Y68",
+   "identical": false,
+   "same_class": true
+  },
+  {
+   "human": "F111",
+   "fungal": "T96",
+   "identical": false,
+   "same_class": false
+  },
+  {
+   "human": "Y113",
+   "fungal": "V98",
+   "identical": false,
+   "same_class": false
+  },
+  {
+   "human": "Y137",
+   "fungal": "Y122",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "L140",
+   "fungal": "L125",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "T141",
+   "fungal": "T126",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "F145",
+   "fungal": "F130",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "F240",
+   "fungal": "F229",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "H242",
+   "fungal": "P231",
+   "identical": false,
+   "same_class": false
+  },
+  {
+   "human": "W245",
+   "fungal": "F234",
+   "identical": false,
+   "same_class": true
+  },
+  {
+   "human": "G313",
+   "fungal": "A302",
+   "identical": false,
+   "same_class": true
+  },
+  {
+   "human": "L314",
+   "fungal": "L303",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "L316",
+   "fungal": "M305",
+   "identical": false,
+   "same_class": true
+  },
+  {
+   "human": "A317",
+   "fungal": "A306",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "I385",
+   "fungal": "S374",
+   "identical": false,
+   "same_class": false
+  },
+  {
+   "human": "M386",
+   "fungal": "I375",
+   "identical": false,
+   "same_class": true
+  },
+  {
+   "human": "M387",
+   "fungal": "M376",
+   "identical": true,
+   "same_class": false
+  },
+  {
+   "human": "M493",
+   "fungal": "L511",
+   "identical": false,
+   "same_class": true
+  }
+ ],
+ "pocket_identical": 8,
+ "pocket_conservative": 6,
+ "pocket_n": 18,
+ "pocket_identity_pct": 44.4,
+ "pocket_plus_conservative_pct": 77.8,
+ "overall_identity_pct": 37.6,
+ "alignment": "BLOSUM45 global, gap -8/-2, validated by heme Cys anchor",
+ "pocket_definition": "PDB 3LD6 chain A, protein residues with any atom within 5.0 A of ketoconazole; PDB numbering +6 = UniProt Q16850",
+ "human": "Q16850 CYP51A1 (509 aa)",
+ "fungal": "KXX80456.1 eburicol 14-alpha-demethylase (529 aa)"
+}

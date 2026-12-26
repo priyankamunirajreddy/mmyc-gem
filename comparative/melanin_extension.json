@@ -1,0 +1,19 @@
+{
+ "added_reactions": [
+  "MEL1",
+  "MEL2",
+  "MEL3",
+  "MEL4",
+  "MEL5",
+  "DM_MELANIN"
+ ],
+ "new_genes": [
+  "KXX75671.1",
+  "KXX74649.1",
+  "KXX77798.1"
+ ],
+ "growth_before": 0.1884,
+ "growth_after": 0.1884,
+ "max_melanin_flux": 0.8772,
+ "all_balanced": true
+}
