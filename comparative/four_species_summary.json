@@ -1,0 +1,54 @@
+{
+ "per_species": [
+  {
+   "species": "M. mycetomatis mm55",
+   "reactions": 2184,
+   "metabolites": 1782,
+   "genes": 1140,
+   "compartments": 7,
+   "proteome": 10707,
+   "coverage_pct": 10.6,
+   "growth": 0.1884,
+   "essential": 106,
+   "essential_pct": 9.3
+  },
+  {
+   "species": "M. fahalii",
+   "reactions": 2234,
+   "metabolites": 1791,
+   "genes": 1130,
+   "compartments": 7,
+   "proteome": 11573,
+   "coverage_pct": 9.8,
+   "growth": 0.467,
+   "essential": 125,
+   "essential_pct": 11.1
+  },
+  {
+   "species": "M. pseudomycetomatis",
+   "reactions": 2231,
+   "metabolites": 1789,
+   "genes": 1141,
+   "compartments": 7,
+   "proteome": 11073,
+   "coverage_pct": 10.3,
+   "growth": 0.467,
+   "essential": 125,
+   "essential_pct": 11.0
+  },
+  {
+   "species": "S. apiospermum",
+   "reactions": 2177,
+   "metabolites": 1780,
+   "genes": 1071,
+   "compartments": 7,
+   "proteome": 10920,
+   "coverage_pct": 9.8,
+   "growth": 0.2042,
+   "essential": 121,
+   "essential_pct": 11.3
+  }
+ ],
+ "madurella_core_n": 65,
+ "all_four_core_n": 51
+}

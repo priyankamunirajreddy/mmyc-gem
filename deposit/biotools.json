@@ -22,10 +22,6 @@
     {
       "uri": "http://edamontology.org/topic_0621",
       "term": "Model organisms"
-    },
-    {
-      "uri": "http://edamontology.org/topic_0199",
-      "term": "Genetic variation"
     }
   ],
   "function": [
@@ -95,6 +91,15 @@
     "Shell"
   ],
   "license": "MIT",
+  "publication": [
+    {
+      "doi": "10.5281/zenodo.25680678",
+      "type": [
+        "Primary"
+      ],
+      "note": "Concept DOI; always resolves to the latest version of the models, code and data."
+    }
+  ],
   "collectionID": [
     "Neglected tropical diseases"
   ],

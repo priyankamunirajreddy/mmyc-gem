@@ -1,5 +1,5 @@
 {
- "model_id": "iMM1141",
+ "model_id": "iMM1140",
  "genes_annotated": 1140,
  "sbo_counts": {
   "SBO:0000176": 1368,
@@ -18,5 +18,6 @@
   "MEL1": "R02906",
   "MEL2": "R02907",
   "MEL3": "R03322"
- }
+ },
+ "note": "Model ID corrected 2026-12-27: this file was written before the placeholder gene Unknown5 was removed, when the model carried 1141 genes. The model of record is iMM1140 with 1140 genes; genes_annotated below was already 1140."
 }

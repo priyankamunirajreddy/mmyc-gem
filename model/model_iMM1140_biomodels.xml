@@ -1,9 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" xmlns:fbc="http://www.sbml.org/sbml/level3/version1/fbc/version2" metaid="meta_" sboTerm="SBO:0000624" level="3" version="1" fbc:required="false">
-  <model metaid="meta_iMM1140" sboTerm="SBO:0000624" id="iMM1140" name="Madurella mycetomatis mm55 genome-scale metabolic model" substanceUnits="mmol" timeUnits="hour" volumeUnits="volume_litre" extentUnits="mmol" fbc:strict="true">
+  <model metaid="meta_iMM1140" sboTerm="SBO:0000624" id="iMM1140" name="PriyankaMuniraj2026 - Madurella mycetomatis genome-scale metabolic model, FBA" substanceUnits="mmol" timeUnits="hour" volumeUnits="volume_litre" extentUnits="mmol" fbc:strict="true">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Genome-scale metabolic model of <i>Madurella mycetomatis</i> strain mm55 (GenBank GCA_001275765.2),
+the principal causative agent of eumycetoma, a neglected tropical disease recognised by the World Health
+Organization. This is the first genome-scale metabolic reconstruction of any eumycetoma agent.</p>
+        <p>2,184 reactions, 1,782 metabolites, 1,140 genes, seven compartments. Reconstructed by paralogue-aware
+orthology from the <i>Aspergillus niger</i> model iJB1325, gap-filled by reverse-greedy minimisation, and
+curated. Grows on a defined minimal medium at 0.1884 h-1.</p>
+        <p>Validation: single-gene deletion predicts 106 essential genes, enriched 2.44-fold for true essentiality
+against <i>Saccharomyces cerevisiae</i> deletion phenotypes transferred through orthologues (precision 0.558,
+base rate 0.228, n = 473, Fisher exact p = 8.02e-07), and independently 2.32-fold against
+<i>Schizosaccharomyces pombe</i> (precision 0.638, n = 734, p = 7.83e-08). MEMOTE 70.1%.</p>
+        <p>Known limitation: the biomass objective function is carried over from <i>A. niger</i>, as no measured
+macromolecular composition exists for this organism. Essentiality calls were tested for robustness to
+perturbed biomass coefficients.</p>
+        <p>Code, data, sibling models for three further eumycetoma agents, and full documentation:
+https://github.com/priyankamunirajreddy/mmyc-gem - archived at https://doi.org/10.5281/zenodo.25680678</p>
+      </body>
+    </notes>
     <annotation>
       <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
         <rdf:Description rdf:about="#meta_iMM1140">
+          <dcterms:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>M R</vCard:Family>
+                  <vCard:Given>Priyanka</vCard:Given>
+                </vCard:N>
+                <vCard:EMAIL>priyankamunirajreddy@gmail.com</vCard:EMAIL>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Department of Biotechnology, Dayananda Sagar College of Engineering, Bengaluru, India</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dcterms:creator>
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2026-12-27T00:00:00Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2026-12-27T00:00:00Z</dcterms:W3CDTF>
+          </dcterms:modified>
           <bqbiol:is>
             <rdf:Bag>
               <rdf:li rdf:resource="https://identifiers.org/taxonomy/100816"/>
