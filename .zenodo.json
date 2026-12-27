@@ -11,7 +11,7 @@
       "affiliation": "Department of Biotechnology, Dayananda Sagar College of Engineering, Bengaluru, India"
     }
   ],
-  "description": "<p>The first genome-scale metabolic reconstructions of eumycetoma agents. Eumycetoma is a chronic, mutilating subcutaneous infection recognised by the World Health Organization as a neglected tropical disease; no metabolic model existed for any of its causative fungi.</p><p><b>iMM1140</b>, the model of <i>Madurella mycetomatis</i> strain mm55 (GenBank GCA_001275765.2), contains 2,184 reactions, 1,782 metabolites and 1,140 genes across seven compartments and grows on a defined minimal medium. It was built by paralogue-aware orthology to the <i>Aspergillus niger</i> model iJB1325. Models of three further agents are included: <i>M. fahalii</i>, <i>M. pseudomycetomatis</i> and <i>Scedosporium apiospermum</i>.</p><p>Single-gene deletion predicts 106 essential genes. Against experimental deletion phenotypes transferred from <i>Saccharomyces cerevisiae</i> orthologues the predictions are enriched <b>2.44-fold</b> for true essentiality (precision 0.558 against a 0.228 base rate, accuracy 0.782, n = 473, Fisher exact p = 8.02 &times; 10<sup>-7</sup>), and the model independently recovers enzymes targeted by existing antifungal drugs. MEMOTE scores the model at 70.1%.</p><p>Removing genes with a close human orthologue leaves candidate targets, of which two are conserved across all four agents and detected by published proteomics of grains recovered from infected tissue: cobalamin-independent methionine synthase and aspartate-semialdehyde dehydrogenase. Isocitrate lyase is reported as a weaker, <i>M. mycetomatis</i>-specific candidate whose essentiality is sensitive to reconstruction completeness.</p><p>The deposit also contains: an extension of the model to the DHN-melanin pathway, whose gene-redundancy structure reproduces the published <i>in vivo</i> outcome of two melanin-pathway inhibitors; a corrected gene model for aspartate-semialdehyde dehydrogenase, whose public annotation is truncated at a scaffold edge; a structure-based comparison of the CYP51 azole pocket against human CYP51A1; an evidence dossier for every reaction retained without gene assignment; and a reproducible AutoDock Vina pipeline with a virtual screen of the complete approved small-molecule library (1,489 compounds) that returned no nominated hit, reported together with the analyses that explain why.</p><p>Known limitation: the biomass objective function is carried over from <i>A. niger</i>, since no measured macromolecular composition exists for this organism. Essentiality calls were tested for robustness to perturbed biomass coefficients.</p>",
+  "description": "<p>The first genome-scale metabolic reconstructions of eumycetoma agents. Eumycetoma is a chronic, mutilating subcutaneous infection recognised by the World Health Organization as a neglected tropical disease; no metabolic model existed for any of its causative fungi.</p><p><b>iMM1140</b>, the model of <i>Madurella mycetomatis</i> strain mm55 (GenBank GCA_001275765.2), contains 2,184 reactions, 1,782 metabolites and 1,140 genes across seven compartments and grows on a defined minimal medium. It was built by paralogue-aware orthology to the <i>Aspergillus niger</i> model iJB1325. Models of three further agents are included: <i>M. fahalii</i>, <i>M. pseudomycetomatis</i> and <i>Scedosporium apiospermum</i>.</p><p>Single-gene deletion predicts 106 essential genes. Against experimental deletion phenotypes transferred from <i>Saccharomyces cerevisiae</i> orthologues the predictions are enriched <b>2.44-fold</b> for true essentiality (precision 0.558 against a 0.228 base rate, accuracy 0.782, n = 473, Fisher exact p = 8.02 &times; 10<sup>-7</sup>), and the model independently recovers enzymes targeted by existing antifungal drugs. MEMOTE scores the model at 70.1%.</p><p>Removing genes with a close human orthologue leaves candidate targets, of which two are conserved across all four agents and detected by published proteomics of grains recovered from infected tissue: cobalamin-independent methionine synthase and aspartate-semialdehyde dehydrogenase. Isocitrate lyase is reported as a weaker, <i>M. mycetomatis</i>-specific candidate whose essentiality is sensitive to reconstruction completeness.</p><p>The deposit also contains: an extension of the model to the DHN-melanin pathway, whose gene-redundancy structure reproduces the published <i>in vivo</i> outcome of two melanin-pathway inhibitors; a corrected gene model for aspartate-semialdehyde dehydrogenase, whose public annotation is truncated at a scaffold edge; a structure-based comparison of the CYP51 azole pocket against human CYP51A1; an evidence dossier for every reaction retained without gene assignment; and a reproducible AutoDock Vina pipeline with a virtual screen of the complete approved small-molecule library (1,489 compounds) that returned no nominated hit, reported together with the analyses that explain why.</p><p>Source assemblies: <i>M. mycetomatis</i> mm55 GCA_001275765.2; <i>M. fahalii</i> GCF_045866475.1; <i>M. pseudomycetomatis</i> GCA_059726095.1; <i>S. apiospermum</i> GCF_000732125.1; template iJB1325 (<i>A. niger</i>).</p><p>Known limitation: the biomass objective function is carried over from <i>A. niger</i>, since no measured macromolecular composition exists for this organism. Essentiality calls were tested for robustness to perturbed biomass coefficients.</p>",
   "keywords": [
     "eumycetoma",
     "mycetoma",
@@ -32,26 +32,6 @@
       "identifier": "https://github.com/priyankamunirajreddy/mmyc-gem",
       "relation": "isSupplementTo",
       "scheme": "url"
-    },
-    {
-      "identifier": "GCA_001275765.2",
-      "relation": "isDerivedFrom",
-      "scheme": "other"
-    },
-    {
-      "identifier": "GCF_045866475.1",
-      "relation": "isDerivedFrom",
-      "scheme": "other"
-    },
-    {
-      "identifier": "GCA_059726095.1",
-      "relation": "isDerivedFrom",
-      "scheme": "other"
-    },
-    {
-      "identifier": "GCF_000732125.1",
-      "relation": "isDerivedFrom",
-      "scheme": "other"
     }
   ],
   "subjects": [
